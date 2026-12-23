@@ -1,0 +1,29 @@
+name: sonde-nice
+on:
+  push:
+    branches: [sonde]
+permissions:
+  contents: write
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Lire quatre pages publiques de nice.fr
+        run: |
+          mkdir -p sonde-resultat
+          i=0
+          for chemin in agenda/page/2/ agenda/page/40/ agenda/type/concert/ agenda/louve-y-es-tu/20261223-1530/; do
+            i=$((i+1))
+            curl -sS -L --max-time 60 -A "sorties-nice (+https://github.com/$GITHUB_REPOSITORY)" \
+              -o "sonde-resultat/page$i.html" -w "$chemin %{http_code} %{size_download}\n" \
+              "https://www.nice.fr/$chemin" >> sonde-resultat/codes.txt || echo "$chemin echec" >> sonde-resultat/codes.txt
+            sleep 2
+          done
+      - name: Enregistrer sur la branche temporaire
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sonde-resultat
+          git commit -m "Essai de lecture"
+          git push origin HEAD:sonde
