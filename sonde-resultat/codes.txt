@@ -1,0 +1,10 @@
+1 https://fr.mamashelter.com/robots.txt 200 1554 https://fr.mamashelter.com/robots.txt
+2 https://fr.mamashelter.com/nice/agenda/ 200 414776 https://fr.mamashelter.com/nice/agenda/
+3 https://www.panda-events.com/robots.txt 200 471 https://www.panda-events.com/robots.txt
+4 https://www.panda-events.com/agenda/ 200 179003 https://www.panda-events.com/agenda/
+5 https://le109.nice.fr/robots.txt 404 9267 https://le109.nice.fr/robots.txt
+6 https://le109.nice.fr/ 200 21664 https://le109.nice.fr/
+7 https://www.stockfish.nice.fr/robots.txt 000 0 https://www.stockfish.nice.fr/robots.txt
+7 https://www.stockfish.nice.fr/robots.txt echec
+8 https://www.stockfish.nice.fr/ 000 0 https://www.stockfish.nice.fr/
+8 https://www.stockfish.nice.fr/ echec

@@ -1,0 +1,658 @@
+<!doctype html>
+<html class="no-js" lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                        
+        <title>Le 109 | P&ocirc;le de cultures contemporaines à Nice - Site officiel</title>
+    <meta name="description" content="Site officiel du 109 : Découvrez toute la programmation des événements et expositions au 109, p&ocirc;le de cultures contemporaine à Nice.">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Le 109 | P&ocirc;le de cultures contemporaines à Nice - Site officiel">
+    <meta property="og:description" content="Site officiel du 109 :  Découvrez toute la programmation des événements et expositions au 109, p&ocirc;le de cultures contemporaines à Nice.">
+    <meta property="og:url" content="https://le109.nice.fr">
+    <meta property="og:site_name" content="Le 109">
+    <meta property="og:image" content="https://le109.nice.fr/files/le109-share-default.png">
+    <meta name="robots" content="index, follow">
+
+    <link rel=icon href="/theme/le109/images/favicon.png" sizes="32x32" type="image/png">
+
+        <link rel="stylesheet" href="/theme/le109/css/foundation.css">
+    <link rel="stylesheet" href="/theme/le109/css/app.css">
+
+    <!-- Matomo -->
+	<script>
+	  var _paq = window._paq = window._paq || [];
+	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+	  _paq.push(['trackPageView']);
+	  _paq.push(['enableLinkTracking']);
+	  (function() {
+		var u="https://stats.nice.fr/";
+		_paq.push(['setTrackerUrl', u+'matomo.php']);
+		_paq.push(['setSiteId', '44']);
+		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+		g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+	  })();
+	</script>
+	<!-- End Matomo Code -->
+	
+	<link rel="sitemap" type="application/xml" title="Sitemap" href="https://le109.nice.fr/sitemap.xml">
+	<meta name="generator" content="Bolt">
+	<link rel="canonical" href="https://le109.nice.fr/">
+</head>
+
+<body>
+
+<nav class="menu-accessibilite" aria-label="Liens d'accès rapide">
+    <ul class="acces-rapide">
+        <li><a href="#zone-contenu">Aller au contenu</a></li>
+        <li><a href="#menu">Aller au menu</a></li>
+        <li><a href="#focus" class="show-searchform">Aller à la recherche</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <header>
+
+        <div class="headertitle">
+
+            <div class="row column">
+
+                
+<div class="logo">
+    <h1>
+        <a href="/">
+            <img src="/theme/le109/images/logo-le109-2017.png" title="Retour à l'accueil - Le 109 : Pôle de cultures contemporaines - ville de Nice - Logo" alt="Le 109 - Pôle de cultures contemporaines - ville de Nice">
+        </a>
+    </h1>
+</div>
+
+<p class="desc">Le 109 : Pôle de cultures contemporaines - ville de Nice</p>
+
+<div class="menu-container" data-responsive-toggle="main-menu" data-hide-for="false">
+
+    <nav>
+
+        <button id="toggle" class="burger-menu" type="button" aria-expanded="false" aria-controls="menu" title="Ouvrir le menu">
+            <span>MENU</span>
+            <span class="menu-open" aria-hidden="false">☰</span>
+            <span class="menu-close" aria-hidden="true">×</span>
+        </button>
+
+        
+    
+
+<ul id="menu" class="menu-list">
+                    <li class="index-1 first active
+            "><a href="/" title='Retour à l&#039;accueil' class='first' >Accueil</a></li>
+                        <li class="index-2
+            "><a href="/programmation" title='' class='' >Programmation</a></li>
+                        <li class="index-3
+            "><a href="/actualites" title='' class='' >Actualités</a></li>
+                        <li class="index-4
+            "><a href="/page/a-propos-du-109" title='' class='' >Le 109</a></li>
+                        <li class="index-5
+            "><a href="/structures" title='' class='' >Les structures</a></li>
+                        <li class="index-6
+            "><a href="/archives" title='' class='' >Archives</a></li>
+                        <li class="index-7 last
+            "><a href="/page/contact-et-acces" title='' class='last' >Contact</a></li>
+    </ul>
+
+    </nav>
+
+    <ul class="social-media">
+        <li>
+            <a target="_blank" href="https://www.facebook.com/le109nice/" title="Nous suivre sur facebook (nouvel onglet)">
+                <img src="/theme/le109/images/artiste-facebook.svg" alt="Logo facebook">
+            </a>
+        </li>
+        <li class="laloupe">
+            <button class="show-searchform">Rechercher</button>
+        </li>
+    </ul>
+
+</div>
+
+<div class="row">
+
+    <form id="searchform" class="searchform" method="get" action="/search" enctype="text/plain">
+
+        <div class="column small-8 medium-6 large-4 small-offset-2 medium-offset-3 large-offset-4">
+            <div class="input-group">
+                <label for="focus" class="show-for-sr">Votre recherche</label>
+                <input id="focus" class="input-group-field" type="search" value="" placeholder="Recherche …" name="search">
+                <div class="input-group-button">
+                    <button type="submit">Rechercher</button>
+                </div>
+            </div>
+        </div>
+
+    </form>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!--[if lt IE 10]>
+    <div class="callout alert">
+        <p class="browsehappy text-center">
+            Vous utilisez une <strong>version obsolète</strong> de votre navigateur.<br>
+            Merci de <a href="http://browsehappy.com/?locale=fr_FR">mettre à jour votre navigateur</a> pour améliorer votre expérience de navigation et votre sécurité sur Internet.
+        </p>
+    </div>
+    <![endif]-->
+
+    
+        
+
+    <main id="zone-contenu">
+
+        
+<div class="homepage">
+
+          
+        
+            
+        
+        
+            
+                
+            
+        
+        
+        <div class="headerphoto" style='background-image: url(/theme/le109/images/accueil/accueil-04.jpg?54515f4ba0)'></div>
+
+		
+		
+    <section>
+
+        <div class="bg-secondary">
+
+            <div class="row">
+
+                <div class="column small-12">
+
+                    <h2 class="homepage">Cette semaine au 109</h2>
+
+                </div>
+
+            </div>
+
+        </div>
+		
+				
+		<div class="row mt1">
+
+            
+                <div class="column small-12 medium-6 large-4">
+
+                
+
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/le-109-un-centre-dedie-au-street-art-bloomberg-connects">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-03/votre-texte-de-paragraphe.jpg" alt="Bloomberg Connects : Le 109, un centre dédié au street art.">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">Bloomberg Connects : Le 109, ...</h1>
+
+                <meta itemprop="performer" content="Bloomberg Connects : Le 109, un centre dédié au street art.">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/le-109-un-centre-dedie-au-street-art-bloomberg-connects">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-03/votre-texte-de-paragraphe.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : Bloomberg Connects : Le 109, un centre dédié au street art. - mercredi  4 mars 2026 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Du <time itemprop="startDate" datetime="2026-03-04T14:29"> 4 mars</time> au <time itemprop="endDate" datetime="2027-03-04T00:00"> 4 mars 2027</time>
+                                    </p>
+
+
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+                <div class="column small-12 medium-6 large-4 end">
+
+                
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/support-station-3">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-11/support-station-a6.jpg" alt="Support Station">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">Support Station</h1>
+
+                <meta itemprop="performer" content="Support Station">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/support-station-3">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-11/support-station-a6.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : Support Station - samedi 12 décembre 2026 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="Entrée libre">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Du <time itemprop="startDate" datetime="2026-12-12T14:00">12 déc.</time> au <time itemprop="endDate" datetime="2027-01-30T19:00">30 janv. 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">La Station</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+        </div>
+		
+		
+    </section>
+
+    
+    <section>
+
+        <div class="bg-secondary mt2">
+
+            <div class="row ">
+
+                <div class="column small-12 bg-secondary">
+
+                    <h2 class="homepage">&Agrave; venir</h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row mt1">
+
+            
+                <div class="column small-12 medium-6 large-4">
+
+                    
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/outcast-torino">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-10/capture-d-e-cran-2026-10-12-a-10.09.09.png" alt="OUTCAST TORINO">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">OUTCAST TORINO</h1>
+
+                <meta itemprop="performer" content="OUTCAST TORINO">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/outcast-torino">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.09.09.png">
+                <meta itemprop="description" content="Toutes les infos sur : OUTCAST TORINO - vendredi 22 janvier 2027 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="à partir de 10 €">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Le <time itemprop="startDate" datetime="2027-01-22T20:00">vendredi 22 janv. 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">Frigo 16</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+                <div class="column small-12 medium-6 large-4">
+
+                    
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/reve-veillee">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-11/captureecran2026-11-10-160904.jpg" alt="Rêve &amp; Veillée">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">Rêve & Veillée</h1>
+
+                <meta itemprop="performer" content="Rêve &amp; Veillée">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/reve-veillee">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-11/captureecran2026-11-10-160904.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : Rêve &amp; Veillée - mercredi 27 janvier 2027 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="10€">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Le <time itemprop="startDate" datetime="2027-01-27T14:30">mercredi 27 janv. 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">L’Entre-Pont</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+                <div class="column small-12 medium-6 large-4">
+
+                    
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/nick-curly">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-10/capture-d-e-cran-2026-10-12-a-10.10.52.png" alt="NICK CURLY">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">NICK CURLY</h1>
+
+                <meta itemprop="performer" content="NICK CURLY">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/nick-curly">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.10.52.png">
+                <meta itemprop="description" content="Toutes les infos sur : NICK CURLY - vendredi 19 février 2027 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="à partir de 10 €">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Le <time itemprop="startDate" datetime="2027-02-19T20:00">vendredi 19 févr. 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">Frigo 16</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+                <div class="column small-12 medium-6 large-4">
+
+                    
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/joe-yorke">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-10/capture-d-e-cran-2026-10-12-a-10.12.36.png" alt="JOE YORKE">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">JOE YORKE</h1>
+
+                <meta itemprop="performer" content="JOE YORKE">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/joe-yorke">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.12.36.png">
+                <meta itemprop="description" content="Toutes les infos sur : JOE YORKE - vendredi 26 février 2027 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="à partir de 15 €">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Le <time itemprop="startDate" datetime="2027-02-26T20:00">vendredi 26 févr. 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">Frigo 16</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+                <div class="column small-12 medium-6 large-4 end">
+
+                    
+        
+<article class="bloc-event " itemscope itemtype="http://schema.org/VisualArtsEvent">
+
+    <a href="/programmation/ref-festival-2027">
+
+                <div class='imageholder'>
+            <img class="img-responsive" src="/thumbs/100x100c/2026-08/capture-d-e-cran-2026-08-17-a-10.56.45.png" alt="REF FESTIVAL 2027">
+        </div>
+        
+        <div class="infosholder">
+
+            <div class="valign">
+
+                <h1 itemprop="name">REF FESTIVAL 2027</h1>
+
+                <meta itemprop="performer" content="REF FESTIVAL 2027">
+                <meta itemprop="url" content="https://le109.nice.fr/programmation/ref-festival-2027">
+                <meta itemprop="image" content="https://le109.nice.fr/files/2026-08/capture-d-e-cran-2026-08-17-a-10.56.45.png">
+                <meta itemprop="description" content="Toutes les infos sur : REF FESTIVAL 2027 - vendredi  7 mai 2027 - Le 109, p&ocirc;le de cultures contemporaines à Nice.">
+                <meta itemprop="offers" content="à partir de 38€">
+
+                <p class="date">
+                    <i class="ipicto calendrier"></i>
+                                            Du <time itemprop="startDate" datetime="2027-05-07T08:55"> 7 mai</time> au <time itemprop="endDate" datetime="2027-05-09T00:00"> 9 mai 2027</time>
+                                    </p>
+
+
+                                <p class="lieu" itemprop="location" itemscope itemtype="http://schema.org/Place">
+                    <i class="ipicto marker"></i>
+                    <span itemprop="name">Frigo 16</span>
+                </p>
+                
+            </div>
+
+        </div>
+
+    </a>
+
+</article>
+                </div>
+
+            
+        </div>
+
+        <div class="row mt1">
+
+            <div class="columns small-12 medium-4 medium-offset-4">
+                <a class="button large voirtout" href="/programmation">Toute la programmation <i class="fleche"></i></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    	
+	
+		
+	
+</div>
+
+
+    </main>
+
+        
+
+    
+    <!-- Footer -->
+
+<footer>
+
+    <div class="row mtb ptb bg-secondary">
+
+        <div class="small-12 column">
+
+            <form method="post" action="/nca/mailjet/add" id="mj-form" class="mj-subscribe-form">
+
+	<label for="mj-form-email">
+		S'inscrire à la newsletter du 109
+	</label>
+
+	<div id="mj-input-zone" class="input-group">
+
+		<input id="mj-form-email" class="input-group-field" type="text" name="mj-email" placeholder="Votre adresse email" >
+
+		<div class="input-group-button">
+
+			<input id="mj-form-submit" class="button" type="submit" value="Je m'inscris !">
+
+		</div>
+
+	</div>
+
+</form>
+
+        </div>
+
+    </div>
+
+    <div class="bg-light">
+
+        <div class="row">
+
+            <div class="small-12 large-4 columns mt1">
+                
+
+
+
+<ul class="vertical menu">
+                    <li class="index-1 first"><a href="/page/a-propos-du-109" title='' class=''>À propos</a></li>
+                        <li class="index-2"><a href="/page/mentions-legales" title='' class=''>Mentions légales</a></li>
+                        <li class="index-3 last"><a href="/page/contact-et-acces" title='' class='last'>Contact</a></li>
+    </ul>
+
+
+            </div>
+
+            
+
+            <div class="small-12 large-4 columns mt1">
+
+
+
+            </div>
+
+            <div class="small-12 large-4 columns mt1">
+                <p class="text-center">
+                    <img class="logo-footer" src="/theme/le109/images/logo-ville-de-nice.png" alt="Logo de la ville de Nice"><br>
+                    &copy; 2026 Ville de Nice
+                </p>
+            </div>
+
+        </div>
+
+                            
+    </div>
+
+</footer>
+
+</div>
+
+
+    <script src="/theme/le109/js/modernizr.custom.js"></script>
+<script src="/theme/le109/js/jquery.min.js"></script>
+<script src="/theme/le109/js/foundation.js"></script>
+
+
+    <script type="text/javascript" src="/theme/le109/js/slick.min.js"></script>
+
+    <script>
+
+    $(document).ready(function(){
+
+        $('#home-slider').slick({
+            dots: false,
+            arrows:true,
+            infinite: false,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            adaptiveHeight: true,
+            autoplay:true
+        });
+
+    });
+    </script>
+
+<script src="/theme/le109/js/app.js"></script>
+
+	<script src="/mj_extension.js?517eb15d1d" defer async></script>
+</body>
+</html>

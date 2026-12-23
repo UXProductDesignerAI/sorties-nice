@@ -1,0 +1,30 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://fr.mamashelter.com/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/paris-west/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/paris-east/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/luxembourg/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/belgrade/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/bordeaux/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/lille/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/lyon/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/marseille/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/prague/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/toulouse/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/roma/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/lisboa/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/paris-la-defense/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/dubai/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/rennes/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/dijon/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/nice/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/singapore/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/zurich/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/mexico-city/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/lake-como/sitemap_index.xml
+Sitemap: https://fr.mamashelter.com/cape-town/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
