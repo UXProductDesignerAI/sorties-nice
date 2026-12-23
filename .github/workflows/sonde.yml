@@ -19,14 +19,33 @@ jobs:
             curl -sS -L --max-time 60 -A "sorties-nice (+https://github.com/$GITHUB_REPOSITORY)" -o "sonde-resultat/$i.txt" -w "$i $url %{http_code} %{size_download} %{content_type} %{url_effective}\n" "$url" >> sonde-resultat/codes.txt || echo "$i $url echec" >> sonde-resultat/codes.txt
             sleep 2
           done <<'U'
-          http://opendata.nicecotedazur.org/data/storage/f/2026-12-16T06:00:42.760Z/events-public.json
-          http://opendata.nicecotedazur.org/data/api/3/action/package_search?q=evenements&rows=20
-          https://www.nikaia.fr/programmation/
-          https://www.nikaia.fr/mentions-legales/
-          https://tnn.fr/robots.txt
-          https://etudiants.nice.fr/stockfish/
-          https://www.nice.fr/lieux/theatre-lino-ventura/
+          https://www.data.gouv.fr/api/1/datasets/?q=datatourisme&page_size=10
+          https://scenesdusud.fr/robots.txt
+          https://scenesdusud.fr/salle/altherax-music-nice
+          https://scenesdusud.fr/mentions-legales
+          https://www.jds.fr/robots.txt
+          https://www.bandsintown.com/robots.txt
+          https://www.nikaia.fr/programmation?&page_programmation=7
+          https://www.nikaia.fr/programmation?page_programmation=2
           U
+      - name: DATAtourisme
+        run: |
+          python3 - <<'P' > sonde-resultat/dt.txt 2>&1 || true
+          import json,urllib.request,csv,io,re
+          d=json.load(open('sonde-resultat/1.txt'))
+          for x in d['data']:
+              print('##',x['title'],'|',x['license'],'|',x['last_update'],'|',x['slug'])
+              for r in x['resources'][:40]: print('   ',r['title'],r['format'],r['filesize'],r['last_modified'],r['url'])
+          urls=[r['url'] for x in d['data'] for r in x['resources'] if re.search('fma|fete|manif',(r['title']+r['url']).lower())]
+          print(urls)
+          if urls:
+              b=urllib.request.urlopen(urllib.request.Request(urls[0],headers={'User-Agent':'sorties-nice'}),timeout=300).read()
+              print(len(b)); t=b.decode('utf-8','replace'); L=t.splitlines(); print(L[0]); print(L[1][:900])
+              R=[l for l in L if '#Nice' in l or 'llianz Riviera' in l]
+              print('Nice',len(R))
+              for k in ['altherax','dix-huit','frenchy','stockfish','poulpe','shapko']: print(k,sum(k in l.lower() for l in R))
+              for l in [l for l in R if re.search('dix-huit|frenchy|altherax',l,re.I)][:12]+R[:8]: print(l[:1200])
+          P
       - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"
