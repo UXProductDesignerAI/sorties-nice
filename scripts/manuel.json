@@ -1,0 +1,120 @@
+[
+ {
+  "n": "Petite Balade aux enfers",
+  "ty": "Spectacle",
+  "d": [
+   "2027-01-07",
+   "2027-01-08",
+   "2027-01-09"
+  ],
+  "h": [],
+  "l": "Théâtre National de Nice",
+  "p": "Dès 5 €",
+  "age": "Dès 6 ans",
+  "src": "AgendaCulturel",
+  "u": "https://06.agendaculturel.fr/concert/nice/"
+ },
+ {
+  "n": "Jelly Fish Trio",
+  "ty": "Concert",
+  "d": [
+   "2027-01-27"
+  ],
+  "h": [
+   "19:00"
+  ],
+  "l": "La Trésorerie",
+  "src": "AgendaCulturel",
+  "u": "https://06.agendaculturel.fr/concert/nice/"
+ },
+ {
+  "n": "Play Azur Festival, eSport Arena",
+  "ty": "Jeux vidéo",
+  "d": [
+   "2027-04-17",
+   "2027-04-18"
+  ],
+  "h": [],
+  "l": "Palais des Expositions de Nice",
+  "x": "Tournois et défis de jeux vidéo.",
+  "src": "Play Azur",
+  "u": "https://playazur.fr/esport/"
+ },
+ {
+  "n": "Concert de Noël",
+  "ty": "Concert",
+  "d": [
+   "2026-12-26"
+  ],
+  "h": [
+   "17:00"
+  ],
+  "c": "Villeneuve-Loubet",
+  "l": "Église Saint-Christophe",
+  "ad": "70 avenue de l’Église Saint-Christophe",
+  "p": "20 €",
+  "src": "sortir06.fr",
+  "u": "https://www.sortir06.fr/agenda/par-mois/samedi-26-decembre-2026-concert-de-noel/"
+ },
+ {
+  "n": "Concert du Nouvel An",
+  "ty": "Concert",
+  "d": [
+   "2027-01-01"
+  ],
+  "h": [
+   "20:00"
+  ],
+  "c": "Antibes",
+  "l": "Théâtre Anthéa",
+  "src": "AgendaCulturel",
+  "u": "https://06.agendaculturel.fr/concert/antibes/concert-du-nouvel-an-1.html"
+ },
+ {
+  "n": "Étienne Daho",
+  "ty": "Concert",
+  "d": [
+   "2027-01-05",
+   "2027-01-06"
+  ],
+  "h": [
+   "20:00"
+  ],
+  "c": "Antibes",
+  "l": "Théâtre Anthéa",
+  "src": "Scènes du Sud",
+  "u": "https://scenesdusud.fr/spectacle/etienne-daho-antibes"
+ },
+ {
+  "n": "Le pas du monde",
+  "ty": "Spectacle",
+  "d": [
+   "2027-01-14",
+   "2027-01-15",
+   "2027-01-16"
+  ],
+  "h": [],
+  "c": "Antibes",
+  "l": "Théâtre Anthéa",
+  "src": "AgendaCulturel",
+  "u": "https://06.agendaculturel.fr/arts-du-spectacle/antibes/"
+ },
+ {
+  "n": "Festival International des Jeux",
+  "ty": "Jeux vidéo",
+  "d": [
+   "2027-02-26",
+   "2027-02-27",
+   "2027-02-28"
+  ],
+  "h": [
+   "10:00-19:00"
+  ],
+  "c": "Cannes",
+  "l": "Palais des Festivals",
+  "ad": "1 boulevard de la Croisette, 06400 Cannes",
+  "x": "Jeux de société, jeux vidéo et réalité virtuelle.",
+  "src": "Ville de Cannes",
+  "u": "https://www.festivaldesjeux-cannes.com/"
+ }
+]
