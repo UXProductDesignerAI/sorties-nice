@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Sorties à Nice</title>
+<meta name="description" content="Les sorties de la semaine à Nice et alentours, pour soi ou avec des ados.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b4fc4">
+<link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png">
+<style>
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1322);--ink:light-dark(#131a2b,#edf1fa);--soft:light-dark(#525c73,#aab5cc);--line:light-dark(#d9dfeb,#2a3550);--field:light-dark(#79849c,#7685a6);--blue:light-dark(#0b4fc4,#0a3f9e);--link:light-dark(#0b4fc4,#9cc0ff);--wash:light-dark(#edf3ff,#172340);--pink:light-dark(#ffe0d6,#5a2215);--pinkink:light-dark(#8a2410,#ffd8cb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Figtree,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.w{max-width:1080px;margin:auto;padding-inline:16px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;padding:8px 0}
+header .w{display:flex;gap:8px;align-items:center;justify-content:space-between}
+fieldset{border:0;margin:0;padding:0}
+.seg{display:flex;border:2px solid #fff;border-radius:12px;overflow:hidden}
+.seg label{position:relative;flex:1 0 auto;display:grid;place-items:center;min-height:42px;padding:0 20px;font-weight:600;cursor:pointer}
+.seg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.seg label:has(:checked){background:#fff;color:#0b4fc4}
+.seg label:has(:focus-visible){outline:3px solid #ffb8a3;outline-offset:-5px}
+.nav{display:flex;align-items:center}
+.nav h2{font-size:18px;text-align:center}
+.nav button{width:44px;height:44px;flex:none;background:none;border:0;border-radius:10px;color:#fff;font-size:20px}
+.nav button:hover{background:#ffffff26}.nav button:focus-visible{outline-color:#ffb8a3;outline-offset:-3px}
+.seg svg{fill:currentColor;display:block;height:26px;width:auto}.seg.who label{padding:0 12px}.seg.who{flex:none;border:0;gap:2px;padding:3px;background:#ffffff2e;border-radius:13px;overflow:visible}.seg.who label{border-radius:10px;min-height:44px}
+</style>
+<header><div class="w"><h1 id="h" class="vh">Mes sorties à Nice</h1>
+<fieldset class="seg who"><legend class="vh">Pour qui</legend><label title="Pour moi"><input type="radio" name="q" value="moi" id="q-moi" aria-label="Pour moi" checked><svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true"><circle cx="12" cy="8" r="5.5"/><path d="M3.5 28V21.8q0-6.8 6.8-6.8h3.4q6.8 0 6.8 6.8V28z"/></svg></label><label title="Avec mes ados"><input type="radio" name="q" value="ados" id="q-ados" aria-label="Avec mes ados"><svg viewBox="0 0 60 30" width="60" height="30" aria-hidden="true"><circle cx="10" cy="8" r="5.5"/><path d="M1.5 28V21.8q0-6.8 6.8-6.8h3.4q6.8 0 6.8 6.8V28z"/><circle cx="27" cy="14.5" r="3.6"/><path d="M21.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/><circle cx="40" cy="14.5" r="3.6"/><path d="M34.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/><circle cx="53" cy="14.5" r="3.6"/><path d="M47.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/></svg></label></fieldset>
+<div class="nav"><button id="prev" aria-label="Semaine précédente">←</button><h2 id="per" aria-live="polite"></h2><button id="next" aria-label="Semaine suivante">→</button></div>
+</div></header>
+<style>
+.f{display:flex;align-items:center;gap:20px;border-bottom:1px solid var(--line)}
+.ck{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer}
+.ck input{appearance:none;display:inline-grid;place-content:center;flex:none;width:24px;height:24px;margin:0;border:2px solid var(--field);border-radius:7px;cursor:pointer}
+.ck input::before{content:"";width:13px;height:7px;margin-top:-3px;border:solid #fff;border-width:0 0 3px 3px;rotate:-45deg;scale:0}
+.ck input:checked{background:var(--blue);border-color:var(--link)}.ck input:checked::before{scale:1}
+@media(forced-colors:active){.ck input::before{border-color:CanvasText}}
+.f .ck{font-weight:600}
+#fil{position:relative;display:grid;place-items:center;width:44px;height:48px;background:none;border:0;margin-inline:auto -10px}
+#fil svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#nf{position:absolute;top:4px;right:0;background:var(--blue);color:#fff;border-radius:10px;min-width:20px;font-size:13px;font-weight:600;line-height:20px}
+.lk{background:none;border:0;color:var(--link);text-decoration:underline;min-height:44px;padding:0}
+</style>
+<main class="w"><section class="f" aria-label="Filtres">
+<label class="ck"><input type="checkbox" id="m-day">Journée</label><label class="ck"><input type="checkbox" id="m-eve" checked>Soirée</label>
+<button id="fil" aria-haspopup="dialog"><svg width="24" height="24" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M5 10h10M8 15h4"/></svg><span id="nf" hidden></span></button></section>
+<span id="count" role="status" class="vh"></span>
+<style>
+.day{padding:12px 0 0}
+.day h2{font-size:18px;color:var(--link);padding-bottom:2px}
+.ev{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:0 16px;align-items:start;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 0}
+.ev:hover{background:var(--wash)}
+.ev time,.ev .t{font-weight:600}
+.ev b{font-weight:600;font-size:17px;line-height:1.3;display:block}
+.ev small,.ev .ty{font-size:15px;color:var(--soft)}
+.ev .ty{text-align:end}
+.tag{display:inline-block;background:var(--pink);color:var(--pinkink);font-size:14px;font-weight:600;border-radius:6px;padding:1px 8px;margin-inline-start:6px}
+.off b{text-decoration:line-through}
+@media(max-width:640px){.ev{grid-template-columns:62px minmax(0,1fr);gap:0 10px}.ev .ty{grid-column:2;text-align:start}}
+.ev small{display:block;line-height:1.4}
+.empty{padding:20px 0;max-width:52ch}.jump{min-height:48px;padding:8px 18px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:600}
+footer{color:var(--soft);font-size:14px;padding-block:20px 40px}
+footer a,dialog a{color:var(--link)}
+</style>
+<div id="out"></div></main>
+<footer class="w">Dates relevées à la main le 23 décembre 2026, liste incomplète. Vérifiez sur la page de l’événement. Sources&nbsp;: <a href="https://www.nice.fr/agenda/">agenda de la Ville de Nice</a> et sites des lieux, citées dans chaque fiche.</footer>
+<style>
+dialog{border:0;padding:0;width:min(560px,100%);max-width:100%;max-height:88dvh;border-radius:18px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#06102499;overflow:hidden;overscroll-behavior:contain}
+@media(max-width:640px){dialog{margin:auto 0 0;border-radius:18px 18px 0 0}}
+.top{background:var(--blue);color:#fff;padding:12px 12px 20px 20px}
+.top form{display:flex;align-items:center;justify-content:space-between}
+.top button{height:44px;padding:0 14px;border:2px solid #ffffff99;border-radius:12px;background:none;color:#fff;font-weight:600}
+.top button:focus-visible{outline-color:#ffb8a3}
+.top h1{font-size:30px;margin:10px 8px 0 0}
+.bd{padding:16px 20px 24px}
+dl{display:grid;grid-template-columns:108px minmax(0,1fr);gap:10px 12px;margin:0}
+dt{color:var(--soft)}dd{margin:0;font-weight:500}
+.go{font:inherit}.bd p{margin:18px 0}
+.go{display:grid;place-items:center;min-height:48px;border-radius:12px;background:var(--blue);color:#fff!important;font-weight:600;text-decoration:none}
+</style>
+<style>
+.sw input{width:52px;height:32px;border-radius:16px;order:2;margin-inline-start:auto;justify-content:start;padding:0 3px}
+.sw input::before{width:22px;height:22px;margin:0;border:0;border-radius:50%;background:var(--field);rotate:none;scale:1;transition:translate .18s}
+.sw input:checked::before{background:#fff;translate:20px 0}
+#sh .bd{padding-top:8px}#sh h2{font-size:18px;margin:16px 0 4px}
+#sh .ck{border-bottom:1px solid var(--line)}#sh .ck span{margin-inline-start:auto;color:var(--soft)}
+#sh .ck:has(:checked){font-weight:600}
+.act{position:sticky;bottom:0;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--bg);padding:12px 20px max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.act .go{border:0;padding:0 20px;flex:1}
+dialog[open]{animation:up .22s ease-out}@keyframes up{from{translate:0 40px;opacity:0}}
+</style>
+<dialog id="sh" closedby="any" aria-labelledby="sht"><div class="top"><form method="dialog"><h1 id="sht" style="margin:0">Filtres</h1><button>Fermer</button></form></div>
+<div class="bd"><label class="ck sw"><input type="checkbox" role="switch" id="near">Nice et alentours</label><h2 id="wh">Envie</h2><div id="wish"></div><h2>Type d’événement</h2><div id="types"></div></div>
+<form method="dialog" class="act"><button type="button" class="lk clr" hidden>Effacer</button><button class="go" id="see"></button></form></dialog>
+<dialog id="dlg" closedby="any" aria-labelledby="dt"><div class="top"><form method="dialog"><span id="dty"></span><button autofocus>Fermer</button></form><h1 id="dt"></h1></div><div class="bd" id="dbd"></div></dialog>
+<script>{
+const V='Village de Noël, Jardin Albert 1er',R='Place Rossetti',O='Opéra Nice Côte d’Azur',CP='Centre du Patrimoine, Le Sénat',CI='Cinémathèque de Nice',LR='Maison des seniors Le Ray',PR='Maison des seniors Port-République',TK='https://centredupatrimoinevdn.tickeasy.com/fr-FR/famille?famillesParentes=';
+// d = jours de décembre 2026 ou dates complètes, h = horaires, fam = pour les petits, meet = on y parle avec des gens, eve = soirée sans horaire connu. Un champ absent n'est pas affiché dans la fiche.
+const E=[
+{n:'Crèche de Noël, Lou Presèpi',ty:'Animation',d:[23,24,25,26,27],h:['10:00'],l:R,free:1,kid:1,x:'Crèche vivante aux traditions niçoises, du 17 au 27 décembre.',u:'https://www.nice.fr/agenda/creche-de-noel-lou-presepi/20261217-1000/'},
+{n:'Jardin aquatique',ty:'Animation',d:[23],h:['09:15-10:45'],l:'Piscine Jean Bouin',age:'De 3 à 5 ans',kid:1,x:'Découverte du milieu aquatique, avec un accompagnant.',u:'https://www.nice.fr/agenda/jardin-aquatique/20261223-0915/'},
+{n:'Visite guidée du Vieux-Nice',ty:'Visite',d:[23],h:['10:00'],l:CP,x:'Visite avec le Centre du Patrimoine.',u:TK+'2129540121080400047',r:1},
+{n:'Atelier de pratiques artistiques dès 4 ans',ty:'Atelier',d:[23],h:['10:00'],l:'Musée Matisse',pub:'Parents et enfants',age:'De 4 à 8 ans',kid:1,st:'Complet',x:'On regarde des œuvres de Matisse, puis on crée en famille.'},
+{n:'Visite guidée de l’exposition Ciao Italia !',ty:'Visite',d:[23],h:['10:00'],l:CP,x:'L’immigration et les cultures italiennes à Nice, de 1860 à 1960.'},
+{n:'Contes du Froid et de l’Hiver',ty:'Spectacle',d:[23,26],h:['11:00-11:45'],l:R,free:1,age:'De 3 à 8 ans',kid:1,x:'Contes par la Compagnie de la Hulotte.'},
+{n:'Enquête au musée',ty:'Animation',d:[23],h:['11:00-12:00'],l:'Musée des Beaux-Arts',free:1,pub:'Adultes',st:'Annulé',x:'Jeu interactif dans le musée.'},
+{n:'Atelier peinture sur céramique',ty:'Atelier',d:[23,24,25,26,27],h:['12:00-19:00'],l:V,p:'De 10 à 70 € selon la pièce',age:'À partir de 5 ans',kid:1,res:'Sur place',x:'Séances de 1 h à 1 h 30.'},
+{n:'Visite commentée de la Crypte archéologique',ty:'Visite',d:[23,24],h:['14:00-15:00','15:00-16:00'],l:'La Crypte',res:'Obligatoire',x:'Visite de 30 minutes.',u:'https://vah.nice.fr/',r:1},
+{n:'Visite-atelier en famille',ty:'Atelier',d:[23],h:['14:00-16:00'],l:'Musée des Beaux-Arts',pub:'Enfants accompagnés d’un parent',kid:1,res:'Obligatoire',x:'Visite, puis création en famille.',u:'https://www.musee-beaux-arts-nice.org/agenda/visite-atelier-en-famille/',r:1},
+{n:'Ciné Mille jeunesse, séance spéciale Noël',ty:'Cinéma',d:[23],h:['14:30-16:00'],l:'Bibliothèque Raoul Mille, Gare du Sud',free:1,age:'À partir de 6 ans',kid:1,x:'Séance de cinéma de Noël.',u:'https://bmvr.nice.fr/Default/doc/CALENDAR/11185/cine-mille-jeunesse-seance-special-noel'},
+{n:'Flocons d’histoires',ty:'Spectacle',d:[23,26],h:['15:00'],l:V,age:'De 5 à 8 ans',kid:1,x:'Contes de Louisiane, de Scandinavie et du nord du Canada, en musique, par Eric Frerejacques.'},
+{n:'Visite de l’exposition Lucia Calfapietra, Mangiamo !',ty:'Visite',d:[23],h:['15:00-15:30'],l:'Bibliothèque Louis Nucéra',free:1,x:'Visite commentée de l’exposition-jeu.'},
+{n:'Balèti des petits',ty:'Animation',d:[23],h:['15:00-17:00'],l:V,pub:'Parents et enfants',kid:1,x:'Initiation au balèti avec Guinguette chic.'},
+{n:'Louve Y es-tu ?',ty:'Spectacle',d:[23],h:['15:30-16:15'],l:R,ad:'Place Rossetti, 06300 Nice',free:1,p:'Entrée libre',pub:'Parents et enfants',age:'De 3 à 9 ans',kid:1,du:'45 minutes',also:'Mercredi 20 janvier 2027, salle Blackbox',x:'Théâtre et marionnettes, par Angélique Marçais.',u:'https://www.nice.fr/agenda/louve-y-es-tu/20261223-1530/'},
+{n:'Le mécano de la Générale',ty:'Cinéma',d:[23],h:['16:30'],l:CI,age:'À partir de 6 ans',kid:1,x:'Film muet de Buster Keaton, 1926.',u:'https://www.cinematheque-nice.com/film/le-mecano-de-la-generale'},
+{n:'Le petit garçon avec une ombre d’oiseau',ty:'Spectacle',d:[23],h:['18:00'],l:'Théâtre National de Nice, Les Franciscains',age:'Dès 10 ans',kid:1,x:'Conte sur le deuil et la liberté.',u:'https://www.tnn.fr/fr/spectacles/saison-2026-2027/le-petit-garcon-avec-une-ombre-doiseau'},
+{n:'Initiation à la samba',ty:'Animation',d:[23],h:['18:00-20:00'],l:'Jardin Albert 1er',pub:'Parents et enfants',kid:1,x:'Avec Art & Sens.'},
+{n:'Nissa Slam',ty:'Spectacle',d:[23],h:['19:30'],l:'Théâtre National de Nice, La Cuisine',free:1,x:'Soirée de slam animée par Jacky Ido.',u:'https://www.tnn.fr/fr/evenements/nissa-slam-26-27'},
+{n:'2001 : l’odyssée de l’espace',ty:'Cinéma',d:[23],h:['19:45'],l:CI,u:'https://www.cinematheque-nice.com/film/2001-lodyssee-de-lespace'},
+{n:'La Belle au bois dormant',ty:'Spectacle',d:[23],h:['20:00'],l:O,k:'b'},{n:'La Belle au bois dormant',ty:'Spectacle',d:[24,25],h:['18:00'],l:O,k:'b'},{n:'La Belle au bois dormant',ty:'Spectacle',d:[26],h:['15:00','20:00'],l:O,k:'b'},
+{n:'Noël à la patinoire',ty:'Animation',d:[24],h:['09:00-12:00'],l:'Patinoire Jean Bouin',pub:'Parents et enfants',age:'De 2 à 12 ans',kid:1},
+{n:'L’art déco à Cessole',ty:'Visite',d:[24],h:['10:00-11:30'],l:'Arrêt de bus « Les 2 avenues »',u:TK+'2129540089160400042',r:1},
+{n:'Quand Nice invente la Riviera',ty:'Visite',d:[24],h:['10:00-11:30'],l:CP,u:TK+'2129540121080400047',r:1},
+{n:'Contes d’ici ou d’ailleurs, Un Noël de lumières',ty:'Spectacle',d:[24],h:['11:00'],l:R,free:1,age:'De 7 à 12 ans',kid:1,x:'Quatre contes du monde, par la Compagnie Miranda.'},{n:'Contes d’ici ou d’ailleurs, Un Noël de lumières',ty:'Spectacle',d:[26],h:['15:00'],l:R,free:1,age:'De 7 à 12 ans',kid:1,x:'Quatre contes du monde, par la Compagnie Miranda.'},
+{n:'Inspiration intime : Virginie Broquet',ty:'Atelier',d:[24],h:['13:30'],l:'Musée d’Art Naïf Anatole Jakovsky',p:'Atelier gratuit, entrée du musée en plus',age:'De 6 à 16 ans',kid:1,x:'Atelier et visite guidée, dans le cadre d’une résidence.',u:'https://billetterie-museesnice.tickeasy.com/fr-FR/produit?site=2316454536400400043&famille=2531150149530400058',r:1},
+{n:'Nice et Matisse',ty:'Visite',d:[24],h:['14:00-17:00'],l:'Hôtel Beau Rivage',u:TK+'2405940967570400690',r:1},
+{n:'Visite guidée du Vieux-Nice',ty:'Visite',d:[24],h:['14:30'],l:CP,x:'Visite avec le Centre du Patrimoine.',u:TK+'2129540121080400047',r:1},
+{n:'Il faut sauver le père Noël',ty:'Spectacle',d:[24],h:['15:30-16:05'],l:R,free:1,age:'De 2 à 8 ans',kid:1},
+{n:'Guignol à la Montagne',ty:'Spectacle',d:[25],h:['15:00-15:35'],l:R,age:'De 3 à 10 ans',kid:1,x:'Marionnettes, par La Cambuse à Histoires.'},
+{n:'Concert d’orgue',ty:'Concert',d:[25],h:['16:00'],l:'Cathédrale Sainte-Réparate',free:1,x:'Par l’Association des Amis de l’Orgue de la Cathédrale de Nice.'},
+{n:'Visite de l’exposition Matisse et Alex Katz',ty:'Visite',d:[26],h:['11:00'],l:'Musée Matisse',age:'À partir de 16 ans',st:'Complet',x:'« Le silence de la peinture », visite en petit groupe avec un médiateur.'},
+{n:'Les Procès des grands personnages',ty:'Spectacle',d:[26],h:['11:00'],l:'Théâtre National de Nice, parvis des Franciscains',free:1,x:'Faux procès participatif, avec un avocat du barreau et un comédien.'},
+{n:'Atelier cupcake',ty:'Atelier',d:[26],h:['14:00-18:00'],l:'Maison du Père Noël, Village de Noël',free:1,pub:'Enfants',kid:1,x:'Avec Queen Cake.'},
+{n:'Les Misérables',ty:'Cinéma',d:[26],h:['16:00'],l:CI,du:'3 h 28',x:'Film de Jean-Paul Le Chanois, 1958.'},
+{n:'Hula Hoop',ty:'Animation',d:[26],h:['17:00-19:00'],l:V,x:'Initiation en musique, pour débutants.'},
+{n:'West Side Story',ty:'Cinéma',d:[26],h:['19:30'],l:CI,du:'2 h 36',x:'Film de Steven Spielberg, 2021, en version originale sous-titrée.'},
+{n:'Jardin aquatique',ty:'Animation',d:[27],h:['10:00-10:45'],l:'Piscine Comte de Falicon',age:'De 3 à 5 ans',kid:1,x:'Découverte du milieu aquatique, avec un accompagnant.',u:'https://www.nice.fr/agenda/jardin-aquatique/20261227-1000-2/'},
+{n:'Nettoyage citoyen de la plage de l’Opéra',ty:'Animation',d:[27],h:['10:00-11:00'],l:'Opéra plage',ad:'30 quai des États-Unis, Nice',pub:'Enfants, adolescents, adultes',kid:1,x:'Ramassage de déchets en courant, avec Nice Plogging. Matériel fourni.'},
+{n:'Nico Pac, DJ set',ty:'Soirée',d:[26],h:['20:30-00:30'],l:'Mama Shelter Nice',src:'Mama Shelter',u:'https://fr.mamashelter.com/nice/agenda/',adult:1},
+{n:'Petite Balade aux enfers',ty:'Spectacle',d:['2027-01-07','2027-01-08','2027-01-09'],h:[],l:'Théâtre National de Nice',p:'Dès 5 €',age:'Dès 6 ans',src:'AgendaCulturel',u:'https://06.agendaculturel.fr/concert/nice/'},
+{n:'Ana Godefroy',ty:'Spectacle',d:['2027-01-08'],h:['20:00'],l:'Théâtre Lino Ventura',x:'Humour.',src:'Panda Events',u:'https://www.panda-events.com/agenda/',adult:1},
+{n:'REF Session, Outcast Torino',ty:'Soirée',d:['2027-01-22'],h:[],eve:1,l:'Frigo 16',src:'Panda Events',u:'https://www.panda-events.com/agenda/',adult:1},
+{n:'Jelly Fish Trio',ty:'Concert',d:['2027-01-27'],h:['19:00'],l:'La Trésorerie',src:'AgendaCulturel',u:'https://06.agendaculturel.fr/concert/nice/'},
+{n:'Fakear, DJ set, Crossover Club',ty:'Soirée',d:['2027-01-29'],h:[],eve:1,l:'Frigo 16',src:'Panda Events',u:'https://www.panda-events.com/agenda/',adult:1},
+{n:'Play Azur Festival, eSport Arena',ty:'Jeux vidéo',d:['2027-04-17','2027-04-18'],h:[],l:'Palais des Expositions de Nice',x:'Tournois et défis de jeux vidéo.',src:'Play Azur',u:'https://playazur.fr/esport/'},
+{n:'Concert de Noël',ty:'Concert',d:[26],h:['17:00'],c:'Villeneuve-Loubet',l:'Église Saint-Christophe',ad:'70 avenue de l’Église Saint-Christophe',p:'20 €',src:'sortir06.fr',u:'https://www.sortir06.fr/agenda/par-mois/samedi-26-decembre-2026-concert-de-noel/'},
+{n:'Concert du Nouvel An',ty:'Concert',d:['2027-01-01'],h:['20:00'],c:'Antibes',l:'Théâtre Anthéa',src:'AgendaCulturel',u:'https://06.agendaculturel.fr/concert/antibes/concert-du-nouvel-an-1.html'},
+{n:'Étienne Daho',ty:'Concert',d:['2027-01-05','2027-01-06'],h:['20:00'],c:'Antibes',l:'Théâtre Anthéa',src:'Scènes du Sud',u:'https://scenesdusud.fr/spectacle/etienne-daho-antibes'},
+{n:'Le pas du monde',ty:'Spectacle',d:['2027-01-14','2027-01-15','2027-01-16'],h:[],c:'Antibes',l:'Théâtre Anthéa',src:'AgendaCulturel',u:'https://06.agendaculturel.fr/arts-du-spectacle/antibes/'},
+{n:'Festival International des Jeux',ty:'Jeux vidéo',d:['2027-02-26','2027-02-27','2027-02-28'],h:['10:00-19:00'],c:'Cannes',l:'Palais des Festivals',ad:'1 boulevard de la Croisette, 06400 Cannes',x:'Jeux de société, jeux vidéo et réalité virtuelle.',src:'Ville de Cannes',u:'https://www.festivaldesjeux-cannes.com/'}
+];
+for(const e of E){e.src??='Ville de Nice';e.d=e.d.map(x=>x>0?'2026-12-'+x:x);
+const g=(e.age||'').match(/\d+/g)?.map(Number)||[],up=/^(À partir|Dès)/.test(e.age||'');e.lo=g[0]??0;e.hi=up?99:g[1]??99;
+if(/céramique|Crèche|Ciné Mille|cupcake/.test(e.n))e.fam=1;
+if(/Nissa Slam|Hula|Nettoyage/.test(e.n)||['Visite','Atelier','Soirée'].includes(e.ty))e.meet=1;
+const kids=e.fam||/^(Parents et enfants|Enfants accomp|Enfants$)/.test(e.pub||'')||e.hi<13;
+e.moi=!e.sen&&!kids&&e.hi>=18&&e.ty!=='Jeux vidéo';
+e.ados=!e.sen&&!kids&&!e.adult&&e.lo<=17&&e.pub!=='Adultes'&&!['Animation','Soirée'].includes(e.ty);
+e.c??='Nice';if(e.k==='b'){e.x='Ballet sur la musique de Tchaïkovski, chorégraphie de Pontus Lidberg.';e.u='https://www.opera-nice.org/agenda/la-belle-au-bois-dormant-2026-2027/'}}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const D=(y,m,d)=>new Date(y,m,d),add=(d,n)=>D(d.getFullYear(),d.getMonth(),d.getDate()+n),same=(a,b)=>+a===+b;
+const F=(d,o)=>new Intl.DateTimeFormat('fr-FR',o).format(d),cap=s=>s[0].toUpperCase()+s.slice(1);
+const long=d=>cap(F(d,{weekday:'long',day:'numeric',month:'long',...(d.getFullYear()>2026&&{year:'numeric'})})).replace(/ 1 /,' 1er ');
+const hh=t=>t.split('-').map(x=>{const[a,b]=x.split(':');return +a+' h'+(b==='00'?'':' '+b)}).join(' à ');
+const NOW=new Date,TODAY=D(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()),TY=['Spectacle','Concert','Cinéma','Soirée','Exposition','Visite','Atelier','Animation','Jeux vidéo'];
+const iso=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),un=x=>{const[a,b,c]=x.split('-');return D(+a,b-1,+c)};
+const eve=e=>e.eve||(e.h[0]||'')>='18:00',W={moi:{'À deux':e=>['Spectacle','Concert','Cinéma','Soirée'].includes(e.ty),'Rencontrer du monde':e=>e.meet},ados:{}};
+let S={y:TODAY.getFullYear(),m:TODAY.getMonth(),d:TODAY.getDate(),q:'moi',day:false,eve:true,w:[],t:[],near:false,free:false};
+const cur=()=>D(S.y,S.m,S.d),set=d=>{S.y=d.getFullYear();S.m=d.getMonth();S.d=d.getDate()};
+let built='';
+function chips(){if(built===S.q)return;built=S.q;
+$('wish').innerHTML=Object.keys(W[S.q]).map((t,i)=>`<label class="ck"><input type="checkbox" id="w-${i}" value="${t}">${t}</label>`).join('')+'<label class="ck"><input type="checkbox" id="f-free">Gratuit</label>';
+$('types').innerHTML=TY.filter(t=>E.some(e=>e[S.q]&&e.ty===t)).map((t,i)=>`<label class="ck"><input type="checkbox" id="t-${i}" value="${t}">${t}<span></span></label>`).join('')}
+const on=d=>{const k=iso(d);return E.filter(e=>e.d.includes(k)).sort((a,b)=>(a.h[0]||'99').localeCompare(b.h[0]||'99'))};
+const base=e=>e[S.q]&&(eve(e)?S.eve:S.day)&&(!S.free||e.free)&&(!S.w.length||S.w.some(k=>W[S.q][k]?.(e)))&&(S.near||e.c==='Nice');
+const ok=e=>base(e)&&(!S.t.length||S.t.includes(e.ty));
+const days=()=>{const c=cur(),m=add(c,-((c.getDay()+6)%7));return[...Array(7)].map((_,i)=>add(m,i))};
+const row=(e,d)=>`<button class="ev${e.st==='Annulé'?' off':''}" data-e="${E.indexOf(e)}" data-d="${iso(d)}"><span class="t">${e.h.map(t=>hh(t.split('-')[0])).join(', ')}</span><span><b>${esc(e.n)}</b><small>${esc(e.l)}${e.c==='Nice'?'':', '+esc(e.c)}</small></span><span class="ty">${e.ty}${e.st?`<span class="tag">${e.st}</span>`:''}${e.free&&!e.st?'<span class="tag">Gratuit</span>':''}</span></button>`;
+const KEY='sorties-nice';try{const k=JSON.parse(localStorage.getItem(KEY)||'{}');if(k.q==='ados'){S.q='ados';S.day=true}S.near=!!k.near}catch{}
+function draw(){
+ try{localStorage.setItem(KEY,JSON.stringify({q:S.q,near:S.near}))}catch{}
+
+ chips();$('q-'+S.q).checked=true;$('m-day').checked=S.day;$('m-eve').checked=S.eve;$('h').textContent=S.q==='moi'?'Mes sorties à Nice':'Sorties avec mes ados';for(const i of $('wish').querySelectorAll('[id^=w]'))i.checked=S.w.includes(i.value);
+ const ds=days(),up=ds.filter(d=>d>=TODAY),a=ds[0],z=ds.at(-1);
+ $('per').textContent=`${a.getMonth()===z.getMonth()?a.getDate():F(a,{day:'numeric',month:'short'})} au ${F(z,{day:'numeric',month:'short'})}`;
+ $('prev').disabled=a<=TODAY;$('prev').style.opacity=a<=TODAY?.4:1;
+ const all=new Set(up.flatMap(on)),uniq=f=>new Set([...all].filter(f).map(e=>e.n)).size;
+ for(const i of $('types').querySelectorAll('input')){i.checked=S.t.includes(i.value);i.nextElementSibling.textContent=uniq(e=>base(e)&&e.ty===i.value)}
+$('f-free').checked=S.free;$('near').checked=S.near;$('wh').hidden=S.q==='ados';
+ const n=uniq(ok);$('count').textContent=n?n+(n>1?' événements':' événement'):'Aucun événement';
+ const act=S.t.length+S.w.length+!!S.free;for(const b of document.querySelectorAll('.clr'))b.hidden=!act;$('nf').hidden=!act;$('nf').textContent=act;$('fil').setAttribute('aria-label',act?`Filtres, ${act} actif${act>1?'s':''}`:'Filtres');$('see').textContent=n?`Voir ${n} événement${n>1?'s':''}`:'Aucun événement, fermer';
+ let h=ds.some(d=>same(d,TODAY))?'':`<button class="lk" data-jump="${iso(TODAY)}">Revenir à cette semaine</button>`;
+ for(const d of up){const l=on(d).filter(ok);if(l.length)h+=`<section class="day"><h2>${same(d,TODAY)?'Aujourd’hui, '+long(d).toLowerCase():long(d)}</h2>${l.map(e=>row(e,d)).join('')}</section>`}
+ if(!n){const nx=E.filter(ok).flatMap(e=>e.d).filter(x=>un(x)>z).sort()[0];h+=`<div class="empty"><p>Rien ne correspond cette semaine.${act?' ':!(S.day&&S.eve)?` Cochez aussi « ${S.day?'Soirée':'Journée'} » pour élargir.`:''}</p>${nx?`<button class="jump" data-jump="${nx}">Prochaine date : ${long(un(nx)).toLowerCase()}</button>`:''}${act?' <button class="lk" data-clr>Effacer les filtres</button>':''}</div>`}
+ $('out').innerHTML=h;
+}
+function open(e,d){
+ const day=un(d),oth=[...new Set(E.filter(o=>o.n===e.n).flatMap(o=>o.d))].filter(x=>x!==d).sort().map(x=>long(un(x)));
+ if(e.also)oth.push(e.also);
+ const f=[['Statut',e.st],['Date',long(day)],['Horaire',e.h.map(hh).join(', puis ')],['Durée',e.du],['Lieu',e.l],['Adresse',e.ad],['Commune',e.c!=='Nice'&&e.c],['Prix',e.p||(e.free&&'Gratuit')],['Public',e.pub],['Âge',e.age],['Réservation',e.res],['Autres dates',oth.join(', ')],['Source',e.src]].filter(x=>x[1]);
+ $('dty').textContent=e.ty;$('dt').textContent=e.n;
+ $('dbd').innerHTML='<dl>'+f.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')+'</dl>'+(e.x?`<p>${esc(e.x)}</p>`:'')+(e.u?`<p><a class="go" href="${esc(e.u)}" target="_blank" rel="noopener">${e.r?'Réserver':'Voir la page de l’événement'}</a></p>`:'');
+ $('dlg').showModal();$('dlg').scrollTop=0;
+}
+document.addEventListener('change',e=>{const i=e.target;if(i.id==='m-day'){S.day=i.checked;if(!S.day)S.eve=true}else if(i.id==='m-eve'){S.eve=i.checked;if(!S.eve)S.day=true}else if(i.name==='q'){S.q=i.value;S.eve=true;S.day=S.q==='ados';S.w=[];S.t=[]}else if(i.id==='near')S.near=i.checked;else if(i.id.startsWith('f-'))S[i.id.slice(2)]=i.checked;else{const k=i.id[0];S[k]=i.checked?[...S[k],i.value]:S[k].filter(x=>x!==i.value)}draw()});
+const move=n=>{const c=add(cur(),n*7);set(c<TODAY?TODAY:c);draw()};
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('fil').onclick=()=>{$('sh').showModal();$('sh').scrollTop=0};
+for(const b of document.querySelectorAll('.clr'))b.onclick=()=>{S.t=[];S.w=[];S.free=false;draw();(b.closest('dialog')?$('see'):$('fil')).focus()};
+$('out').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('clr' in b.dataset){S.t=[];S.w=[];S.free=false;draw();$('fil').focus()}else if(b.dataset.jump){set(un(b.dataset.jump));draw();$('next').focus()}else open(E[b.dataset.e],b.dataset.d)};
+if(!('closedBy' in HTMLDialogElement.prototype)){for(const g of document.querySelectorAll('dialog')){const o=e=>{const r=g.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom};let p=false;g.addEventListener('pointerdown',e=>p=o(e));g.addEventListener('pointerup',e=>{if(p&&o(e))g.close()})}}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);const start=s=>{if(s?.q)S={...S,...s};draw()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
