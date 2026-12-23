@@ -2,6 +2,7 @@ name: sonde-nice
 on:
   push:
     branches: [sonde]
+    paths: ['.github/workflows/sonde.yml']
 permissions:
   contents: write
 jobs:
@@ -9,25 +10,37 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Lire les agendas des lieux et leurs robots.txt
+      - name: Lire
         run: |
-          mkdir -p sonde-resultat
-          i=0
-          for url in \
-            https://fr.mamashelter.com/robots.txt https://fr.mamashelter.com/nice/agenda/ \
-            https://www.panda-events.com/robots.txt https://www.panda-events.com/agenda/ \
-            https://le109.nice.fr/robots.txt https://le109.nice.fr/ \
-            https://www.stockfish.nice.fr/robots.txt https://www.stockfish.nice.fr/ ; do
+          mkdir -p sonde-resultat; i=0
+          while read -r url; do
+            [ -z "$url" ] && continue
             i=$((i+1))
-            curl -sS -L --max-time 60 -A "sorties-nice (+https://github.com/$GITHUB_REPOSITORY)" \
-              -o "sonde-resultat/$i.txt" -w "$i $url %{http_code} %{size_download} %{url_effective}\n" \
-              "$url" >> sonde-resultat/codes.txt || echo "$i $url echec" >> sonde-resultat/codes.txt
+            curl -sS -L --max-time 60 -A "sorties-nice (+https://github.com/$GITHUB_REPOSITORY)" -o "sonde-resultat/$i.txt" -w "$i $url %{http_code} %{size_download} %{content_type} %{url_effective}\n" "$url" >> sonde-resultat/codes.txt || echo "$i $url echec" >> sonde-resultat/codes.txt
             sleep 2
-          done
-      - name: Enregistrer sur la branche temporaire
+          done <<'U'
+          https://www.data.gouv.fr/api/1/datasets/liste-des-evenements-publics-recenses-par-l-office-du-tourisme/
+          https://www.explorenicecotedazur.com/robots.txt
+          https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/
+          https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/page/2/
+          https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/
+          https://www.explorenicecotedazur.com/structure/le-dix-huit/
+          https://www.explorenicecotedazur.com/mentions-legales/
+          https://www.helloasso.com/robots.txt
+          https://www.helloasso.com/associations/dark-paca
+          https://www.frequence-sud.fr/rss.php
+          https://www.frequence-sud.fr/legal.php
+          https://www.frequence-sud.fr/local/Nice.html
+          https://www.frequence-sud.fr/recherche/agenda.php?search_art=soiree
+          https://www.nikaia.fr/robots.txt
+          https://www.nikaia.fr/
+          https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice
+          https://frenchyprod.fr/notre-agenda
+          https://www.explorenicecotedazur.com/sitemap_index.xml
+          https://www.explorenicecotedazur.com/?s=altherax
+          U
+      - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sonde-resultat
-          git commit -m "Essai de lecture"
-          git push origin HEAD:sonde
+          git add sonde-resultat && git commit -qm "Essai de lecture" && git push origin HEAD:sonde
