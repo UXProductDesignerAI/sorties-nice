@@ -116,5 +116,78 @@
   "x": "Jeux de société, jeux vidéo et réalité virtuelle.",
   "src": "Ville de Cannes",
   "u": "https://www.festivaldesjeux-cannes.com/"
+ },
+ {
+  "n": "Le nouvel an des Frenchy",
+  "ty": "Soirée",
+  "d": [
+   "2026-12-31"
+  ],
+  "h": [
+   "19:30-01:30"
+  ],
+  "l": "Allianz Riviera, salons VIP Est",
+  "ad": "Boulevard des Jardiniers, 06200 Nice",
+  "p": "25 à 45 €, 20 € pour les moins de 18 ans",
+  "x": "Chanson française et karaoké.",
+  "src": "Fréquence Sud",
+  "u": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice"
+ },
+ {
+  "n": "Athamay",
+  "ty": "Concert",
+  "d": [
+   "2027-01-09"
+  ],
+  "h": [],
+  "eve": 1,
+  "l": "Altherax",
+  "ad": "105 route de Canta Galet, 06200 Nice",
+  "p": "12 à 15 €",
+  "src": "HelloAsso",
+  "u": "https://www.helloasso.com/associations/dark-paca/evenements/concert-d-athamay"
+ },
+ {
+  "n": "Mother’s Cake et Yeast Machine",
+  "ty": "Concert",
+  "d": [
+   "2027-01-21"
+  ],
+  "h": [
+   "20:00"
+  ],
+  "l": "Altherax",
+  "ad": "105 route de Canta Galet, 06200 Nice",
+  "src": "Bandsintown",
+  "u": "https://www.bandsintown.com/fr/e/109218456-mother's-cake-at-altherax"
+ },
+ {
+  "n": "Divine Decadence et Gasoline Thrill",
+  "ty": "Concert",
+  "d": [
+   "2027-01-29"
+  ],
+  "h": [
+   "19:30"
+  ],
+  "l": "Altherax",
+  "ad": "105 route de Canta Galet, 06200 Nice",
+  "p": "8 € en prévente",
+  "src": "Bandsintown",
+  "u": "https://www.bandsintown.com/e/109124578-divine-decadence-at-altherax"
+ },
+ {
+  "n": "Christine Plays Viola et Numa Echos",
+  "ty": "Concert",
+  "d": [
+   "2027-03-13"
+  ],
+  "h": [],
+  "eve": 1,
+  "l": "Altherax",
+  "ad": "105 route de Canta Galet, 06200 Nice",
+  "p": "12 à 15 €",
+  "src": "HelloAsso",
+  "u": "https://www.helloasso.com/associations/dark-paca/evenements/concerts-de-christine-plays-viola-et-numa-echos"
  }
 ]
