@@ -1,141 +1,332 @@
-# As a condition of accessing this website, you agree to abide by the following
-# content signals:
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'agenda de votre commune sur votre site, gratuitement – Scènes du Sud</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mairies, salles, associations : affichez sur votre site les prochains spectacles et rendez-vous de votre commune, mis à jour chaque nuit. Gratuit, sans inscription, sans cookie.">
+  <link rel="canonical" href="https://scenesdusud.fr/integrer.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #131313; --surface: #1c1b1b; --surface2: #252323; --line: rgba(255,255,255,.09);
+      --orange: #FF5722; --orange-soft: rgba(255,87,34,.14);
+      --text: #E5E2E1; --muted: #a29b97;
+      --paper: #f4f4f1; --ink: #23211f;
+      --font-h: 'Space Grotesk', system-ui, sans-serif; --font-b: 'Manrope', system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-b); font-size: 1rem; line-height: 1.6; }
+    a { color: var(--orange); }
+    :focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
 
-# (a)  If a Content-Signal = yes, you may collect content for the corresponding
-#      use.
-# (b)  If a Content-Signal = no, you may not collect content for the
-#      corresponding use.
-# (c)  If the website operator does not include a Content-Signal for a
-#      corresponding use, the website operator neither grants nor restricts
-#      permission via Content-Signal with respect to the corresponding use.
+    nav { border-bottom: 1px solid var(--line); padding: .8rem 1.5rem; display: flex; align-items: center; }
+    .brand { font-family: var(--font-h); font-weight: 700; color: var(--text); text-decoration: none;
+             display: flex; align-items: center; gap: .5rem; }
+    .brand::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+    .nav-back { margin-left: auto; font-size: .85rem; color: var(--muted); text-decoration: none; }
+    .nav-back:hover { color: var(--text); }
 
-# The content signals and their meanings are:
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
 
-# search:   building a search index and providing search results (e.g., returning
-#           hyperlinks and short excerpts from your website's contents). Search does not
-#           include providing AI-generated search summaries.
-# ai-input: inputting content into one or more AI models (e.g., retrieval
-#           augmented generation, grounding, or other real-time taking of content for
-#           generative AI search answers).
-# ai-train: training or fine-tuning AI models.
-# use:      how AI systems may consume the content (immediate, reference, or full).
+    /* ── Haut de page : texte + configurateur | apercu ───────────────── */
+    .top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem;
+           align-items: start; padding: 3.5rem 0 3rem; }
+    .eyebrow { font-family: var(--font-h); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+               color: var(--orange); margin-bottom: .9rem; }
+    h1 { font-family: var(--font-h); font-weight: 700; font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.05;
+         letter-spacing: -.01em; text-wrap: balance; margin-bottom: 1.1rem; }
+    .lead { color: var(--muted); font-size: 1.08rem; max-width: 52ch; margin-bottom: 1.6rem; }
+    .promesses { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2.2rem; list-style: none; }
+    .promesses li { font-size: .85rem; padding: .3rem .75rem; border-radius: 999px; background: var(--surface2);
+                    border: 1px solid var(--line); }
 
-# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
-# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
-# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+    .config { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem; }
+    .config-ligne { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between;
+                    margin-bottom: 1rem; }
+    .seg { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+    .seg input { position: absolute; opacity: 0; pointer-events: none; }
+    .seg label { padding: .38rem .95rem; border-radius: 999px; font-size: .9rem; cursor: pointer; color: var(--muted);
+                 transition: background .15s, color .15s; }
+    .seg input:checked + label { background: var(--orange); color: #fff; font-weight: 600; }
+    .seg input:focus-visible + label { outline: 2px solid var(--orange); outline-offset: 2px; }
+    .seg-titre { font-size: .82rem; color: var(--muted); margin-right: .4rem; }
+    .nb { display: flex; align-items: center; }
 
-# BEGIN Cloudflare Managed content
+    .cherche { position: relative; }
+    .cherche input { width: 100%; font: inherit; font-size: 1.05rem; color: var(--text); background: var(--bg);
+                     border: 1px solid rgba(255,255,255,.16); border-radius: 10px; padding: .8rem 1rem .8rem 2.6rem; }
+    .cherche input::placeholder { color: #77706c; }
+    .cherche svg { position: absolute; left: .9rem; top: 50%; transform: translateY(-50%); width: 18px; height: 18px;
+                   stroke: var(--muted); fill: none; stroke-width: 2; }
+    .resultats { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 10; background: var(--surface2);
+                 border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: none;
+                 box-shadow: 0 16px 40px rgba(0,0,0,.45); max-height: 320px; overflow-y: auto; }
+    .resultats.ouvert { display: block; }
+    .resultats button { width: 100%; display: flex; justify-content: space-between; gap: 1rem; text-align: left;
+                        background: none; border: 0; border-top: 1px solid var(--line); color: var(--text);
+                        font: inherit; padding: .65rem 1rem; cursor: pointer; }
+    .resultats button:first-child { border-top: 0; }
+    .resultats button:hover, .resultats button:focus-visible { background: var(--orange-soft); outline: none; }
+    .resultats small { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .resultats .rien { padding: .75rem 1rem; color: var(--muted); font-size: .9rem; }
+    .choisi { margin-top: .8rem; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
+    .choisi strong { color: var(--text); }
 
+    /* La fausse fenetre de site */
+    .fenetre { background: var(--paper); color: var(--ink); border-radius: 12px; overflow: hidden;
+               box-shadow: 0 30px 70px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.06); }
+    .fenetre-barre { display: flex; align-items: center; gap: .45rem; padding: .65rem .9rem; background: #e4e3df; }
+    .fenetre-barre i { width: 10px; height: 10px; border-radius: 50%; background: #c9c7c2; display: block; }
+    .fenetre-url { margin-left: .6rem; flex: 1; background: #fff; border-radius: 6px; padding: .2rem .7rem;
+                   font-size: .78rem; color: #6b6762; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .fenetre-page { padding: 1.4rem 1.5rem 1.6rem; font-family: Georgia, 'Times New Roman', serif; font-size: .95rem; }
+    .fenetre-entete { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+                      border-bottom: 3px solid #2f6f4f; padding-bottom: .5rem; margin-bottom: 1.1rem; }
+    .fenetre-entete b { font-size: 1.15rem; }
+    .fenetre-entete span { font-size: .8rem; color: #6b6762; font-family: var(--font-b); }
+    .fenetre-page a { color: #1c5fa8; }
+    .fenetre-attente { color: #6b6762; font-family: var(--font-b); font-size: .95rem; padding: 2.5rem 0; text-align: center; }
+    .legende { margin-top: .8rem; font-size: .82rem; color: var(--muted); text-align: center; }
 
-User-agent: *
-Content-Signal: search=yes,ai-train=no,use=reference
-Allow: /
+    /* ── Le code ───────────────────────────────────────────────── */
+    .code { padding: 0 0 3rem; }
+    .code-boite { background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+                  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: center; padding: 1.4rem; }
+    .code h2, .faq h2 { font-family: var(--font-h); font-size: 1.35rem; font-weight: 600; margin-bottom: .35rem; }
+    .code p { color: var(--muted); font-size: .95rem; margin-bottom: 1rem; max-width: 70ch; }
+    pre { background: #0c0c0c; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; overflow-x: auto;
+          font: .8rem/1.6 ui-monospace, 'Cascadia Mono', Consolas, monospace; color: #d9d6d3; white-space: pre; }
+    pre .t { color: #ff8a65; } pre .v { color: #9ccc65; }
+    .copier { font-family: var(--font-h); font-weight: 600; font-size: 1rem; background: var(--orange); color: #fff;
+              border: 0; border-radius: 10px; padding: .95rem 1.6rem; cursor: pointer; white-space: nowrap;
+              transition: transform .1s, opacity .15s; }
+    .copier:hover { opacity: .92; } .copier:active { transform: scale(.98); }
+    .copier[disabled] { opacity: .35; cursor: default; }
+    .ok { display: block; margin-top: .6rem; font-size: .85rem; color: var(--muted); text-align: center; min-height: 1.3em; }
+    .outils { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-size: .85rem; color: var(--muted); }
+    .outils b { color: var(--text); font-weight: 600; }
 
-# Training crawlers
-User-agent: Amazonbot
-Disallow: /
+    /* ── Questions ─────────────────────────────────────────────── */
+    .faq { padding: 0 0 4.5rem; }
+    .faq-grille { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1rem; }
+    details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; }
+    summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; color: var(--orange); font-family: var(--font-h); font-size: 1.2rem; line-height: 1; }
+    details[open] summary::after { content: '–'; }
+    details p { color: var(--muted); font-size: .93rem; margin-top: .6rem; }
 
-User-agent: Applebot-Extended
-Disallow: /
+    @media (max-width: 900px) {
+      .top { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
+      .code-boite { grid-template-columns: 1fr; }
+      .faq-grille { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
 
-User-agent: Bytespider
-Disallow: /
+  <nav>
+    <a href="/" class="brand">Scènes du Sud</a>
+    <a href="/" class="nav-back">← Retour à l'accueil</a>
+  </nav>
 
-User-agent: CCBot
-Disallow: /
+  <main class="wrap">
 
-User-agent: ClaudeBot
-Disallow: /
+    <section class="top">
+      <div>
+        <p class="eyebrow">Pour les mairies, salles et associations</p>
+        <h1>L'agenda de votre commune, sur votre site.</h1>
+        <p class="lead">Affichez les prochains spectacles, concerts et rendez-vous de votre commune ou de votre salle. La liste se met à jour toute seule, chaque nuit.</p>
+        <ul class="promesses">
+          <li>Gratuit</li><li>Sans inscription</li><li>Sans cookie</li><li>À jour chaque nuit</li>
+        </ul>
 
-User-agent: Diffbot
-Disallow: /
+        <div class="config">
+          <div class="config-ligne">
+            <div class="seg" role="radiogroup" aria-label="Type d'agenda">
+              <input type="radio" name="genre" id="g-commune" value="commune" checked><label for="g-commune">Une commune</label>
+              <input type="radio" name="genre" id="g-salle" value="salle"><label for="g-salle">Une salle</label>
+            </div>
+            <div class="nb">
+              <span class="seg-titre" id="nb-titre">Dates affichées</span>
+              <div class="seg" role="radiogroup" aria-labelledby="nb-titre">
+                <input type="radio" name="nombre" id="n3" value="3"><label for="n3">3</label>
+                <input type="radio" name="nombre" id="n5" value="5" checked><label for="n5">5</label>
+                <input type="radio" name="nombre" id="n10" value="10"><label for="n10">10</label>
+              </div>
+            </div>
+          </div>
+          <div class="cherche">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="cherche" placeholder="Le nom de votre commune…" autocomplete="off"
+                   aria-label="Rechercher votre commune ou votre salle" aria-controls="resultats">
+            <div class="resultats" id="resultats" role="listbox"></div>
+          </div>
+          <p class="choisi" id="choisi" aria-live="polite"></p>
+        </div>
+      </div>
 
-User-agent: Google-Extended
-Disallow: /
+      <div>
+        <div class="fenetre" aria-label="Aperçu sur un site">
+          <div class="fenetre-barre"><i></i><i></i><i></i><span class="fenetre-url" id="url">votre-site.fr/agenda</span></div>
+          <div class="fenetre-page">
+            <div class="fenetre-entete"><b id="entete">Agenda</b><span>votre site</span></div>
+            <div id="apercu"><p class="fenetre-attente">Choisissez une commune ou une salle : l'aperçu s'affiche ici.</p></div>
+          </div>
+        </div>
+        <p class="legende">Le bloc reprend la police et les couleurs de liens de votre site.</p>
+      </div>
+    </section>
 
-User-agent: GPTBot
-Disallow: /
+    <section class="code" aria-labelledby="code-titre">
+      <div class="code-boite">
+        <div>
+          <h2 id="code-titre">Copiez ce code dans votre page</h2>
+          <p>Collez-le là où l'agenda doit apparaître, dans un bloc « HTML » ou « code ». Vous n'aurez plus jamais à y toucher.</p>
+          <pre id="code" aria-live="polite">Choisissez d'abord une commune ou une salle.</pre>
+          <div class="outils"><span>Marche avec <b>WordPress</b> (bloc HTML personnalisé)</span><span><b>Wix</b> (Intégrer un code)</span><span><b>Jimdo</b>, <b>Site Google</b>, sites de mairie…</span></div>
+        </div>
+        <div>
+          <button class="copier" id="copier" disabled>Copier le code</button>
+          <span class="ok" id="ok" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
 
-User-agent: omgili
-Disallow: /
+    <section class="faq" aria-labelledby="faq-titre">
+      <h2 id="faq-titre">Vos questions</h2>
+      <div class="faq-grille">
+        <details><summary>Est-ce vraiment gratuit ?</summary><p>Oui, sans inscription et sans limite de durée. En échange, l'agenda renvoie vers les pages de Scènes du Sud.</p></details>
+        <details><summary>D'où viennent les dates ?</summary><p>Des sources publiques que Scènes du Sud rassemble chaque nuit : offices de tourisme, salles, billetteries, associations. Ce sont les mêmes que sur nos pages.</p></details>
+        <details><summary>Une date est fausse ou manque ?</summary><p>Proposez votre événement ou signalez l'erreur avec notre <a href="/proposer.html">formulaire</a> : la correction apparaîtra aussi dans votre agenda.</p></details>
+        <details><summary>Et la vie privée de nos visiteurs ?</summary><p>Aucun cookie, rien d'enregistré dans le navigateur, ni statistiques ni publicité. Vous n'avez rien à ajouter à votre bandeau de consentement.</p></details>
+        <details><summary>Est-ce que ça ralentit notre site ?</summary><p>Non : l'agenda se charge après votre page et ne pèse que quelques kilo-octets. S'il ne pouvait pas s'afficher, un simple lien vers l'agenda resterait à sa place.</p></details>
+        <details><summary>Notre commune n'apparaît pas ?</summary><p>Elle n'a sans doute encore aucun événement chez nous. Envoyez-nous vos rendez-vous avec le <a href="/proposer.html">formulaire</a> : la commune apparaîtra dès le lendemain.</p></details>
+      </div>
+    </section>
 
-User-agent: anthropic-ai
-Disallow: /
+  </main>
 
-User-agent: Claude-Web
-Disallow: /
+  <script src="/widget/d/liste-commune.js"></script>
+  <script src="/widget/d/liste-salle.js"></script>
+  <script src="/widget/agenda.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var BASE = "https://scenesdusud.fr";
+    var LISTE = window.SDSListe || {};
+    var DEMO = ["commune", "cotignac"];          // ce que montre la page a l'arrivee
+    var choix = null;                             // [genre, slug, nom, n]
+    var $ = function (id) { return document.getElementById(id); };
+    function val(nom) { return document.querySelector("input[name=" + nom + "]:checked").value; }
+    function sansAccent(s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+    function de(nom) { return (/^[AEIOUÀÂÄÉÈÊËÎÏÔÖÙÛÜaeiouàâäéèêëîïôöùûü]/.test(nom) ? "d'" : "de ") + nom; }
+    function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+    function trouver(g, slug) { return (LISTE[g] || []).filter(function (y) { return y[0] === slug; })[0]; }
 
-User-agent: cohere-ai
-Disallow: /
+    function chercher() {
+      var q = sansAccent($("cherche").value.trim()), g = val("genre"), r = $("resultats");
+      r.textContent = "";
+      if (q.length < 2) { r.classList.remove("ouvert"); return; }
+      var mots = q.split(/\s+/);
+      var trouves = (LISTE[g] || []).filter(function (x) {
+        var h = sansAccent(x[1] + " " + x[0].replace(/-/g, " "));
+        return mots.every(function (m) { return h.indexOf(m) >= 0; });
+      }).sort(function (a, b) { return b[2] - a[2]; }).slice(0, 10);
+      if (!trouves.length) {
+        var p = document.createElement("p"); p.className = "rien";
+        p.textContent = "Rien trouvé. Essayez un autre nom, ou « " + (g === "salle" ? "Une commune" : "Une salle") + " ».";
+        r.appendChild(p);
+      }
+      trouves.forEach(function (x) {
+        var b = document.createElement("button"); b.type = "button"; b.setAttribute("role", "option");
+        var n = document.createElement("span");
+        n.textContent = x[1] + (g === "salle" ? " · " + x[0].split("-").slice(-1)[0].replace(/^./, function (c) { return c.toUpperCase(); }) : "");
+        var s = document.createElement("small");
+        s.textContent = x[2] ? x[2] + " date" + (x[2] > 1 ? "s" : "") + " à venir" : "rien pour l'instant";
+        b.appendChild(n); b.appendChild(s);
+        b.addEventListener("click", function () { choisir(g, x[0], x[1], x[2]); $("copier").focus(); });
+        r.appendChild(b);
+      });
+      r.classList.add("ouvert");
+    }
 
-User-agent: MistralAI-Training
-Disallow: /
+    function choisir(g, slug, nom, n) {
+      choix = [g, slug, nom, n];
+      $("resultats").classList.remove("ouvert");
+      $("cherche").value = nom;
+      var c = $("choisi"); c.textContent = "";
+      var s = document.createElement("strong"); s.textContent = nom; c.appendChild(s);
+      c.appendChild(document.createTextNode(n ? " — " + n + " date" + (n > 1 ? "s" : "") + " à venir" : " — rien d'annoncé pour l'instant"));
+      majCode();
+    }
 
-User-agent: meta-externalagent
-Disallow: /
+    function majCode() {
+      if (!choix) return;
+      var g = choix[0], slug = choix[1], nom = choix[2], nb = val("nombre");
+      var page = BASE + (g === "commune" ? "/agenda/" : "/salle/") + slug;
+      var texte = g === "commune" ? "Tout l'agenda " + de(nom) + " sur Scènes du Sud" : nom + " : la programmation sur Scènes du Sud";
+      var brut = '<div class="sds-agenda" data-' + g + '="' + slug + '" data-nombre="' + nb + '">\n'
+               + '  <a href="' + page + '">' + esc(texte) + '</a>\n'
+               + '</div>\n'
+               + '<script src="' + BASE + '/widget/agenda.js" async><\/script>';
+      $("code").dataset.brut = brut;
+      $("code").innerHTML = esc(brut).replace(/(&lt;\/?)([a-z]+)/g, '$1<span class="t">$2</span>')
+                                     .replace(/(&quot;[^&]*&quot;)/g, '<span class="v">$1</span>');
+      $("copier").disabled = false; $("ok").textContent = "";
+      $("entete").textContent = g === "commune" ? "Agenda — " + nom : "Programmation — " + nom;
+      $("url").textContent = "votre-site.fr/agenda";
+      var ap = $("apercu"); ap.textContent = "";
+      var d = document.createElement("div"); d.className = "sds-agenda";
+      d.setAttribute("data-" + g, slug); d.setAttribute("data-nombre", nb);
+      var a = document.createElement("a"); a.href = page; a.textContent = texte; d.appendChild(a);
+      ap.appendChild(d);
+      if (window.SDSAgenda && SDSAgenda.chercher) SDSAgenda.chercher();
+    }
 
-User-agent: GoogleOther
-Disallow: /
+    $("cherche").addEventListener("input", chercher);
+    $("cherche").addEventListener("focus", function () { if (this.value && !choix) chercher(); });
+    $("cherche").addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { var b = $("resultats").querySelector("button"); if (b) { e.preventDefault(); b.focus(); } }
+      if (e.key === "Escape") $("resultats").classList.remove("ouvert");
+    });
+    $("resultats").addEventListener("keydown", function (e) {
+      var t = e.target; if (t.tagName !== "BUTTON") return;
+      if (e.key === "ArrowDown" && t.nextElementSibling) { e.preventDefault(); t.nextElementSibling.focus(); }
+      if (e.key === "ArrowUp") { e.preventDefault(); (t.previousElementSibling || $("cherche")).focus(); }
+      if (e.key === "Escape") { $("resultats").classList.remove("ouvert"); $("cherche").focus(); }
+    });
+    document.addEventListener("click", function (e) { if (!e.target.closest(".cherche")) $("resultats").classList.remove("ouvert"); });
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=nombre]"), function (r) { r.addEventListener("change", majCode); });
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=genre]"), function (r) {
+      r.addEventListener("change", function () {
+        $("cherche").placeholder = val("genre") === "salle" ? "Le nom de votre salle…" : "Le nom de votre commune…";
+        $("cherche").value = ""; $("cherche").focus(); chercher();
+      });
+    });
+    $("copier").addEventListener("click", function () {
+      var t = $("code").dataset.brut || "";
+      var fini = function () { $("ok").textContent = "Copié ! Collez-le dans votre page."; };
+      var secours = function () {
+        var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); fini(); } catch (e) { $("ok").textContent = "Sélectionnez le code et copiez-le."; }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(fini, secours); else secours();
+    });
 
-User-agent: Baiduspider
-Disallow: /
+    // Arrivee depuis une page agenda ou salle (/integrer.html?commune=cotignac), sinon la demo.
+    var p = new URLSearchParams(location.search), depart = null;
+    ["commune", "salle"].forEach(function (g) { var s = p.get(g); if (s && trouver(g, s)) depart = [g, s]; });
+    depart = depart || DEMO;
+    var x = trouver(depart[0], depart[1]);
+    if (x) { document.querySelector("input[name=genre][value=" + depart[0] + "]").checked = true; choisir(depart[0], x[0], x[1], x[2]); }
+  })();
+  </script>
 
-User-agent: PetalBot
-Disallow: /
-
-User-agent: AwarioSmartBot
-User-agent: AwarioRssBot
-Disallow: /
-
-User-agent: Google-CloudVertexBot
-Disallow: /
-
-User-agent: QualifiedBot
-Disallow: /
-
-User-agent: Cotoyogi
-Disallow: /
-
-User-agent: ICC-Crawler
-Disallow: /
-
-User-agent: atlassian-bot
-Disallow: /
-
-User-agent: FishBot
-Disallow: /
-
-User-agent: BorderxBot
-Disallow: /
-
-User-agent: NavuBot
-Disallow: /
-
-User-agent: SemrushBot-SWA
-Disallow: /
-
-User-agent: WARDBot
-Disallow: /
-
-User-agent: magpie-crawler
-Disallow: /
-
-User-agent: KimiBot
-Disallow: /
-
-User-agent: CitibotSiteCrawler
-Disallow: /
-
-# END Cloudflare Managed Content
-
-# 30/11/2026 : robots d'IA de Meta bloques (entrainement et index de Meta AI ; 0 visite venue de Meta AI en novembre).
-# facebookexternalhit (apercus des partages Facebook/Instagram) reste autorise.
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: meta-webindexer
-Disallow: /
-
-User-agent: *
-Allow: /
-Sitemap: https://scenesdusud.fr/sitemap.xml
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e9214f2d846b90',t:'MTc5ODA0NzQwMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e9214f2d846b90',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

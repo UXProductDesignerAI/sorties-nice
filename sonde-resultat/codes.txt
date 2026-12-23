@@ -1,8 +1,6 @@
-1 https://www.data.gouv.fr/api/1/datasets/?q=datatourisme&page_size=10 200 138459 application/json https://www.data.gouv.fr/api/1/datasets/?q=datatourisme&page_size=10
-2 https://scenesdusud.fr/robots.txt 200 3038 text/plain; charset=utf-8 https://scenesdusud.fr/robots.txt
-3 https://scenesdusud.fr/salle/altherax-music-nice 200 37625 text/html https://scenesdusud.fr/salle/altherax-music-nice
-4 https://scenesdusud.fr/mentions-legales 200 11799 text/html https://scenesdusud.fr/mentions-legales
-5 https://www.jds.fr/robots.txt 200 63 text/plain;charset=UTF-8 https://www.jds.fr/robots.txt
-6 https://www.bandsintown.com/robots.txt 200 4500 text/plain; charset=utf-8 https://www.bandsintown.com/robots.txt
-7 https://www.nikaia.fr/programmation?&page_programmation=7 200 34581 text/html; charset=UTF-8 https://www.nikaia.fr/programmation?&page_programmation=7
-8 https://www.nikaia.fr/programmation?page_programmation=2 200 41649 text/html; charset=UTF-8 https://www.nikaia.fr/programmation?page_programmation=2
+1 https://scenesdusud.fr/integrer.html?salle=altherax-music-nice 200 23331 text/html https://scenesdusud.fr/integrer.html?salle=altherax-music-nice
+2 https://scenesdusud.fr/integrer.html 200 23331 text/html https://scenesdusud.fr/integrer.html
+3 https://scenesdusud.fr/salle 200 144868 text/html https://scenesdusud.fr/salle/
+4 https://scenesdusud.fr/agenda/nice 200 167693 text/html https://scenesdusud.fr/agenda/nice
+5 https://www.nikaia.fr/page/mentions-legales 200 14945 text/html; charset=UTF-8 https://www.nikaia.fr/page/mentions-legales
+6 https://www.nikaia.fr/programmation?page_programmation=6 200 40622 text/html; charset=UTF-8 https://www.nikaia.fr/programmation?page_programmation=6

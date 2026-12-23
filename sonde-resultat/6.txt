@@ -1,222 +1,1092 @@
-# As a condition of accessing this website, you agree to abide by the following
-# content signals:
+<!doctype html>
+<html class="no-js" lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                        
+        <title>Toute la programmation | Palais Nikaïa</title>
+    <meta name="description" content="Toute la programmation du palais Nikaïa, salle de spectacle grande capacité à Nice. Concert, spectacle, humour, comédie musicale, festival, sport, salon, foire et exposition.">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Toute la programmation | Palais Nikaïa">
+    <meta property="og:description" content="Toute la programmation du palais Nikaïa, salle de spectacle grande capacité à Nice. Concert, spectacle, humour, comédie musicale, festival, sport, salon, foire et exposition.">
+    <meta property="og:url" content="https://www.nikaia.fr">
+    <meta property="og:site_name" content="Palais Nikaïa">
+    <meta property="og:image" content="https://www.nikaia.fr/files/nikaia-share-default.png">
+    <meta name="robots" content="index, follow">
 
-# (a)  If a Content-Signal = yes, you may collect content for the corresponding
-#      use.
-# (b)  If a Content-Signal = no, you may not collect content for the
-#      corresponding use.
-# (c)  If the website operator does not include a Content-Signal for a
-#      corresponding use, the website operator neither grants nor restricts
-#      permission via Content-Signal with respect to the corresponding use.
+    <link rel=icon href="/theme/nikaia/images/favicon.png" sizes="32x32" type="image/png">
 
-# The content signals and their meanings are:
+    
+    <link href="https://fonts.googleapis.com/css?family=Hind:400,700|Roboto:400,400i,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/motion-ui@1.2.3/dist/motion-ui.min.css" />
+    <link rel="stylesheet" href="/theme/nikaia/css/app.css?v=2026">
+	
+	<!-- Matomo -->
+	<script>
+	  var _paq = window._paq = window._paq || [];
+	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+	  _paq.push(["disableCookies"]);
+	  _paq.push(['trackPageView']);
+	  _paq.push(['enableLinkTracking']);
+	  (function() {
+		var u="https://stats.nice.fr/";
+		_paq.push(['setTrackerUrl', u+'matomo.php']);
+		_paq.push(['setSiteId', '47']);
+		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+		g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+	  })();
+	</script>
+	<!-- End Matomo Code -->
 
-# search:   building a search index and providing search results (e.g., returning
-#           hyperlinks and short excerpts from your website's contents). Search does not
-#           include providing AI-generated search summaries.
-# ai-input: inputting content into one or more AI models (e.g., retrieval
-#           augmented generation, grounding, or other real-time taking of content for
-#           generative AI search answers).
-# ai-train: training or fine-tuning AI models.
-# use:      how AI systems may consume the content (immediate, reference, or full).
+	<meta name="generator" content="Bolt">
+	<link rel="canonical" href="https://www.nikaia.fr/programmation">
+</head>
 
-# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
-# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
-# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+<body>
 
-# BEGIN Cloudflare Managed content
+<header>
+
+    <nav class="menu-accessibilite" aria-label="Liens d'accès rapide">
+        <ul class="acces-rapide">
+            <li><a href="#zone-contenu">Aller au contenu</a></li>
+            <li><a href="#menu">Aller au menu</a></li>
+            <li><a href="#focus" class="show-searchform">Aller à la recherche</a></li>
+        </ul>
+    </nav>
 
 
-User-agent: *
-Content-Signal: search=yes,ai-train=no,use=reference
-Allow: /
+    <div class="grid-container border-b">
 
-# Training crawlers
-User-agent: Amazonbot
-Disallow: /
+    <div class="accesdirect grid-x align-center-middle">
 
-User-agent: Applebot-Extended
-Disallow: /
 
-User-agent: Bytespider
-Disallow: /
+        <div class="cell small-12 show-for-small-only border-b pb05">
 
-User-agent: CCBot
-Disallow: /
+            <div class="logo">
+                <a href="/">
+                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </a>
+            </div>
 
-User-agent: ClaudeBot
-Disallow: /
+        </div>
 
-User-agent: Diffbot
-Disallow: /
+        <div class="cell small-6 medium-4">
 
-User-agent: Google-Extended
-Disallow: /
+            <ul class="contact-list">
+                <li title="Téléphone"><i class="fa-solid fa-square-phone"></i><span class="show-for-sr">Téléphone</span> <span class="smaller">+33(0)4 89 98 29 99</span></li>
+                                <li title="Courriel"><i class="fa-solid fa-envelope"></i></i><span class="show-for-sr">Courriel</span> <span class="smaller">info@nikaia.fr</span></li>
+            </ul>
 
-User-agent: GPTBot
-Disallow: /
+        </div>
 
-User-agent: omgili
-Disallow: /
+        <div class="cell medium-4 show-for-medium">
 
-User-agent: anthropic-ai
-Disallow: /
+            <div class="logo">
+                <a href="/">
+                    <img src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </a>
+            </div>
 
-User-agent: Claude-Web
-Disallow: /
+        </div>
 
-User-agent: cohere-ai
-Disallow: /
+        <div class="cell small-6 medium-4">
 
-User-agent: MistralAI-Training
-Disallow: /
+            <div class="grid-x align-right align-middle">
 
-User-agent: meta-externalagent
-Disallow: /
+                <div class="cell small-12 medium-6">
 
-User-agent: GoogleOther
-Disallow: /
+                    <ul class="picto-list">
+                        <li>
+                            <a href="/page/acces" title="Venir au Palais Nikaïa">
+                                <i class="fa-solid fa-location-dot fa-xl"></i><span class="show-for-sr">Venir au Palais Nikaïa</span>
+                            </a>
+                        </li>
+                        <li>
+                            <button class="show-searchform"><i class="fa-solid fa-magnifying-glass fa-xl"></i><span class="show-for-sr">Rechercher</span></button>
+                        </li>
+                    </ul>
 
-User-agent: Baiduspider
-Disallow: /
+                </div>
 
-User-agent: PetalBot
-Disallow: /
+                <div class="cell small-12 medium-6">
 
-User-agent: AwarioSmartBot
-User-agent: AwarioRssBot
-Disallow: /
+                    <ul class="picto-list">
+                        <li>
+                            <a target="_blank" href="https://www.facebook.com/palaisnikaia/" title="Nous suivre sur facebook (nouvel onglet)">
+                                <i class="fa-brands fa-square-facebook fa-xl"></i><span class="show-for-sr">Nous suivre sur facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://x.com/palaisnikaia" title="Nous suivre sur twitter (nouvel onglet)">
+                                <i class="fa-brands fa-square-x-twitter fa-xl"></i><span class="show-for-sr">Nous suivre sur X</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://www.instagram.com/palaisnikaia/" title="Nous suivre sur Instagram (nouvel onglet)">
+                                <i class="fa-brands fa-square-instagram fa-xl"></i><span class="show-for-sr">Nous suivre sur Instagram</span>
+                            </a>
+                        </li>
+                    </ul>
 
-User-agent: Google-CloudVertexBot
-Disallow: /
+                </div>
 
-User-agent: QualifiedBot
-Disallow: /
+            </div>
 
-User-agent: Cotoyogi
-Disallow: /
+        </div>
 
-User-agent: ICC-Crawler
-Disallow: /
+    </div>
 
-User-agent: atlassian-bot
-Disallow: /
+</div>
 
-User-agent: FishBot
-Disallow: /
 
-User-agent: BorderxBot
-Disallow: /
+<form id="searchform" class="searchclass" method="get" action="/search" enctype="text/plain">
 
-User-agent: NavuBot
-Disallow: /
+    <div class="grid-container border-b">
 
-User-agent: SemrushBot-SWA
-Disallow: /
+        <div class="grid-x align-center">
 
-User-agent: WARDBot
-Disallow: /
+            <div class="cell small-12 medium-6 large-4">
 
-User-agent: magpie-crawler
-Disallow: /
+                <div class="input-group">
 
-User-agent: KimiBot
-Disallow: /
+                    <label for="focus" class="show-for-sr">Votre recherche</label>
+                    <input id="focus" class="input-group-field" type="search" value="" placeholder="Recherche …" name="search">
+                    <div class="input-group-button">
+                        <input type="submit" class="button" value="Rechercher">
+                    </div>
 
-User-agent: CitibotSiteCrawler
-Disallow: /
+                </div>
 
-# END Cloudflare Managed Content
+            </div>
 
-User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=no
-Disallow: /forgot_password
+        </div>
 
-Disallow: /*/trackers
-Disallow: /*/mixtape
+    </div>
 
-Disallow: /fan/*
+</form>
 
-Disallow: /event/*/who_went
-Disallow: /event/*/whos_interested
-Disallow: /event/*/seller_frame
-Disallow: /*/rss
-Disallow: /*/listen
+<div class="title-bar" data-responsive-toggle="main-menu" data-hide-for="medium">
+    <button class="menu-icon" type="button" data-toggle="example-menu"></button>
+    <div class="title-bar-title">Menu</div>
+</div>
 
-Disallow: /*/facebookapp
-Disallow: /*/opengraph
-Disallow: /track/*
-Disallow: /sweepstakes/*
-Disallow: /androidapp
-Disallow: /iphone
-Disallow: /iphoneapp
-Disallow: /signup
-Disallow: /login
+<div data-sticky-container>
 
-Disallow: /facebook/*
-Disallow: /users/*
-Disallow: /event/new
+    <nav id="main-menu" data-sticky data-options="marginTop:0;" data-anchor="ancre-menu">
 
-Disallow: /notifications/*
-Disallow: /n/*
-Disallow: /unsubscribe/*
+        
+    
 
-Disallow: /t/
-Disallow: /*/t/
-Disallow: /l/
-Disallow: /*/l/
-Disallow: /bt/
+<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
+    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
+                    <li class="index-1 first
+    "><a href="/programmation" title="" class="" >Programmation</a></li>
+                        <li class="index-2
+    "><a href="/actualites" title="" class="" >Actualités</a></li>
+                        <li class="index-3 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
+    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
+    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
+    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
+    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
+    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
+    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
+                        <li class="index-4 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
+    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
+                        <li class="index-5 last
+    "><a href="/page/contact" title="" class="" >Contact</a></li>
+    </ul>
+        
+    </nav>
 
-Disallow: /w/
-Disallow: /*/w/
-Disallow: */choose-dates/
+</div>
 
-Disallow: /opt-out
-Disallow: /oauth/facebook
 
-Disallow: /z/
-Disallow: /*/z/
 
-Disallow: /a/*?*noindex=1
+</header>
 
-Disallow: /gate/
+<div id="ancre-menu" class="container">
 
-Disallow: /*mraid.js
-Disallow: /privacy_request/
 
-User-agent: ApifyWebsiteContentCrawler
-Disallow: /
 
-# AI training crawlers (Cloudflare policy: Training = Disallow)
-User-agent: ClaudeBot
-User-agent: GPTBot
-User-agent: Amazonbot
-User-agent: Bytespider
-User-agent: CCBot
-User-agent: meta-externalagent
-User-agent: FacebookBot
-User-agent: Google-Extended
-User-agent: Applebot-Extended
-User-agent: Google-CloudVertexBot
-User-agent: TikTokSpider
-User-agent: PetalBot
-User-agent: Timpibot
-User-agent: NovellumAI
-User-agent: ProRataInc
-User-agent: Factset_spyderbot
-Disallow: /
+    <!--[if lt IE 10]>
+    <div class="callout alert">
+        <p class="browsehappy text-center">
+            Vous utilisez une <strong>version obsolète</strong> de votre navigateur.<br>
+            Merci de <a href="http://browsehappy.com/?locale=fr_FR">mettre à jour votre navigateur</a> pour améliorer votre expérience de navigation et votre sécurité sur Internet.
+        </p>
+    </div>
+    <![endif]-->
 
-# Other crawlers blocked in Cloudflare AI Crawl Control > Security
-User-agent: Claude-User
-User-agent: Google-NotebookLM
-User-agent: ShapBot
-User-agent: Baiduspider
-User-agent: ToutiaoSpider
-User-agent: SeekportBot
-User-agent: Dataprovider
-User-agent: CoveoBot
-User-agent: YouBot
-User-agent: Arquivo-web-crawler
-Disallow: /
+    
+        
 
-Sitemap: https://www.bandsintown.com/sitemap/sitemap.xml.gz
+    <main id="zone-contenu">
+
+        
+<section>
+
+    <div class="grid-x">
+
+        <div class="cell small-12">
+
+            <h1>
+                Programmation du Palais Nikaïa
+                            </h1>
+
+        </div>
+
+    </div>
+
+    <div class="bg-light ptb">
+
+        <div class="grid-container fluid">
+
+            <div class="grid-x grid-margin-x">
+
+            
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/forever-90s-2027">
+                    <img src="/thumbs/480x480b/2026-11/forever-90-s-generique-1080x1080.jpg" alt="FOREVER 90&#039;S">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">FOREVER 90'S</h1>
+
+                <meta itemprop="performer" content="FOREVER 90&#039;S">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/forever-90s-2027">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-11/forever-90-s-generique-1080x1080.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : FOREVER 90&#039;S - vendredi 17 décembre 2027 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 39 à 89€
+Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2027-12-17T20:00">vendredi 17 déc. 2027<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/forever-90s-2027">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/robot-rock-alive-2028">
+                    <img src="/thumbs/480x480b/2026-10/1080x1080-rra.jpg" alt="ROBOT ROCK ALIVE">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ROBOT ROCK ALIVE</h1>
+
+                <meta itemprop="performer" content="ROBOT ROCK ALIVE">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/robot-rock-alive-2028">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-10/1080x1080-rra.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ROBOT ROCK ALIVE - vendredi  7 janvier 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 34 à 59€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-01-07T20:00">vendredi  7 janv. 2028<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/robot-rock-alive-2028">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/forever-king-of-pop-2028">
+                    <img src="/thumbs/480x480b/2026-10/1080x1080-forever.jpg" alt="FOREVER">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">FOREVER</h1>
+
+                <meta itemprop="performer" content="FOREVER">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/forever-king-of-pop-2028">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-10/1080x1080-forever.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : FOREVER - mercredi 12 janvier 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 55 à 88€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-01-12T20:00">mercredi 12 janv. 2028<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/forever-king-of-pop-2028">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/dalida-in-paradisco-2028">
+                    <img src="/thumbs/480x480b/2026-10/nice-1350x1350.jpg" alt="DALIDA IN PARADISCO">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">DALIDA IN PARADISCO</h1>
+
+                <meta itemprop="performer" content="DALIDA IN PARADISCO">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/dalida-in-paradisco-2028">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-10/nice-1350x1350.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : DALIDA IN PARADISCO - samedi  5 février 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 29 à 115€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99
+• Séances : Samedi 05 à 20h + Dimanche 06 à 15h">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-02-05T20:00">samedi  5 févr. 2028<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/dalida-in-paradisco-2028">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/dalida-in-paradisco">
+                    <img src="/thumbs/480x480b/2026-10/nice-1350x1350.jpg" alt="DALIDA IN PARADISCO">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">DALIDA IN PARADISCO</h1>
+
+                <meta itemprop="performer" content="DALIDA IN PARADISCO">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/dalida-in-paradisco">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-10/nice-1350x1350.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : DALIDA IN PARADISCO - dimanche  6 février 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 29 à 115€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99
+• Autre séance : Samedi 05 à 20h">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-02-06T15:00">dimanche  6 févr. 2028<br>à 15h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/dalida-in-paradisco">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/era-3">
+                    <img src="/thumbs/480x480b/2026-03/square-era.jpg" alt="ERA">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ERA</h1>
+
+                <meta itemprop="performer" content="ERA">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/era-3">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/square-era.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ERA - dimanche 20 février 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 62 à 89,50€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-02-20T00:00">dimanche 20 févr. 2028</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/era-3">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/goldmen-1">
+                    <img src="/thumbs/480x480b/2026-02/square-goldmen.jpg" alt="GOLDMEN">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">GOLDMEN</h1>
+
+                <meta itemprop="performer" content="GOLDMEN">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/goldmen-1">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-02/square-goldmen.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : GOLDMEN - samedi  4 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 25 à 69€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-04T20:00">samedi  4 mars 2028<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/goldmen-1">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/vianney-2028">
+                    <img src="/thumbs/480x480b/2026-05/600x500-vianney.jpg" alt="VIANNEY">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">VIANNEY</h1>
+
+                <meta itemprop="performer" content="VIANNEY">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/vianney-2028">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-05/600x500-vianney.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : VIANNEY - vendredi 10 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 45 à 85€
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-10T20:00">vendredi 10 mars 2028<br>à 20h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/vianney-2028">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/romeo-juliette">
+                    <img src="/thumbs/480x480b/2026-03/r-j-square.jpg" alt="ROMÉO &amp; JULIETTE">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ROMÉO & JULIETTE</h1>
+
+                <meta itemprop="performer" content="ROMÉO &amp; JULIETTE">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/romeo-juliette">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/r-j-square.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ROMÉO &amp; JULIETTE - vendredi 17 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 35 à 93€ 
+• Autres séances : samedi 18 mars à 15h & 20h30, dimanche 19 mars à 15h
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-17T20:30">vendredi 17 mars 2028<br>à 20h30</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/romeo-juliette">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/romeo-juliette-1">
+                    <img src="/thumbs/480x480b/2026-03/r-j-square.jpg" alt="ROMÉO &amp; JULIETTE">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ROMÉO & JULIETTE</h1>
+
+                <meta itemprop="performer" content="ROMÉO &amp; JULIETTE">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/romeo-juliette-1">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/r-j-square.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ROMÉO &amp; JULIETTE - samedi 18 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 35 à 93€ 
+• Autres séances : vendredi 17 mars à 20h30, samedi 18 mars à 20h30, dimanche 19 mars à 15h
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-18T15:00">samedi 18 mars 2028<br>à 15h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/romeo-juliette-1">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/romeo-juliette-2">
+                    <img src="/thumbs/480x480b/2026-03/r-j-square.jpg" alt="ROMÉO &amp; JULIETTE">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ROMÉO & JULIETTE</h1>
+
+                <meta itemprop="performer" content="ROMÉO &amp; JULIETTE">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/romeo-juliette-2">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/r-j-square.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ROMÉO &amp; JULIETTE - samedi 18 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 35 à 93€ 
+• Autres séances : vendredi 17 mars à 20h30, samedi 18 mars à 15h, dimanche 19 mars à 15h
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-18T20:30">samedi 18 mars 2028<br>à 20h30</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/romeo-juliette-2">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+                    <div class="cell small-12 medium-6 large-4 xlarge-3 end">
+
+                    
+        
+<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
+
+    <div class="grid-x align-middle">
+
+        <div class="cell small-12">
+
+            <div class='imageholder'>
+                <a href="/programmation/romeo-juliette-3">
+                    <img src="/thumbs/480x480b/2026-03/r-j-square.jpg" alt="ROMÉO &amp; JULIETTE">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-12">
+
+            <div class="infosholder">
+
+                <h1 itemprop="name">ROMÉO & JULIETTE</h1>
+
+                <meta itemprop="performer" content="ROMÉO &amp; JULIETTE">
+                <meta itemprop="url" content="https://www.nikaia.fr/programmation/romeo-juliette-3">
+                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/r-j-square.jpg">
+                <meta itemprop="description" content="Toutes les infos sur : ROMÉO &amp; JULIETTE - dimanche 19 mars 2028 - Palais Nikaïa, salle de spectacle à Nice.">
+                <meta itemprop="offers" content="De 35 à 93€ 
+• Autres séances : vendredi 17 mars à 20h30, samedi 18 mars à 15h & 20h30
+• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
+
+                <p class="date">
+                    <i class="fas fa-calendar-alt fa-2x"></i><br>
+                                                                                                            Le <time itemprop="startDate" datetime="2028-03-19T15:00">dimanche 19 mars 2028<br>à 15h00</time>
+                                    </p>
+
+
+                                <p class="lieu">
+                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
+                    Palais Nikaïa                </p>
+                
+                <p>
+                    <a class="button large action" href="/programmation/romeo-juliette-3">
+                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</article>
+                    </div>
+
+                
+            
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="grid-x mt1">
+
+    <div class="cell small-12">
+
+        
+            
+            
+                                                                                                                                                                                                                                                                                                                                                        
+            
+        
+        
+<nav class="" aria-label="Pagination">
+    <ul class="pagination text-center large">
+                        <li class="pagination-previous"><a href="?&amp;page_programmation=5" rel="noindex, follow">Précédent </a></li>
+                        <li><a href="?&amp;page_programmation=1">&laquo; 1</a></li>
+        
+                
+                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=2" rel="noindex, follow">2</a></li>
+                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=3" rel="noindex, follow">3</a></li>
+                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=4" rel="noindex, follow">4</a></li>
+                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=5" rel="noindex, follow">5</a></li>
+                <li class='current'><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=6" rel="noindex, follow">6</a></li>
+                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=7" rel="noindex, follow">7</a></li>
+        
+                
+                                <li class="pagination-next"><a href="?&amp;page_programmation=7" rel="noindex, follow">Suivant</a></li>
+            </ul>
+</nav>
+
+
+    </div>
+
+</div>
+
+                
+
+    </main>
+
+        
+
+    
+    <!-- Footer -->
+
+<footer>
+
+    <div class="grid-container">
+
+        <div class="grid-x align-middle">
+
+            <div class="cell small-12 mt1 text-center">
+                
+
+
+
+<ul class="menu ">
+                    <li class="index-1 first"><a href="/page/mentions-legales" title='' class=''>Mentions légales</a></li>
+                        <li class="index-2"><a href="/page/reglement-interieur" title='' class=''>Règlement interieur</a></li>
+                        <li class="index-3"><a href="/page/contact" title='' class=''>Contact</a></li>
+                        <li class="index-4 last"><a href="/page/professionnels" title='' class=''>Professionnels</a></li>
+    </ul>
+
+
+            </div>
+
+
+
+            <div class="cell small-12 medium-6 mt1">
+                <p class="text-center">
+                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </p>
+
+
+                
+
+                
+            </div>
+
+            <div class="cell small-12 medium-6 mt1">
+
+                <p class="text-center">
+                    <img class="logo-footer" src="/theme/nikaia/images/logo-ville-de-nice-blanc.png" alt="Logo de la ville de Nice"><br>
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <div class="ptb bg-light">
+
+        <p class="text-center mb0">
+            &copy; 2026 Ville de Nice
+        </p>
+
+    </div>
+
+
+</footer>
+
+</div>
+
+
+    <script src="/theme/nikaia/js/modernizr.custom.js"></script>
+<script src="/theme/nikaia/js/jquery.min.js"></script>
+<script src="/theme/nikaia/js/foundation.js"></script>
+
+
+    <script type="text/javascript" src="/theme/nikaia/js/isotope.pkgd.min.js"></script>
+
+    <script>
+
+    $(document).ready(function(){
+
+        // init Isotope
+        var $grid = $('.grid').isotope({
+            itemSelector: '.bloc-filter',
+            layoutMode: 'fitRows'
+        });
+
+        var filterFns = {};
+
+        // bind filter button click
+        $('#filters').on( 'click', 'button', function() {
+            var filterValue = $( this ).attr('data-filter');
+            // use filterFn if matches value
+            filterValue = filterFns[ filterValue ] || filterValue;
+            $grid.isotope({ filter: filterValue });
+        });
+
+    });
+
+    </script>
+
+<script src="/theme/nikaia/js/app.js"></script>
+
+</body>
+</html>

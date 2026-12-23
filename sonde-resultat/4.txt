@@ -1,56 +1,33 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Mentions légales – Scènes du Sud</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mentions légales du site Scènes du Sud, agenda culturel et agrégateur de spectacles en région Provence-Alpes-Côte d'Azur.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg:      #131313;
-      --bg2:     #1c1c1c;
-      --orange:  #FF5722;
-      --text:    #E5E2E1;
-      --muted:   #9a9490;
-      --border:  rgba(255,255,255,.08);
-      --font-h:  'Space Grotesk', sans-serif;
-      --font-b:  'Manrope', sans-serif;
-      --r:       10px;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--bg); color: var(--text); font-family: var(--font-b); font-size: .95rem; line-height: 1.7; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme 2026 à Nice : concerts, spectacles, festivités | Scènes du Sud</title>
+<meta name="description" content="Découvrez 676 spectacles à venir à Nice (06) : théâtre, humour, concerts. Agenda culturel complet mis à jour en temps réel.">
+<link rel="canonical" href="https://scenesdusud.fr/agenda/nice">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Programme 2026 à Nice : concerts, spectacles, festivités | Scènes du Sud">
+<meta property="og:description" content="Découvrez 676 spectacles à venir à Nice (06) : théâtre, humour, concerts. Agenda culturel complet mis à jour en temps réel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scenesdusud.fr/agenda/nice">
+<meta property="og:site_name" content="Scènes du Sud">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://www.billetreduc.com/static/event/413749.jpeg?im=Resize,width=400">
+<meta property="og:image:alt" content="Programme 2026 à Nice : concerts, spectacles, festivités | Scènes du Sud">
+<meta name="geo.placename" content="Nice, PACA, France">
+<meta name="geo.region" content="FR-06">
+<meta name="geo.position" content="43.7032;7.2528">
+<meta name="ICBM" content="43.7032, 7.2528">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://scenesdusud.fr"}, {"@type": "ListItem", "position": 2, "name": "Agenda", "item": "https://scenesdusud.fr/agenda"}, {"@type": "ListItem", "position": 3, "name": "Nice", "item": "https://scenesdusud.fr/agenda/nice"}]}</script>
 
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      background: var(--bg); border-bottom: 1px solid var(--border);
-      padding: .75rem 1.5rem; display: flex; align-items: center; gap: 1rem;
-    }
-    .brand { font-family: var(--font-h); font-weight: 700; font-size: 1rem; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
-    .brand::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
-    .nav-back { font-size: .8rem; color: var(--muted); text-decoration: none; margin-left: auto; }
-    .nav-back:hover { color: var(--text); }
-
-    .hero { padding: 4rem 1.5rem 2rem; max-width: 720px; margin: 0 auto; }
-    .hero h1 { font-family: var(--font-h); font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.1; margin-bottom: .75rem; }
-    .hero p { color: var(--muted); }
-
-    .content { max-width: 720px; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; display: flex; flex-direction: column; gap: 1px; background: var(--border); border-radius: var(--r); overflow: hidden; border: 1px solid var(--border); }
-    .section { background: var(--bg2); padding: 1.5rem 1.75rem; }
-    .section h2 { font-family: var(--font-h); font-size: .78rem; font-weight: 600; color: var(--orange); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .6rem; }
-    .section p { color: var(--muted); margin-bottom: .5rem; }
-    .section p:last-child { margin-bottom: 0; }
-    .section p strong { color: var(--text); }
-    .section a { color: var(--orange); }
-  </style>
-
-<!-- Consentement par defaut : AVANT toute balise Google (l'ordre compte).
-     Cette page n'affiche aucune annonce ; la balise n'est la que pour fournir
-     l'API googlefc, sans laquelle le lien « rouvrir la fenetre de
-     consentement » plus bas ne pourrait pas fonctionner. Retirer la balise
-     casserait le droit de retirer son consentement. -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ItemList", "name": "Spectacles à Nice", "description": "Découvrez 676 spectacles à venir à Nice (06) : théâtre, humour, concerts. Agenda culturel complet mis à jour en temps réel.", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Event", "name": "Sherlock Holmes et le mystère de Noël", "startDate": "2026-12-22", "location": {"@type": "Place", "name": "Théâtre de la Cité", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://www.billetreduc.com/static/event/413749.jpeg?im=Resize,width=400", "url": "https://scenesdusud.fr/spectacle/sherlock-holmes-et-le-mystere-de-noel-nice"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Event", "name": "Noël et Papillotes", "startDate": "2026-12-23", "location": {"@type": "Place", "name": "Théâtre de la Cité", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://www.billetreduc.com/static/event/413751.jpeg?im=Resize,width=400", "url": "https://scenesdusud.fr/spectacle/noel-et-papillotes-nice"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Event", "name": "Bar à cocktails", "startDate": "2026-10-07", "location": {"@type": "Place", "name": "Les Folies d'Edmonde 16 rue Benoît Bunico 06000 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://cdn.iris-etourism.io/media/nice/7045148/6f25e9af3247af39-380x0.webp", "url": "https://scenesdusud.fr/spectacle/bar-a-cocktails-nice"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Event", "name": "Le Miroir des Glaces", "startDate": "2026-11-25", "location": {"@type": "Place", "name": "Espace Jacques Médecin – Promenade du Paillon 06000 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://scenesdusud.fr/images/placeholder.jpg", "url": "https://scenesdusud.fr/spectacle/le-miroir-des-glaces-nice"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Event", "name": "Village de Noël à Nice", "startDate": "2026-11-27", "location": {"@type": "Place", "name": "Jardin Albert 1er et Place Masséna 06000 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://cdn.iris-etourism.io/media/nice/6307969/143bde6925a74050-380x0.webp", "url": "https://scenesdusud.fr/spectacle/village-de-noel-a-nice-nice"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Event", "name": "Le Petit Garçon avec une Ombre d’Oiseau", "startDate": "2026-12-15", "location": {"@type": "Place", "name": "Théâtre National de Nice – Salle des Franciscains 4-6 Place Saint-François 06300 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://www.fest.fr/images/evenements/vignettes/2659459.jpg", "url": "https://scenesdusud.fr/spectacle/le-petit-garcon-avec-une-ombre-doiseau-nice"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Event", "name": "Crèche de Noël - Lou Presèpi Nissart", "startDate": "2026-12-17", "location": {"@type": "Place", "name": "Place Rossetti Vieux-Nice 06300 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://cdn.iris-etourism.io/media/nice/7579294/dcd19b78fc77a116-380x0.webp", "url": "https://scenesdusud.fr/spectacle/creche-de-noel-lou-presepi-nissart-nice"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Event", "name": "L'enquête de la mère Noël", "startDate": "2026-12-21", "location": {"@type": "Place", "name": "Théâtre Bellecour 14 rue Trachel 06000 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://cdn.iris-etourism.io/media/nice/8083011/cc77697f7bcfb55a-380x0.webp", "url": "https://scenesdusud.fr/spectacle/l-enquete-de-la-mere-noel-nice"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Event", "name": "Oú est le père Noël ?", "startDate": "2026-12-21", "location": {"@type": "Place", "name": "Théâtre Bellecour 14 rue Trachel 06000 Nice", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://cdn.iris-etourism.io/media/nice/8083023/796d229dc2725026-380x0.webp", "url": "https://scenesdusud.fr/spectacle/ou-est-le-pere-noel-nice"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Event", "name": "Mon tout petit Noël", "startDate": "2026-12-23", "location": {"@type": "Place", "name": "Théâtre de la Cité", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "06", "addressCountry": "FR"}}, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": "https://www.billetreduc.com/static/event/413750.jpeg", "url": "https://scenesdusud.fr/spectacle/mon-tout-petit-noel-nice"}}]}
+</script>
+<!-- Consentement par defaut : AVANT toute balise Google (l'ordre compte) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -62,97 +39,2692 @@
     'wait_for_update': 500,
     'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
   });
-  window.googlefc = window.googlefc || {};
-  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-  window.googlefc.callbackQueue.push({
-    'CONSENT_API_READY': function () {
-      var lien = document.getElementById('lien-consentement');
-      var repli = document.getElementById('repli-consentement');
-      if (lien) { lien.style.display = 'inline'; }
-      if (repli) { repli.style.display = 'none'; }
-    }
-  });
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1877805682927343" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XS94THN89R"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-XS94THN89R');
+</script>
+<!-- AdSense : sert les annonces et livre la banniere de consentement -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1877805682927343" crossorigin="anonymous"></script><style>
+.bloc-annonce{min-height:100px;margin:24px 0;display:flex;flex-direction:column;gap:6px}
+.bloc-annonce:has(ins[data-ad-status="unfilled"]){display:none}
+.bloc-annonce-mention{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#9a9490);opacity:.75}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   TOKENS
+============================================================ */
+:root {
+  --orange:        #E8633F;
+  --orange-dim:    rgba(232,99,63,.1);
+  --orange-glow:   rgba(232,99,63,.22);
+  --primary:       #E8633F;
+  --secondary:     #EE7A40;
+  --bg:            #131313;
+  --bg2:           #1c1b1b;
+  --bg3:           #201f1f;
+  --bg4:           #2a2a2a;
+  --border:        rgba(255,255,255,.07);
+  --border-orange: rgba(232,99,63,.2);
+  --text:          #E5E2E1;
+  --text-dim:      #9a9490;
+  --text-muted:    #847f7c;  /* 4.7:1 sur --bg #131313 — WCAG 2.1 AA (1.4.3), au lieu de 2.6:1 */
+  --font-head:     'Space Grotesk', sans-serif;
+  --font-body:     'Manrope', sans-serif;
+  --r:             10px;
+  --r-lg:          16px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { display: block; max-width: 100%; }
+
+/* ============================================================
+   NAV
+============================================================ */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  height: 64px;
+  background: rgba(19,19,19,.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  gap: 16px;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.logo-wrapper:hover { text-decoration: none; }
+
+.logo-circle {
+  width: 8px;
+  height: 8px;
+  background: var(--orange);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.header-search {
+  flex: 1;
+  max-width: 360px;
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 50px;
+  padding: 0 6px 0 14px;
+  gap: 8px;
+  transition: border-color .15s;
+}
+
+.header-search:focus-within {
+  border-color: var(--border-orange);
+}
+
+.header-search svg {
+  width: 14px;
+  height: 14px;
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+.header-search input {
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: .88rem;
+  color: var(--text);
+  padding: 9px 0;
+  width: 100%;
+  outline: none;
+}
+
+.header-search input::placeholder { color: var(--text-muted); }
+
+.header-search button {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 6px 16px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: .72rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity .15s;
+  flex-shrink: 0;
+}
+.header-search button:hover { opacity: .85; }
+
+/* ============================================================
+   GEO BUTTON (autour de moi) — mêmes classes que la home
+============================================================ */
+.geo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background .15s ease, transform .12s ease;
+  flex-shrink: 0;
+}
+.geo-btn:hover { transform: translateY(-1px); }
+.geo-btn:active { transform: translateY(0); }
+.geo-btn.loading { opacity: .85; pointer-events: none; }
+.geo-btn.loading .geo-ico { animation: geo-spin 1s linear infinite; }
+@keyframes geo-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.geo-ico { width: 20px; height: 20px; display: block; }
+.geo-ico .disc { fill: currentColor; opacity: 0; transition: opacity .15s ease; }
+
+/* Bouton recherche replié — masqué par défaut, visible seulement en dessous de 480px */
+.search-toggle-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  color: var(--text);
+  border-radius: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.search-toggle-btn svg { width: 18px; height: 18px; }
+
+/* ============================================================
+   BREADCRUMB
+============================================================ */
+.breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px 0;
+  margin-top: 64px;
+  font-size: .78rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+.breadcrumb a { color: var(--text-dim); }
+.breadcrumb a:hover { color: var(--orange); text-decoration: none; }
+.breadcrumb .sep { opacity: .4; }
+
+/* ============================================================
+   LAYOUT
+============================================================ */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 32px 80px;
+  /* Pas de compensation du header fixe ici : .breadcrumb (juste avant, dans
+     le flux) le fait déjà via son propre margin-top: 64px. Un padding-top
+     supplémentaire de 64px ici double la compensation et pousse le titre
+     ~200px sous le pli sur mobile. */
+}
+
+/* ============================================================
+   PAGE INTRO
+============================================================ */
+.page-intro {
+  padding: 40px 0 32px;
+  margin-bottom: 32px;
+}
+
+.page-intro-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--orange-dim);
+  border: 1px solid var(--border-orange);
+  color: var(--orange);
+  font-family: var(--font-head);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+}
+
+.page-intro h1 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -.04em;
+  line-height: .95;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.page-intro h1 .accent { color: var(--orange); }
+
+.page-intro p {
+  font-size: .95rem;
+  color: var(--text-dim);
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+.page-intro p + p { margin-top: 6px; }
+
+.page-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.stat-chip {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 10px 18px;
+  border-left: 3px solid var(--orange);
+}
+
+.stat-chip strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.stat-chip span {
+  font-size: .75rem;
+  color: var(--text-muted);
+}
+
+.period-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.period-pill {
+  display: inline-block;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: var(--font-head);
+  font-size: .78rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 50px;
+  transition: all .15s;
+}
+.period-pill:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+  text-decoration: none;
+}
+.period-pill.active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+
+/* ============================================================
+   GRILLE EVENTS
+============================================================ */
+.weekend-suite {
+  width: fit-content;
+  margin: 1rem 0;
+  padding: .6rem 1rem;
+  color: var(--primary);
+  border: 1px solid currentColor;
+  border-radius: .6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.weekend-suite:hover { text-decoration: underline; }
+.weekend-suite:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 8px;
+}
+
+/* ============================================================
+   CARD
+============================================================ */
+.card {
+  background: var(--bg2);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform .2s, border-color .2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-orange);
+}
+
+.card a { display: block; text-decoration: none; color: inherit; }
+.card a:hover { text-decoration: none; }
+
+.card-img-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--bg3);
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.card:hover .card-img { transform: scale(1.06); }
+
+.card-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.7) 0%, rgba(0,0,0,.2) 40%, transparent 70%);
+  pointer-events: none;
+}
+
+.card-img-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #131313 0%, #2a0f06 100%);
+  position: relative;
+}
+
+.card-img-fallback::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 3px;
+  height: 40px;
+  background: var(--orange);
+}
+
+.card-img-fallback svg {
+  width: 52px;
+  height: 52px;
+  color: var(--orange);
+  opacity: .2;
+}
+
+.card-date-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  background: rgba(0,0,0,.75);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 8px;
+  padding: 5px 9px;
+  text-align: center;
+  line-height: 1;
+}
+
+.card-date-day {
+  font-family: var(--font-head);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  display: block;
+}
+
+.card-date-prefix {
+  font-size: .55rem;
+  font-weight: 600;
+  color: var(--text);
+  opacity: .85;
+  display: block;
+  margin-bottom: 2px;
+  letter-spacing: .02em;
+}
+
+.card-date-month {
+  font-size: .6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--orange);
+  display: block;
+  margin-top: 1px;
+}
+
+.card-category {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 2;
+  font-family: var(--font-head);
+  font-size: .6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: rgba(255,255,255,.7);
+}
+
+.card-price {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 2;
+  background: var(--orange);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: .7rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 50px;
+}
+
+.card-content {
+  padding: 12px 14px 16px;
+}
+
+.card-title {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  color: var(--text);
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color .15s;
+}
+
+.card:hover .card-title { color: var(--orange); }
+
+.card-place {
+  font-size: .78rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-serie {
+  font-size: .74rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: .85;
+}
+
+.card-salle-link {
+  display: block;
+  padding: 6px 14px 10px;
+  font-size: .74rem;
+  color: var(--orange);
+  text-decoration: none;
+  border-top: 1px solid var(--border);
+}
+
+.card-salle-link:hover {
+  text-decoration: underline;
+}
+
+.card-place svg {
+  width: 11px;
+  height: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.no-events {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+}
+.no-events p { margin-bottom: 8px; }
+.no-events a { color: var(--orange); }
+
+/* ============================================================
+   MAILLAGE INTERNE
+============================================================ */
+.internal-links {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.internal-links h3 {
+  font-family: var(--font-head);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 14px;
+}
+
+.links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.link-pill {
+  display: inline-block;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 7px 16px;
+  font-size: .82rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  transition: all .15s;
+}
+.link-pill:hover {
+  border-color: var(--border-orange);
+  color: var(--orange);
+  background: var(--orange-dim);
+  text-decoration: none;
+}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 32px;
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+
+.site-footer a { color: var(--text-dim); }
+.site-footer a:hover { color: var(--orange); text-decoration: none; }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  margin-bottom: 10px;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 768px) {
+  .site-header { padding: 0 20px; }
+  main { padding: 16px 20px 60px; }
+  .breadcrumb { padding: 12px 20px 0; }
+  .page-intro { padding: 28px 0 20px; }
+  .events-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
+  .page-intro h1 { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .events-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  /* Recherche repliée derrière une icône plutôt que masquée : reste accessible
+     en un tap au lieu de disparaître entièrement sur petit écran. */
+  .header-search { display: none; }
+  .search-toggle-btn { display: inline-flex; }
+  .site-header.search-open .header-search {
+    display: flex;
+    position: absolute;
+    top: 64px; left: 0; right: 0;
+    max-width: none;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    border-radius: 0;
+  }
+  .site-header.search-open .search-toggle-btn { display: none; }
+}
+
+/* ============================================================
+   NEWSLETTER BLOCK
+============================================================ */
+.newsletter-block {
+  margin: 8px 0;
+  padding: 24px 28px;
+  background: var(--bg2);
+  border: 1px solid var(--border-orange);
+  border-radius: var(--r-lg);
+  border-left: 3px solid var(--orange);
+}
+.newsletter-inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.newsletter-icon { font-size: 1.5rem; flex-shrink: 0; }
+.newsletter-copy { flex: 1; min-width: 160px; }
+.newsletter-title {
+  font-family: var(--font-head);
+  font-size: .92rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+.newsletter-title strong { color: var(--orange); }
+.newsletter-sub { font-size: .76rem; color: var(--text-muted); margin-top: 3px; }
+.newsletter-form-wrap { flex-shrink: 0; }
+.newsletter-row { display: flex; gap: 8px; align-items: center; }
+.newsletter-input {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-family: var(--font-body);
+  font-size: .86rem;
+  color: var(--text);
+  width: 210px;
+  outline: none;
+  transition: border-color .15s;
+}
+.newsletter-input:focus { border-color: var(--border-orange); }
+.newsletter-input::placeholder { color: var(--text-muted); }
+.newsletter-btn {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: .76rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity .15s;
+}
+.newsletter-btn:hover { opacity: .85; }
+.newsletter-btn:disabled { opacity: .5; cursor: default; }
+.newsletter-feedback { font-size: .76rem; margin-top: 6px; min-height: 1em; }
+.newsletter-feedback.success { color: #4caf79; }
+.newsletter-feedback.error   { color: #e05252; }
+@media (max-width: 600px) {
+  .newsletter-block { padding: 16px; }
+  .newsletter-input { width: 100%; }
+  .newsletter-row { flex-direction: column; align-items: stretch; }
+  .newsletter-btn { width: 100%; text-align: center; }
+}
+</style>
+
 </head>
 <body>
+<header class="site-header">
+  <a href="https://scenesdusud.fr" class="logo-wrapper" aria-label="Accueil Scènes du Sud">
+    <div class="logo-circle"></div>
+    <div class="logo">Scènes du Sud</div>
+  </a>
+  <button type="button" class="geo-btn" id="geoBtnAgenda" title="Autour de moi" aria-label="Autour de moi">
+    <svg class="geo-ico" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <circle class="disc" cx="12" cy="12" r="9"/>
+      <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/>
+      <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+    </svg>
+  </button>
+  <button type="button" class="search-toggle-btn" id="searchToggleBtn" aria-label="Rechercher une ville" aria-expanded="false" aria-controls="headerSearchForm">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+    </svg>
+  </button>
+  <form class="header-search" id="headerSearchForm" action="https://scenesdusud.fr/" method="get" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+    </svg>
+    <input type="text" name="city" placeholder="Autre ville…" value="Nice" autocomplete="off" aria-label="Rechercher par ville">
+    <button type="submit">Voir</button>
+  </form>
+</header>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var header = document.querySelector('.site-header');
+  var toggleBtn = document.getElementById('searchToggleBtn');
+  var searchForm = document.getElementById('headerSearchForm');
+  if (toggleBtn && header) {
+    toggleBtn.addEventListener('click', function() {
+      var open = header.classList.toggle('search-open');
+      toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open && searchForm) {
+        var input = searchForm.querySelector('input');
+        if (input) input.focus();
+      }
+    });
+  }
 
-  <nav>
-    <a href="/" class="brand">Scènes du Sud</a>
-    <a href="/" class="nav-back">← Retour à l'accueil</a>
-  </nav>
-
-  <div class="hero">
-    <h1>Mentions légales</h1>
-    <p>Informations légales relatives au site scenesdusud.fr</p>
+  var geoBtn = document.getElementById('geoBtnAgenda');
+  if (geoBtn && navigator.geolocation) {
+    geoBtn.addEventListener('click', function() {
+      geoBtn.classList.add('loading');
+      navigator.geolocation.getCurrentPosition(function(pos) {
+        fetch('/api/data/communes.json').then(function(r) { return r.json(); }).then(function(communes) {
+          var lat = pos.coords.latitude, lon = pos.coords.longitude;
+          var best = null, bestDist = Infinity;
+          communes.forEach(function(c) {
+            if (!c.lat || !c.lon) return;
+            var R = 6371;
+            var dLat = (c.lat - lat) * Math.PI / 180;
+            var dLon = (c.lon - lon) * Math.PI / 180;
+            var a = Math.sin(dLat / 2) ** 2 + Math.cos(lat * Math.PI / 180) * Math.cos(c.lat * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
+            var d = R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+            if (d < bestDist) { bestDist = d; best = c; }
+          });
+          if (best && best.name) {
+            var slug = best.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            window.location.href = '/agenda/' + slug;
+          } else {
+            geoBtn.classList.remove('loading');
+          }
+        }).catch(function() { geoBtn.classList.remove('loading'); });
+      }, function() {
+        geoBtn.classList.remove('loading');
+      }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });
+    });
+  }
+});
+</script>
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="https://scenesdusud.fr">Accueil</a><span class="sep">›</span><a href="https://scenesdusud.fr/agenda">Agenda</a><span class="sep">›</span><strong>Nice</strong></nav>
+<main>
+  <div class="page-intro">
+    <h1>Spectacles à <span class="accent">Nice</span></h1>
   </div>
 
-  <div class="content">
-
-    <div class="section">
-      <h2>Éditeur du site</h2>
-      <p><strong>EI Guillaume Lambert</strong><br>
-      SIRET : 944 728 104 00018<br>
-      Trans-en-Provence (83), France</p>
-      <p>Contact : <a href="/cdn-cgi/l/email-protection#f4979b9a80959780b48797919a91879081878190da9286"><span class="__cf_email__" data-cfemail="d7b4b8b9a3b6b4a397a4b4b2b9b2a4b3a2a4a2b3f9b1a5">[email&#160;protected]</span></a></p>
+  <div class="events-grid">
+    <article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/sherlock-holmes-et-le-mystere-de-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/413749.jpeg?im=resize,width=400&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Sherlock Holmes et le mystère de Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">22</span><span class="card-date-month">DÉC</span></div>
+      
+      
     </div>
-
-    <div class="section">
-      <h2>Hébergement</h2>
-      <p><strong>o2switch</strong> — SAS au capital de 100 000 €<br>
-      RCS Clermont-Ferrand 510 909 807<br>
-      222 Boulevard Gustave Flaubert, 63000 Clermont-Ferrand<br>
-      <a href="https://www.o2switch.fr" target="_blank" rel="noopener">www.o2switch.fr</a></p>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Sherlock Holmes et le mystère de Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre de la Cité</div>
+      
     </div>
-
-    <div class="section">
-      <h2>Nature du site</h2>
-      <p>Scènes du Sud est un site d'agrégation d'événements culturels et de spectacles vivants en région PACA. Les informations publiées proviennent de sources publiques, institutionnelles, associatives ou de contributions manuelles.</p>
-      <p>Malgré le soin apporté à la collecte, Scènes du Sud ne peut garantir l'exactitude ou l'exhaustivité des informations. Les utilisateurs sont invités à vérifier les détails directement auprès des organisateurs.</p>
-      <p>Certains liens de billetterie présents sur le site sont des liens affiliés : Scènes du Sud peut percevoir une commission sur les réservations effectuées via ces liens, sans surcoût pour l'utilisateur.</p>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-22">
+  <meta itemprop="endDate" content="2026-12-22">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/sherlock-holmes-et-le-mystere-de-noel-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/413749.jpeg?im=Resize,width=400">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre de la Cité">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
     </div>
-
-    <div class="section">
-      <h2>Propriété intellectuelle</h2>
-      <p>La structure, les textes originaux, le logo, le code et la mise en page sont la propriété exclusive de Scènes du Sud.</p>
-      <p>Les visuels, affiches et contenus descriptifs des événements restent la propriété de leurs ayants droit respectifs.</p>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre de la Cité"></div>
+  
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/noel-et-papillotes-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/413751.jpeg?im=resize,width=400&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Noël et Papillotes" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Spectacle</div>
+      
     </div>
-
-    <div class="section">
-      <h2>Responsabilité</h2>
-      <p>Scènes du Sud agit en qualité d'agrégateur d'informations culturelles. Il ne saurait être tenu responsable des modifications, annulations, erreurs ou indisponibilités relatives aux événements listés.</p>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Noël et Papillotes</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre de la Cité</div>
+      
     </div>
-
-    <div class="section">
-      <h2>Données personnelles</h2>
-      <p>Les données transmises via un formulaire sont utilisées uniquement pour répondre aux demandes et ne sont ni cédées ni revendues.</p>
-      <p>En revanche, si vous y consentez, les régies publicitaires citées plus bas peuvent traiter des données vous concernant à des fins de personnalisation des annonces. Sans votre consentement, aucun cookie publicitaire n'est déposé et aucune donnée n'est transmise à ces partenaires.</p>
-      <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant.</p>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/noel-et-papillotes-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/413751.jpeg?im=Resize,width=400">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre de la Cité">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
     </div>
-
-    <div class="section">
-      <h2>Cookies, mesure d'audience et publicité</h2>
-      <p><strong>Rien n'est déposé avant votre choix.</strong> À votre première visite, une fenêtre vous demande si vous acceptez les cookies de mesure d'audience et de publicité. Tant que vous n'avez pas répondu, aucun de ces cookies n'est déposé et aucune annonce personnalisée n'est diffusée. Refuser est aussi simple qu'accepter, dès le premier écran.</p>
-
-      <p><strong>Mesure d'audience — Google Analytics (GA4).</strong> Si vous l'acceptez, cet outil dépose des cookies et transmet à Google des données relatives à votre navigation : pages consultées, durée de visite, provenance, type d'appareil et de navigateur, données de localisation approximative. Google traite ces données en tant que sous-traitant et peut les recouper avec ses propres services. Elles nous servent uniquement à comprendre quelles pages sont consultées, afin d'améliorer le site. Si vous refusez, Google Analytics n'écrit aucun cookie ; seules des mesures agrégées, qui ne permettent pas de vous identifier, continuent d'être estimées. Voir les <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="nofollow noopener">règles de Google sur l'utilisation des données</a>.</p>
-
-      <p><strong>Publicité — Google AdSense.</strong> Certaines pages affichent des annonces fournies par Google AdSense. Si vous l'acceptez, Google et ses partenaires publicitaires déposent des cookies afin de sélectionner et mesurer les annonces, éventuellement en fonction de vos centres d'intérêt. Le recueil de ce consentement s'appuie sur le cadre de transparence et de consentement de l'IAB (TCF), et la liste complète des partenaires concernés vous est présentée dans la fenêtre de consentement. Si vous refusez, aucune annonce personnalisée ne vous est présentée.</p>
-
-      <p><strong>Changer d'avis à tout moment.</strong> Votre décision est conservée sur votre navigateur et peut être modifiée quand vous le souhaitez :
-      <a href="javascript:window.googlefc.showRevocationMessage();" id="lien-consentement" style="display:none">rouvrir la fenêtre de consentement</a><span id="repli-consentement">la fenêtre de consentement se rouvre si vous supprimez les cookies de ce site dans votre navigateur</span>.
-      Vous pouvez aussi supprimer les cookies dans les paramètres de votre navigateur, ou installer le <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="nofollow noopener">module de désactivation de Google Analytics</a>.</p>
-
-      <p><strong>Billetterie affiliée.</strong> Les liens de billetterie affiliés peuvent déposer un cookie lors d'un clic, afin d'attribuer la réservation au site. Ce cookie ne sert qu'à cette attribution et ne permet aucun profilage publicitaire.</p>
-
-      <p><strong>Conservation.</strong> Les cookies déposés par ces outils ont une durée de vie limitée, au maximum treize mois, et ne sont pas renouvelés automatiquement sans une nouvelle visite.</p>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre de la Cité"></div>
+  
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/bar-a-cocktails-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/7045148/6f25e9af3247af39-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Bar à cocktails" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
     </div>
-
-    <div class="section">
-      <h2>Droit applicable</h2>
-      <p>Le présent site est soumis au droit français. En cas de litige, les tribunaux français seront seuls compétents.</p>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Bar à cocktails</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Les Folies d'Edmonde 16 rue Benoît Bunico 06000 Nice</div>
+      <div class="card-serie">tous les jours jusqu'au 31 décembre 2026</div>
     </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-10-07">
+  <meta itemprop="endDate" content="2026-12-31">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/bar-a-cocktails-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/7045148/6f25e9af3247af39-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Les Folies d'Edmonde 16 rue Benoît Bunico 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Les Folies d'Edmonde 16 rue Benoît Bunico 06000 Nice"></div>
+  <meta itemprop="description" content="Venez assister aux soirées à thème des Folies d'Edmonde.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/le-miroir-des-glaces-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://scenesdusud.fr/images/placeholder.jpg" alt="Le Miroir des Glaces" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Spectacle</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le Miroir des Glaces</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Espace Jacques Médecin – Promenade du Paillon 06000 Nice</div>
+      <div class="card-serie">tous les jours jusqu'au 3 janvier 2027</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-11-25">
+  <meta itemprop="endDate" content="2027-01-03">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-miroir-des-glaces-nice">
+  <meta itemprop="image" content="https://scenesdusud.fr/images/placeholder.jpg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Espace Jacques Médecin – Promenade du Paillon 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Espace Jacques Médecin – Promenade du Paillon 06000 Nice"></div>
+  <meta itemprop="description" content="L’Espace Jacques Médecin accueillera une patinoire de 300 m² en glace synthétique, avec un jardin de glace pour les plus jeunes. Une piste de luge à quatre couloirs pour enfants complètera l’espace...">
+  
+</article>
+</div><div class="bloc-annonce"><span class="bloc-annonce-mention">Publicite</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1877805682927343" data-ad-slot="6398245128" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div><div class="events-grid">
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/village-de-noel-a-nice-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/6307969/143bde6925a74050-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Village de Noël à Nice" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Village de Noël à Nice</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Jardin Albert 1er et Place Masséna 06000 Nice</div>
+      <div class="card-serie">tous les jours jusqu'au 3 janvier 2027</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-11-27">
+  <meta itemprop="endDate" content="2027-01-03">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/village-de-noel-a-nice-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/6307969/143bde6925a74050-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Jardin Albert 1er et Place Masséna 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Jardin Albert 1er et Place Masséna 06000 Nice"></div>
+  <meta itemprop="description" content="Venez vivre un moment magique au coeur du marché de Noël de Nice. Plus de 60 chalets présentant un large éventail de produits de Noël vous attendent dans un espace restauration et artisanat : produ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Festival">
+  <a href="https://scenesdusud.fr/spectacle/le-petit-garcon-avec-une-ombre-doiseau-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.fest.fr/images/evenements/vignettes/2659459.jpg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Le Petit Garçon avec une Ombre d’Oiseau" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Festival</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le Petit Garçon avec une Ombre d’Oiseau</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-national-de-nice-tnn-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-15">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-petit-garcon-avec-une-ombre-doiseau-nice">
+  <meta itemprop="image" content="https://www.fest.fr/images/evenements/vignettes/2659459.jpg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="C’est l’histoire d’Abezou’ch, un petit garçon qui vit seul avec sa grand-mère Gazella aux confins du désert.  Tous les siens sont partis en ville. Accablé par le chagrin, il...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/creche-de-noel-lou-presepi-nissart-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/7579294/dcd19b78fc77a116-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Crèche de Noël - Lou Presèpi Nissart" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Spectacle</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Crèche de Noël - Lou Presèpi Nissart</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Place Rossetti Vieux-Nice 06300 Nice</div>
+      <div class="card-serie">tous les jours jusqu'au 27 décembre 2026</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-17">
+  <meta itemprop="endDate" content="2026-12-27">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/creche-de-noel-lou-presepi-nissart-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/7579294/dcd19b78fc77a116-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Place Rossetti Vieux-Nice 06300 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Place Rossetti Vieux-Nice 06300 Nice"></div>
+  <meta itemprop="description" content="Chaque année, la place Rossetti s'anime autour de Lou Persèpi Nissart, une crèche traditionnelle à taille humaine et automatisée, mettant en scène les personnages emblématiques de la Nativité. Cet ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/l-enquete-de-la-mere-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083011/cc77697f7bcfb55a-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="L'enquête de la mère Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">L'enquête de la mère Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour 14 rue Trachel 06000 Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-21">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/l-enquete-de-la-mere-noel-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083011/cc77697f7bcfb55a-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice"></div>
+  <meta itemprop="description" content="Nous sommes à trois jours de Noël c'est la catastrophe plein de jouets ont disparu. Qui a bien pu les voler ? Oh non ! Dans le village du Père Noël, quelque chose cloche… Des cadeaux ont disparu, l...">
+  
+</article>
+</div>
+<div class="newsletter-block" id="newsletter-agenda">
+  <div class="newsletter-inner">
+    <span class="newsletter-icon">📩</span>
+    <div class="newsletter-copy">
+      <p class="newsletter-title">Recevoir les spectacles de <strong>Nice</strong> chaque semaine</p>
+      <p class="newsletter-sub">Une sélection, directement dans ta boîte mail. Pas de spam.</p>
+    </div>
+    <div class="newsletter-form-wrap">
+      <div class="newsletter-row">
+        <input type="email" id="nl-email-agenda" class="newsletter-input"
+               placeholder="ton@email.fr" autocomplete="email" inputmode="email">
+        <button class="newsletter-btn" onclick="nlSubmitAgenda()">S'inscrire</button>
+      </div>
+      <p class="newsletter-feedback" id="nl-feedback" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+<script>
+function nlSubmitAgenda() {
+  var input = document.getElementById('nl-email-agenda');
+  var feedback = document.getElementById('nl-feedback');
+  var btn = document.querySelector('.newsletter-btn');
+  var email = input ? input.value.trim() : '';
+  if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
+    feedback.textContent = 'Adresse e-mail invalide.';
+    feedback.className = 'newsletter-feedback error';
+    return;
+  }
+  btn.disabled = true; btn.textContent = '…';
+  fetch('/newsletter/subscribe', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({email: email, city: 'Nice'})
+  })
+  .then(function(r) {
+    if (r.ok || r.status === 409) return r.json().catch(function(){ return {}; });
+    throw new Error('server');
+  })
+  .then(function(d) {
+    feedback.textContent = (d && d.already) ? 'Déjà inscrit·e 👍' : '✓ Inscription confirmée !';
+    feedback.className = 'newsletter-feedback success';
+    input.style.display = 'none'; btn.style.display = 'none';
+  })
+  .catch(function() {
+    var f = document.createElement('form');
+    f.method = 'POST'; f.action = '/newsletter/subscribe';
+    var i = document.createElement('input');
+    i.type = 'hidden'; i.name = 'email'; i.value = email;
+    f.appendChild(i); document.body.appendChild(f); f.submit();
+  });
+}
+document.getElementById('nl-email-agenda').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') nlSubmitAgenda();
+});
+</script>
+<div class="events-grid">
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/ou-est-le-pere-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083023/796d229dc2725026-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Oú est le père Noël ?" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Oú est le père Noël ?</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour 14 rue Trachel 06000 Nice</div>
+      <div class="card-serie">les 23, 28, 29 et 30 décembre 2026</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-21">
+  <meta itemprop="endDate" content="2026-12-30">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/ou-est-le-pere-noel-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083023/796d229dc2725026-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice"></div>
+  <meta itemprop="description" content="Le Père Noël a disparu ! Où est-il ? C'est la veille de Noël et… catastrophe ! Le Père Noël a disparu. Qui va distribuer les cadeaux ? Les lutins sont paniqués, les rennes s'impatientent, et le tra...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/mon-tout-petit-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/413750.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Mon tout petit Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      <div class="card-price">7€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Mon tout petit Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre de la Cité</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-de-la-cite-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/mon-tout-petit-noel-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/413750.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre de la Cité">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="7.95"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.billetreduc.com/spectacle/montout-petit-noel-413750"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre de la Cité"></div>
+  <meta itemprop="description" content="Ça y est ! Il a neigé cette nuit et Noël approche à grands pas! Comment faire venir le Papa Noël ? Être sage comme une image, ça c'est sûr. Un petit sapin tout plein de lumière , ça c'est sûr. Des...">
+  <div itemprop="performer" itemscope itemtype="https://schema.org/PerformingGroup"><meta itemprop="name" content="Compagnie Arpégium"></div>
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/le-lutin-farceur-de-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/388497.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Le lutin farceur de Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le lutin farceur de Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre L'Alphabet</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-l-alphabet-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-lutin-farceur-de-noel-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/388497.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre L'Alphabet">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre L'Alphabet"></div>
+  <meta itemprop="description" content="Oui, mais voilà, le Lutin Farceur n'a plus aucune idée pour faire rire les enfants... Il va devoir redoubler d'efforts pour trouver de drôles de nouvelles bêtises à faire ! Une comédie de Noël...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/chasse-au-tresor-enfant-5-11-ans-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8068650/f6ebd0393693958b-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Chasse au trésor enfant 5-11 ans" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Chasse au trésor enfant 5-11 ans</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>La chaise bleue de SAB 109 quai des etats unis 06000 Nice</div>
+      <div class="card-serie">tous les jours du 23 décembre au 3 janvier 2027</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2027-01-03">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/chasse-au-tresor-enfant-5-11-ans-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8068650/f6ebd0393693958b-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="La chaise bleue de SAB 109 quai des etats unis 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="La chaise bleue de SAB 109 quai des etats unis 06000 Nice"></div>
+  <meta itemprop="description" content="À Nice, les enfants de 5 à 10 ans vivent 90 minutes d’aventure : énigmes, fragments magiques et coffre à ouvrir pour libérer le Dragon Émeraude. Un jeu de piste facile, idéal en famille, entre amis...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/escape-game-exterieur-le-vol-mysterieux-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8068661/d86903dd6e0fe88e-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Escape game extérieur &quot;Le vol mystérieux&quot;" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Escape game extérieur &quot;Le vol mystérieux&quot;</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>La chaise bleue de SAB 109 quai des etats unis 06000 Nice</div>
+      <div class="card-serie">jusqu'au 3 janvier 2027 (12 dates restantes)</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2027-01-03">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/escape-game-exterieur-le-vol-mysterieux-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8068661/d86903dd6e0fe88e-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="La chaise bleue de SAB 109 quai des etats unis 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="La chaise bleue de SAB 109 quai des etats unis 06000 Nice"></div>
+  <meta itemprop="description" content="Découvrez Nice autrement avec une enquête privée de 2 h, ludique et accessible aux familles : énigmes, objets à manipuler, anecdotes locales et défis photo entre Vieux-Nice, Promenade, place Massén...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/atelier-gastronomique-special-enfants-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8071396/0d1eba4c3e33038b-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Atelier gastronomique spécial enfants" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Atelier gastronomique spécial enfants</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Cuisine sur cours 75 Avenue Alfred Borriglione 06100 Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/atelier-gastronomique-special-enfants-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8071396/0d1eba4c3e33038b-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Cuisine sur cours 75 Avenue Alfred Borriglione 06100 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Cuisine sur cours 75 Avenue Alfred Borriglione 06100 Nice"></div>
+  <meta itemprop="description" content="Pendant les vacances de Noël, les enfant enfilent leur toque pour réaliser de délicieuses recettes festive.Un moment gourmand pour apprendre, créer et s'amuser en cuisine ! Pendant les vacances de ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/atelier-cartes-a-gratter-images-cachees-traces-revelees-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8079817/618be95256eff0ec-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Atelier cartes à gratter : Images cachées, traces révélées" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Atelier cartes à gratter : Images cachées, traces révélées</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/atelier-cartes-a-gratter-images-cachees-traces-revelees-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8079817/618be95256eff0ec-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Utilisez la technique du grattage pour faire apparaître une image inspirée des souvenirs et des histoires liés à un lieu. En écho à l'exposition &quot;Le ciel est toujours ouvert&quot;, les participants crée...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/visite-atelier-philo-familles-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8079696/0a02305eedc523b2-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Visite-atelier philo &quot;familles&quot;" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Visite-atelier philo &quot;familles&quot;</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/visite-atelier-philo-familles-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8079696/0a02305eedc523b2-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Et si les photographies pouvaient nous faire réfléchir autrement ? À travers l’exposition Le ciel est toujours ouvert, petits et grands sont invités à observer, questionner et imaginer ensemble. VI...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillons-et-repas-de-fetes-a-nice-cote-d-azur-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8089168/fbd5a461312a6905-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Réveillons et repas de fêtes à Nice Côte d'Azur" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillons et repas de fêtes à Nice Côte d'Azur</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>06000 Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2027-01-02">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillons-et-repas-de-fetes-a-nice-cote-d-azur-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8089168/fbd5a461312a6905-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="06000 Nice"></div>
+  <meta itemprop="description" content="Découvrez notre sélection de réveillons, repas de fête et soirées festives ! Brunchs, déjeuners, diners spectacles, les fêtes de fin d'année sont festives à Nice Côte d'Azur !">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/la-sorciere-de-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/7607140/5a2a4d7bfdfba401-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="La sorcière de Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">La sorcière de Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre l'Alphabet 19 rue Delille 06000 Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-l-alphabet-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/la-sorciere-de-noel-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/7607140/5a2a4d7bfdfba401-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre l'Alphabet 19 rue Delille 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre l'Alphabet 19 rue Delille 06000 Nice"></div>
+  <meta itemprop="description" content="Les sorcières ne sont pas toutes méchantes, il y en a même une qui est une très bonne amie du Père Noël !!! Et oui, Ariana, la sorcière de Noël, connaît très bien le barbu préféré des enfants. A so...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/il-faut-sauver-le-pere-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/7607136/a75967416e07a05d-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Il faut sauver le Père Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Il faut sauver le Père Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre l'Alphabet 19 rue Delille 06000 Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-l-alphabet-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2026-12-23">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/il-faut-sauver-le-pere-noel-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/7607136/a75967416e07a05d-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre l'Alphabet 19 rue Delille 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre l'Alphabet 19 rue Delille 06000 Nice"></div>
+  <meta itemprop="description" content="Noël approche et tout le monde est occupé dans l’atelier quand soudain : le Père Noël a disparu ! ! Rudolph et ses amis ont besoin de vous. Participez au spectacle de marionnettes &quot;Il faut sauver l...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/le-petit-chaperon-rouge-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/365262.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Le petit Chaperon rouge" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le petit Chaperon rouge</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour</div>
+      <div class="card-serie">jusqu'au 25 avril 2027 (17 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2027-04-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-petit-chaperon-rouge-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/365262.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour"></div>
+  <meta itemprop="description" content="Le Petit Chaperon rouge a une mission simple : apporter une galette et un petit pot de beurre à sa grand-mère malade. Mais attention... la forêt n'est jamais un endroit tranquille ! Entre sentiers...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/la-sorciere-du-placard-aux-balais-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/365856.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="La sorcière du placard aux balais" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">La sorcière du placard aux balais</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour</div>
+      <div class="card-serie">jusqu'au 25 avril 2027 (17 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-23">
+  <meta itemprop="endDate" content="2027-04-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/la-sorciere-du-placard-aux-balais-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/365856.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour"></div>
+  <meta itemprop="description" content="Dans un petit village où tout semble calme, un placard un peu particulier cache un secret... Celui d'une sorcière farfelue, malicieuse et surtout... très attachante ! Entre potions qui pétillent,...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/DanceEvent">
+  <a href="https://scenesdusud.fr/spectacle/la-belle-au-bois-dormant-soiree-du-reveillon-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8092833/d65824bf0bfdbe28-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="La Belle au Bois Dormant - Soirée du Réveillon" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Danse</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">La Belle au Bois Dormant - Soirée du Réveillon</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      <div class="card-serie">jusqu'au 31 décembre 2026 (8 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/opera-de-nice-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-31">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/la-belle-au-bois-dormant-soiree-du-reveillon-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8092833/d65824bf0bfdbe28-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Magie, féérie et danse : « La Belle au bois dormant » enchante petits et grands dans un ballet spectaculaire porté par la musique de Tchaïkovski. Presentation Portée par la somptueuse partition de ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/le-diner-de-cons-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/224096.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Le dîner de cons" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le dîner de cons</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre des Oiseaux</div>
+      <div class="card-serie">du 23 décembre au 25 février 2027 (10 dates)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-des-oiseaux-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2027-02-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-diner-de-cons-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/224096.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre des Oiseaux">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre des Oiseaux"></div>
+  <meta itemprop="description" content="Chaque mercredi, Pierre Brochant et ses amis organisent un dîner de cons. Le principe est simple : chaque participant amène un &quot;con&quot;, et celui dont l'invité se distingue le plus est déclaré...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/inavouable-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/418455.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Inavouable" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">23</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Inavouable</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre des Oiseaux</div>
+      <div class="card-serie">du 23 décembre au 24 février 2027 (11 dates)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-des-oiseaux-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-31">
+  <meta itemprop="endDate" content="2027-02-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/inavouable-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/418455.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre des Oiseaux">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre des Oiseaux"></div>
+  <meta itemprop="description" content="Une comédie sur le couple, la fidélité, la paternité. Gaspard et Clémence sont heureux. Leur fils Lucas 30 ans, a épousé Manon et ils ont eu un petit bébé que Gaspard et Clémence gardent de temps...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/sebastien-morena-toi-qui-es-psy-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/283050.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Sébastien Morena dans Toi qui es psy" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      <div class="card-price">11€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Sébastien Morena dans Toi qui es psy</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre L'Alphabet</div>
+      <div class="card-serie">les 24, 27 et 28 décembre 2026</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-l-alphabet-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-09-12">
+  <meta itemprop="endDate" content="2026-12-28">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/sebastien-morena-toi-qui-es-psy-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/283050.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre L'Alphabet">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="11.95"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.billetreduc.com/spectacle/sebastien-morena-dans-toi-qui-es-psy-283050"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre L'Alphabet"></div>
+  <meta itemprop="description" content="Un petit garçon fantasque, une mamie parano, un psychopathe, une anglaise baroque, et bien d'autres personnages complètement déjantés ont pris rendez-vous avec le Docteur Jécoute à son cabinet qui...">
+  <div itemprop="performer" itemscope itemtype="https://schema.org/PerformingGroup"><meta itemprop="name" content="Sébastien Morena"></div>
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/noel-a-nicetoile-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8082483/979165ad1be74844-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="NOEL A NICETOILE" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-prefix">jusqu'au</span><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Spectacle</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">NOEL A NICETOILE</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-12">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/noel-a-nicetoile-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8082483/979165ad1be74844-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="La magie de Noël s’installe à NICETOILE ! Ateliers créatifs en famille, rencontre avec le Père Noël, emballage de cadeaux et gospel : découvrez un programme féérique pour célébrer les fêtes en plei...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/pratique-inspiration-intime-virginie-broquet-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8068261/ce476a7aa2e8a43b-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Pratique &quot;Inspiration intime&quot; : Virginie Broquet" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Pratique &quot;Inspiration intime&quot; : Virginie Broquet</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/pratique-inspiration-intime-virginie-broquet-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8068261/ce476a7aa2e8a43b-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Atelier en résidence pour les familles avec enfants entre 6 et 16 ans. Découvrez les oeuvres de l'artiste Virginie Broquet, et réalisez avec elle la mise en couleur de la matrice de ses oeuvres dan...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillon-de-noel-gastronomique-chez-maison-joia-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8081564/e07876486d3f534d-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Réveillon de Noël gastronomique chez Maison Joia" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillon de Noël gastronomique chez Maison Joia</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>7 Rue du Lycée 06000 Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillon-de-noel-gastronomique-chez-maison-joia-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8081564/e07876486d3f534d-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="7 Rue du Lycée 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="240"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.explorenicecotedazur.com/fete-manifestation/reveillon-de-noel-gastronomique-chez-maison-joia/"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="7 Rue du Lycée 06000 Nice"></div>
+  <meta itemprop="description" content="Au cœur de Nice, Maison Joia, trois Toques au Gault&amp;Millau, célèbre Noël à travers une cuisine d’auteur exclusivement française. Un réveillon gastronomique et intimiste, entre traditions revisitées...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/diner-de-noel-zouzou-riviera-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTM3LzExMi80Mzg3MjM5My5qcGc=/image.webp" alt="Dîner de Noël Zouzou Riviera" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Dîner de Noël Zouzou Riviera</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/diner-de-noel-zouzou-riviera-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTM3LzExMi80Mzg3MjM5My5qcGc=/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="L’hiver s’installe sur la Promenade des Anglais, la lumière conserve la douceur dorée des plus beaux souvenirs.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/saveurs-festives-au-sheraton-nice-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083869/647a26dcefb62bc3-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Saveurs Festives au Sheraton Nice" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Saveurs Festives au Sheraton Nice</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/saveurs-festives-au-sheraton-nice-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083869/647a26dcefb62bc3-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Les fêtes s’invitent à table au Sheraton Nice. Savourez une cuisine de fêtes généreuse et conviviale, imaginée par notre Chef Exécutif Cédric Milliot et ses équipes. Pour les fêtes, La Table des Su...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-chantecler-le-negresco-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083530/21acc67bfb7a0773-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Réveillon de Noël au Chantecler - Le Negresco" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillon de Noël au Chantecler - Le Negresco</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-chantecler-le-negresco-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083530/21acc67bfb7a0773-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="400"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.explorenicecotedazur.com/fete-manifestation/reveillon-de-noel-au-chantecler-le-negresco/"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  
+  <meta itemprop="description" content="Sous la direction de la cheffe Virginie Basselot, Le Chantecler célèbre les fêtes de fin d’année avec trois menus d’exception, en hommage aux saveurs du terroir et de la Méditerranée. &quot;Une expérien...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-salon-royal-le-negresco-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083515/76a34072687d5608-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Réveillon de Noël au Salon Royal - Le Negresco" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillon de Noël au Salon Royal - Le Negresco</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-salon-royal-le-negresco-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083515/76a34072687d5608-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="200"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.explorenicecotedazur.com/fete-manifestation/reveillon-de-noel-au-salon-royal-le-negresco/"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  
+  <meta itemprop="description" content="Sous la splendeur de son dôme et la lumière des lustres, le Salon Royal s’impose comme le cœur battant des célébrations de fin d’année. Pour le réveillon de Noël, le dîner festif signé Virginie Bas...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-bistrot-gourmand-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvOTYvMjE2LzQzODk4OTc2LmpwZWc=/image.webp" alt="Réveillon de Noël au Bistrot Gourmand" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillon de Noël au Bistrot Gourmand</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Restaurant Bistrot Gourmand</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillon-de-noel-au-bistrot-gourmand-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvOTYvMjE2LzQzODk4OTc2LmpwZWc=/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Restaurant Bistrot Gourmand">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Restaurant Bistrot Gourmand"></div>
+  <meta itemprop="description" content="Et si votre réveillon de Noël prenait des accents de haute gourmandise ? Au Bistrot Gourmand, nous célébrons les fêtes avec ce qui fait notre signature : une cuisine de caractère, 100 % maison, por...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/menu-du-noel-du-grand-balcon-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTA5LzIzMC80MzkwMjU3My5qcGc=/image.webp" alt="MENU DU NOEL du Grand Balcon" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">MENU DU NOEL du Grand Balcon</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>LE GRAND BALCON</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/menu-du-noel-du-grand-balcon-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTA5LzIzMC80MzkwMjU3My5qcGc=/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="LE GRAND BALCON">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="LE GRAND BALCON"></div>
+  <meta itemprop="description" content="Menu de Noël  LES ENTRÉES Salade Carmine à la truffe, œuf mollet, vinaigrette au miel	30€ Saumon bio fumé “à la ficelle” de Norvège et ses blinis maisons	30€ Foie gras chaud aux pommes caramél...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/reveillon-de-noel-palais-de-la-mediterranee-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8093563/d965c036efad3e43-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Réveillon de Noël - Palais de la Méditerranée" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Réveillon de Noël - Palais de la Méditerranée</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/palais-de-la-mediterranee-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/reveillon-de-noel-palais-de-la-mediterranee-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8093563/d965c036efad3e43-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Un réveillon de Noël gourmand au Casino ! Le jeudi 24 décembre au soir, le Casino du Palais de la Méditerranée vous invite à célébrer Noël autour d’un menu spécialement élaboré pour l’occasion. Jeu...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/noel-a-la-patinoire-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.sortir06.fr/wp-content/uploads/2026/12/patinoire-nice-250x350.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Noël à la patinoire" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Noël à la patinoire</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Patinoire Jean Bouin</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/noel-a-la-patinoire-nice">
+  <meta itemprop="image" content="https://www.sortir06.fr/wp-content/uploads/2026/12/patinoire-nice-250x350.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Patinoire Jean Bouin">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Patinoire Jean Bouin"></div>
+  <meta itemprop="description" content="Au programme : venue du Père Noël pour des photos, un jardin de glace de Noël, ainsi que des animations diffusées sur l’écran vidéo.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/nino-et-les-enigmes-de-noel-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTIvMTA2LzQzODcwNzMyLmpwZw==/image.webp" alt="Nino et les énigmes de Noël" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Nino et les énigmes de Noël</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre L'Alphabet</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-l-alphabet-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/nino-et-les-enigmes-de-noel-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTIvMTA2LzQzODcwNzMyLmpwZw==/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre L'Alphabet">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre L'Alphabet"></div>
+  <meta itemprop="description" content="Nino est le plus jeune renne de l’équipe du Père Noël.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/le-jardin-de-glace-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8020641/676e89f3b196a205-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Le Jardin de Glace" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">24</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Le Jardin de Glace</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      <div class="card-serie">les 24 et 27 décembre 2026</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-24">
+  <meta itemprop="endDate" content="2026-12-27">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/le-jardin-de-glace-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8020641/676e89f3b196a205-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Envie de faire découvrir les joies de la glisse à vos enfants ? La patinoire vous propose son « Jardin de Glace » pour les enfants de 2 à 8 ans Dimanche 6 décembre 2026, de 9h à 12h. Dimanche 13 dé...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/menu-du-25-decembre-chez-cane-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvNzAvNC80Mzg0NDY3OC5qcGc=/image.webp" alt="Menu du 25 décembre Chez Cane" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Menu du 25 décembre Chez Cane</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Chez Canè</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/menu-du-25-decembre-chez-cane-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvNzAvNC80Mzg0NDY3OC5qcGc=/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Chez Canè">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Chez Canè"></div>
+  <meta itemprop="description" content="Le restaurant Chez Canè vous invite à fêter Noël avec un menu spécial le 25 décembre 2026.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/brunchs-festifs-zouzou-riviera-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMzYvMTEzLzQzODcyNTQ4LmpwZw==/image.webp" alt="Brunchs Festifs Zouzou Riviera" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Brunchs Festifs Zouzou Riviera</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      <div class="card-serie">tous les vendredis du 25 décembre au 1er janvier 2027</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2027-01-01">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/brunchs-festifs-zouzou-riviera-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMzYvMTEzLzQzODcyNTQ4LmpwZw==/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="L’hiver s’installe sur la Promenade des Anglais, la lumière conserve la douceur dorée des plus beaux souvenirs.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/dejeuner-de-noel-au-chantecler-le-negresco-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8083493/bc7abba250eaab18-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Déjeuner de Noël au Chantecler - Le Negresco" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Déjeuner de Noël au Chantecler - Le Negresco</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/dejeuner-de-noel-au-chantecler-le-negresco-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8083493/bc7abba250eaab18-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="250"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.explorenicecotedazur.com/fete-manifestation/dejeuner-de-noel-au-chantecler-le-negresco/"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  
+  <meta itemprop="description" content="Sous la direction de la cheffe Virginie Basselot, Le Chantecler célèbre les fêtes de fin d’année avec trois menus d’exception, en hommage aux saveurs du terroir et de la Méditerranée. Le déjeuner d...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/dejeuner-de-noel-gastronomique-chez-maison-joia-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8084265/e0ad495817811322-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Déjeuner de Noël gastronomique chez Maison Joia" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Déjeuner de Noël gastronomique chez Maison Joia</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>7 Rue du Lycée 06000 Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/dejeuner-de-noel-gastronomique-chez-maison-joia-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8084265/e0ad495817811322-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="7 Rue du Lycée 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="7 Rue du Lycée 06000 Nice"></div>
+  <meta itemprop="description" content="Célébrez Noël autour de la table de Maison Joia, trois Toques au Gault&amp;Millau. Un déjeuner gastronomique imaginé par le chef Julien Pilati, entre traditions françaises, créativité contemporaine et ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/un-4x4-pour-deux-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8085327/12a64764a47634ce-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Un 4x4 pour deux" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Un 4x4 pour deux</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour 14 rue Trachel 06000 Nice</div>
+      <div class="card-serie">jusqu'au 24 juin 2027 (59 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2027-06-24">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/un-4x4-pour-deux-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8085327/12a64764a47634ce-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour 14 rue Trachel 06000 Nice"></div>
+  <meta itemprop="description" content="Une comédie ensablée de Jean Chris. Une bimbo et une camionneuse en panne au milieu du Sahara : la survie devient un enfer… Le choc des cultures en plein désert ! Vanessa, starlette de télé-réalité...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/noel-a-latelier-signature-un-reveil-des-traditions-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTI4LzIzNC80MzkwMzYxNi5qcGc=/image.webp" alt="Noël à L’Atelier Signature – Un réveil des traditions" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Noël à L’Atelier Signature – Un réveil des traditions</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>RESTAURANT L'ATELIER SIGNATURE</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/noel-a-latelier-signature-un-reveil-des-traditions-nice">
+  <meta itemprop="image" content="https://api.cloudly.space/resize/cropratioresize/320/453/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTI4LzIzNC80MzkwMzYxNi5qcGc=/image.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="RESTAURANT L'ATELIER SIGNATURE">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="RESTAURANT L'ATELIER SIGNATURE"></div>
+  <meta itemprop="description" content="Et si Noël se racontait à travers les saveurs ?  Au cœur de Nice, L’Atelier Signature vous invite à célébrer la magie des fêtes dans un cadre intimiste et chaleureux.">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/noel-au-palais-de-la-mediterranee-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8093657/d965c036efad3e43-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Noël au Palais de la Méditerranée" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Noël au Palais de la Méditerranée</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Nice</div>
+      
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/palais-de-la-mediterranee-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/noel-au-palais-de-la-mediterranee-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8093657/d965c036efad3e43-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  
+  <meta itemprop="description" content="Le vendredi 25 décembre, célébrez Noël au Casino du Palais de la Méditerranée autour d’un menu spécialement élaboré pour l’occasion, proposé au bar et au restaurant Le Prom, lors du service du midi...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/Event">
+  <a href="https://scenesdusud.fr/spectacle/brunch-restaurant-angelo-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.iris-etourism.io/media/nice/8080371/4f26ae8e850c7387-380x0.webp&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Brunch – Restaurant Angelo" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Brunch – Restaurant Angelo</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>12 boulevard Victor Hugo 06000 Nice</div>
+      
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2026-12-25">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/brunch-restaurant-angelo-nice">
+  <meta itemprop="image" content="https://cdn.iris-etourism.io/media/nice/8080371/4f26ae8e850c7387-380x0.webp">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="12 boulevard Victor Hugo 06000 Nice">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="60"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.explorenicecotedazur.com/fete-manifestation/brunch-restaurant-angelo/"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="12 boulevard Victor Hugo 06000 Nice"></div>
+  <meta itemprop="description" content="Brunch Italien Le restaurant Angelo vous accueille le dimanche au sein du Boscolo Nice Hôtel &amp; Spa et vous invite à découvrir un brunch aux saveurs de l’Italie. Brunch Italien Le restaurant Angelo ...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/ca-depend-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/372241.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Ça dépend..." loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Ça dépend...</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre des Oiseaux</div>
+      <div class="card-serie">jusqu'au 31 janvier 2027 (17 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-des-oiseaux-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-25">
+  <meta itemprop="endDate" content="2027-01-31">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/ca-depend-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/372241.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre des Oiseaux">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre des Oiseaux"></div>
+  <meta itemprop="description" content="24 heures devraient suffire ! Ça dépend car Jean -Luc n'a pas revu sa fille depuis 10 ans... Bonne nouvelle me direz vous ? Ça dépend car il va découvrir une famille d'un tout autre genre !...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/toc-toc-de-laurent-baffie-theatre-bellecour-nice-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.fnacspectacles.com/obj/mam/france/ec/c7/toc-toc-de-laurent-baffie-tickets_475730_3833393_222x222.jpg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Toc Toc de Laurent Baffie -Théâtre Bellecour, Nice" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      <div class="card-price">33€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Toc Toc de Laurent Baffie -Théâtre Bellecour, Nice</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour</div>
+      <div class="card-serie">jusqu'au 17 décembre 2027 (66 dates restantes)</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-12-31">
+  <meta itemprop="endDate" content="2027-12-17">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/toc-toc-de-laurent-baffie-theatre-bellecour-nice-nice">
+  <meta itemprop="image" content="https://www.fnacspectacles.com/obj/mam/france/ec/c7/toc-toc-de-laurent-baffie-tickets_475730_3833393_222x222.jpg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="33.0"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.awin1.com/pclick.php?p=46469577000&amp;a=2711234&amp;m=12494"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour"></div>
+  <meta itemprop="description" content="Présenté par Capitaine Fracasse &amp; Co (L-D-24-8021/8022)93% des personnes interrogées avouent avoir au moins un TOC, et vous ?Toc Toc de Laurent Baffie est une comédie brillante et irrésistible qui ...">
+  <div itemprop="performer" itemscope itemtype="https://schema.org/PerformingGroup"><meta itemprop="name" content="Toc Toc - de Laurent Baffie"></div>
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/chez-suzette-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/419133.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Chez Suzette" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">25</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Chez Suzette</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>L'Avant-Scène</div>
+      <div class="card-serie">du 25 décembre au 28 février 2027 (6 dates)</div>
+    </div>
+  </a>
+  
+  <meta itemprop="startDate" content="2027-01-29">
+  <meta itemprop="endDate" content="2027-02-28">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/chez-suzette-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/419133.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="L'Avant-Scène">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="L'Avant-Scène"></div>
+  <meta itemprop="description" content="Tentures rouges et noires, affiches rétro, tableaux inspirés de Toulouse-Lautrec, bougies et mobilier ancien composent un décor chaleureux où l'on s'installe tout près des artistes. Ici, les voix...">
+  
+</article>
+<article class="card" itemscope itemtype="https://schema.org/TheaterEvent">
+  <a href="https://scenesdusud.fr/spectacle/dracula-et-la-petite-souris-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=www.billetreduc.com/static/event/365261.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Dracula et la petite souris" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">26</span><span class="card-date-month">DÉC</span></div>
+      <div class="card-category">Théâtre</div>
+      <div class="card-price">10€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Dracula et la petite souris</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>Théâtre Bellecour</div>
+      <div class="card-serie">les 26 et 27 décembre 2026</div>
+    </div>
+  </a>
+  <a class="card-salle-link" href="https://scenesdusud.fr/salle/theatre-bellecour-nice">Voir la salle →</a>
+  <meta itemprop="startDate" content="2026-09-26">
+  <meta itemprop="endDate" content="2026-12-27">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/dracula-et-la-petite-souris-nice">
+  <meta itemprop="image" content="https://www.billetreduc.com/static/event/365261.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="Théâtre Bellecour">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="10.95"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.billetreduc.com/spectacle/dracula-et-la-petite-souris-365261"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Théâtre Bellecour"></div>
+  <meta itemprop="description" content="Dracula n'est pas le vampire terrifiant qu'on imagine... du moins, pas tout à fait ! Dans son château sombre et mystérieux, il mène une vie un peu solitaire... jusqu'au jour où une petite souris...">
+  <div itemprop="performer" itemscope itemtype="https://schema.org/PerformingGroup"><meta itemprop="name" content="Alexandra Lumbroso ou Cora Isola"></div><div itemprop="performer" itemscope itemtype="https://schema.org/PerformingGroup"><meta itemprop="name" content="Gérôme Avecungé"></div>
+</article>
+  </div>
+  
+
+  <div class="page-intro page-intro--bottom">
+    <p>
+      Vous cherchez un <strong>spectacle à Nice</strong> ?
+      Découvrez notre sélection : <strong>théâtre</strong>, <strong>humour</strong>,
+      <strong>concerts</strong>, <strong>danse</strong> et bien plus encore.
+    </p>
+    <p>Bienvenue à Nice, cœur vibrant de la culture provençale ! Notre agenda culturel vous invite à découvrir une programmation riche et variée, où théâtre, musique classique et spectacles de tous genres se côtoient. Que vous soyez mélomane en quête de la beauté des Cantates de Rameau ou amateur de comédie avec *Les Précieuses Ridicules*, vous trouverez votre bonheur dans les salles niçoises. Consultez nos prochains événements et laissez-vous porter par la magie des scènes du Sud !</p>
+    <div class="period-pills">
+      <a href="/agenda/nice-ce-soir" class="period-pill">🌙 Ce soir</a>
+      <a href="/agenda/nice-ce-week-end" class="period-pill">🎪 Ce week-end</a>
+      <a href="/agenda/nice-cette-semaine" class="period-pill">📅 Cette semaine</a>
+      <a href="/agenda/nice-ce-mois-ci" class="period-pill">🗓️ Ce mois-ci</a>
+    </div>
+    <div class="page-stats">
+      <div class="stat-chip">
+        <strong>676</strong>
+        <span>spectacles à venir</span>
+      </div>
+    </div>
+    
+    
+<div class="internal-links" style="margin-top:22px;margin-bottom:12px">
+  <h3>Compléter votre sortie à Nice</h3>
+  <div class="links-grid">
+    <a class="link-pill" href="https://www.openstreetmap.org/node/5457002083" target="_blank" rel="noopener">📍 Pathé Gare du Sud</a><a class="link-pill" href="https://www.openstreetmap.org/node/1872477879" target="_blank" rel="noopener">📍 Cinéma Variétés</a><a class="link-pill" href="https://www.openstreetmap.org/relation/18472770" target="_blank" rel="noopener">🥾 Lou Camin Nissart</a><a class="link-pill" href="https://www.openstreetmap.org/relation/2249131" target="_blank" rel="noopener">🥾 Via Alpina Red R161</a>
+  </div>
+</div>
 
   </div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e91e6c2ecc8f77',t:'MTc5ODA0NzI4NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e91e6c2ecc8f77',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+  <div class="internal-links">
+    <h3>Autres villes en PACA</h3>
+    <div class="links-grid">
+      <a href="/agenda/marseille" class="link-pill">Marseille</a>
+<a href="/agenda/toulon" class="link-pill">Toulon</a>
+<a href="/agenda/avignon" class="link-pill">Avignon</a>
+<a href="/agenda/cannes" class="link-pill">Cannes</a>
+      <a href="/agenda/ce-week-end" class="link-pill">🎪 Ce week-end en PACA</a>
+      <a href="/agenda" class="link-pill">Toutes les villes</a>
+    </div>
+  </div>
+  
+<div class="internal-links" style="margin-top:40px">
+  <h3>Idées de sortie autour de Nice</h3>
+  
+<div style="margin-top:22px">
+  <h3 style="font-family:var(--font-head);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:10px">
+    À voir autour de Nice
+  </h3>
+  <div class="links-grid">
+    
+<a class="link-pill" href="https://www.openstreetmap.org/node/5457002083" target="_blank" rel="noopener">
+  📍 Pathé Gare du Sud — Lieu · 0.9 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/1872477879" target="_blank" rel="noopener">
+  📍 Cinéma Variétés — Lieu · 1.2 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/1867139339" target="_blank" rel="noopener">
+  📍 Pathé Masséna — Lieu · 1.2 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/7706781947" target="_blank" rel="noopener">
+  📍 Salle Jean Vigo — Lieu · 1.3 km
+</a>
+  </div>
+</div>
+  
+<div style="margin-top:18px">
+  <h3 style="font-family:var(--font-head);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:10px">
+    Randonnées à proximité
+  </h3>
+  <div class="links-grid">
+    
+<a class="link-pill" href="https://www.openstreetmap.org/relation/18472770" target="_blank" rel="noopener">
+  🥾 Lou Camin Nissart · 2.4 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/relation/2249131" target="_blank" rel="noopener">
+  🥾 Via Alpina Red R161 · VA-R161 · 13.4 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/relation/2366584" target="_blank" rel="noopener">
+  🥾 Sentier des Huit Vallées · GR 510 · 27.7 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/relation/1782102" target="_blank" rel="noopener">
+  🥾 Le Sentier panoramique du Mercantour · GR 52A · 39.0 km
+</a>
+  </div>
+</div>
+</div>
+
+  <p class="sds-integrer" style="max-width:1200px;margin:24px auto 8px;padding:0 16px;font-size:14px;color:#9a9490"><a href="/integrer.html?commune=nice" style="color:inherit">Vous avez un site (mairie, salle, association)&#160;? Affichez cet agenda chez vous, gratuitement&#160;→</a></p>
+</main>
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="/">Accueil</a>
+    <a href="/agenda">Agenda PACA</a>
+    <a href="/agenda/ce-soir">Ce soir</a>
+    <a href="/agenda/ce-week-end">Ce week-end</a>
+    <a href="/agenda/cette-semaine">Cette semaine</a>
+    <a href="/agenda/nice">Nice</a>
+    <a href="/agenda/marseille">Marseille</a>
+    <a href="/agenda/toulon">Toulon</a>
+    <a href="/salle/">Salles de spectacle</a>
+    <a href="/mentions-legales.html">Mentions légales</a>
+    <a href="/festival-avignon/">Festival Avignon</a>
+    <a href="/festival/soumettre/">Référencer votre festival</a>
+    <a href="/partenaires/">Partenaires</a>
+  </div>
+  <p>© Scènes du Sud — Agenda des spectacles vivants en région PACA</p>
+</footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e921736eed0f80',t:'MTc5ODA0NzQwOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e921736eed0f80',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>

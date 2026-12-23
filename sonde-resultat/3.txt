@@ -3,54 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Altherax Music, Nice — programme 2026 | Scènes du Sud</title>
-<meta name="description" content="Programme complet de Altherax Music à Nice (Alpes-Maritimes) : 2 spectacles à venir. Théâtre, concerts, humour — réservez en ligne.">
-<link rel="canonical" href="https://scenesdusud.fr/salle/altherax-music-nice">
+<title>Salles de spectacle en PACA 2026 — Programme | Scènes du Sud</title>
+<meta name="description" content="Programme de 527 salles de spectacle en région PACA : théâtres, opéras, scènes nationales, salles de concert.">
+<link rel="canonical" href="https://scenesdusud.fr/salle/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<meta property="og:title" content="Altherax Music, Nice — programme 2026 | Scènes du Sud">
-<meta property="og:description" content="Programme complet de Altherax Music à Nice (Alpes-Maritimes) : 2 spectacles à venir. Théâtre, concerts, humour — réservez en ligne.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Salles de spectacle en PACA 2026 — Programme | Scènes du Sud">
+<meta property="og:description" content="Programme de 527 salles de spectacle en région PACA : théâtres, opéras, scènes nationales, salles de concert.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://scenesdusud.fr/salle/altherax-music-nice">
+<meta property="og:url" content="https://scenesdusud.fr/salle/">
 <meta property="og:site_name" content="Scènes du Sud">
 <meta property="og:locale" content="fr_FR">
-<meta name="geo.placename" content="Nice, PACA, France">
-<meta name="geo.region" content="FR-Alpes-Maritimes">
-<meta name="geo.position" content="43.702472;7.222019">
-<meta name="ICBM" content="43.702472, 7.222019">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://scenesdusud.fr"}, {"@type": "ListItem", "position": 2, "name": "Salles", "item": "https://scenesdusud.fr/salle"}, {"@type": "ListItem", "position": 3, "name": "Nice", "item": "https://scenesdusud.fr/agenda/nice"}, {"@type": "ListItem", "position": 4, "name": "Altherax Music", "item": "https://scenesdusud.fr/salle/altherax-music-nice"}]}</script>
-<meta name="robots" content="index,follow">
 
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "PerformingArtsTheater", "name": "Altherax Music", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "Alpes-Maritimes", "addressCountry": "FR", "streetAddress": "105 Route de Canta Galet"}, "url": "https://scenesdusud.fr/salle/altherax-music-nice", "geo": {"@type": "GeoCoordinates", "latitude": 43.702472, "longitude": 7.222019}}
-</script>
-<!-- Consentement par defaut : AVANT toute balise Google (l'ordre compte) -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'denied',
-    'wait_for_update': 500,
-    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
-  });
-</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XS94THN89R"></script>
 <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-XS94THN89R');
 </script>
-<!-- AdSense : sert les annonces et livre la banniere de consentement -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1877805682927343" crossorigin="anonymous"></script><style>
-.bloc-annonce{min-height:100px;margin:24px 0;display:flex;flex-direction:column;gap:6px}
-.bloc-annonce:has(ins[data-ad-status="unfilled"]){display:none}
-.bloc-annonce-mention{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#9a9490);opacity:.75}
-</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -774,6 +748,32 @@ main {
 }
 </style>
 
+<style>
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+.city-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: transform 0.15s;
+}
+.city-card:hover { transform: translateY(-2px); }
+.city-card a {
+  display: block;
+  padding: 16px;
+  text-decoration: none;
+  color: var(--text);
+}
+.city-card strong { display: block; font-family: var(--font-head, sans-serif); font-size: 1rem; font-weight: 700; color: var(--orange, #FF5722); margin-bottom: 2px; }
+.dept { color: var(--text-muted); font-size: 0.8rem; }
+.count { display: block; color: var(--text-muted); font-size: 0.82rem; margin-top: 4px; }
+.dept-title { font-size: 1.1rem; font-weight: 700; color: var(--text); margin: 32px 0 8px; padding: 0 1rem; border-left: 3px solid var(--orange, #FF5722); padding-left: 12px; }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -798,7 +798,7 @@ main {
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
     </svg>
-    <input type="text" name="city" placeholder="Autre ville…" value="Nice" autocomplete="off" aria-label="Rechercher par ville">
+    <input type="text" name="city" placeholder="Rechercher une ville…" autocomplete="off" aria-label="Rechercher par ville">
     <button type="submit">Voir</button>
   </form>
 </header>
@@ -849,154 +849,3191 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
-<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="https://scenesdusud.fr">Accueil</a><span class="sep">›</span><a href="https://scenesdusud.fr/salle">Salles</a><span class="sep">›</span><a href="https://scenesdusud.fr/agenda/nice">Nice</a><span class="sep">›</span><strong>Altherax Music</strong></nav>
-<main>
+<nav class="breadcrumb" aria-label="Fil d'Ariane">
+  <a href="https://scenesdusud.fr">Accueil</a>
+  <span class="sep">›</span>
+  <strong>Salles</strong>
+</nav>
+<main style="max-width:1200px;margin:0 auto;padding:1rem">
   <div class="page-intro">
-    <h1><span class="accent">Altherax Music</span> <span style="font-size:.6em;color:var(--text-dim);font-weight:400">à Nice</span></h1>
-    
-    <p class="salle-meta">Salle de spectacle · <a href="/agenda/nice" class="accent-link">Nice</a> · Alpes-Maritimes</p>
-    <p style="font-size:.78rem;color:var(--text-muted);margin-top:2px">Programme vérifié le 23/12/2026</p>
-    <div class="page-stats">
-      <div class="stat-chip">
-        <strong>2</strong>
-        <span>spectacles à venir</span>
-      </div>
-      <div class="stat-chip">
-        <strong>Salle de spectacle</strong>
-        <span>type de salle</span>
-      </div>
-    </div>
-    <div class="links-grid" style="margin-top:16px">
-      <a href="https://www.google.com/maps/search/?api=1&query=43.702472,7.222019" target="_blank" rel="noopener" class="link-pill">📍 Voir sur Google Maps</a>
-      <a href="/agenda/nice" class="link-pill">📅 Agenda Nice</a>
-    </div>
+    <h1>Salles de spectacle en <span class="accent">PACA</span></h1>
+    <p>Programme complet de 527 salles de spectacle en région Provence-Alpes-Côte d'Azur.</p>
   </div>
-
-  <div class="bloc-annonce"><span class="bloc-annonce-mention">Publicite</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1877805682927343" data-ad-slot="6398245128" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-  <style>
-.mois-titre{margin:28px 0 12px;font-size:1.05rem;text-transform:capitalize}
-.filtres-genre{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
-.filtres-genre button{font:inherit;font-size:.8rem;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:transparent;color:inherit;cursor:pointer}
-.filtres-genre button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
-.filtres-genre button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
-.card-actions{display:flex;gap:6px;padding:8px 10px 10px;border-top:1px solid var(--border)}
-.card-btn{flex:1;text-align:center;font-size:.74rem;padding:7px 4px;border-radius:6px;border:1px solid var(--border);color:inherit;text-decoration:none}
-.card-btn:hover{border-color:var(--orange);color:var(--orange)}
-.card-btn-reserver{background:var(--orange);border-color:var(--orange);color:#fff}
-.card-btn-reserver:hover{color:#fff;opacity:.9}
-.card-detail{display:block;text-align:center;font-size:.7rem;padding:0 10px 9px;color:var(--text-muted);text-decoration:underline}
-</style>
   
-  <section class="programme-mois"><h2 class="section-title mois-titre">janvier 2027</h2><div class="events-grid">
-    <article class="card" data-genre="concert" itemscope itemtype="https://schema.org/MusicEvent">
-  <a href="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">
-    <div class="card-img-wrap">
-      <img class="card-img" src="https://images.weserv.nl/?url=cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Concert d'ATHAMAY" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
-      <div class="card-date-badge"><span class="card-date-day">9</span><span class="card-date-month">JAN</span></div>
-      <div class="card-category">Concert</div>
-      <div class="card-price">12€</div>
-    </div>
-    <div class="card-content">
-      <div class="card-title" itemprop="name">Concert d'ATHAMAY</div>
-      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>l'Altherax</div>
-      
-    </div>
+<h2 class="dept-title">Bouches-du-Rhône</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/le-cepac-silo-marseille">
+    <strong>Le Cepac Silo</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">105 spectacles</span>
   </a>
-  <div class="card-actions"><a class="card-btn" href="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">En savoir plus</a><a class="card-btn card-btn-reserver" href="https://www.helloasso.com/associations/dark-paca/evenements/concert-d-athamay" target="_blank" rel="noopener sponsored nofollow">Réserver</a></div>
-  <meta itemprop="startDate" content="2027-01-09">
-  <meta itemprop="endDate" content="2027-01-09">
-  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
-  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
-  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">
-  <meta itemprop="image" content="https://cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg">
-  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
-    <meta itemprop="name" content="l'Altherax">
-    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <meta itemprop="addressLocality" content="Nice">
-      <meta itemprop="addressRegion" content="PACA">
-      <meta itemprop="addressCountry" content="FR">
-    </div>
-  </div>
-  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="12.0"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.helloasso.com/associations/dark-paca/evenements/concert-d-athamay"><meta itemprop="availability" content="https://schema.org/InStock"></div>
-  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="l'Altherax"></div>
-  <meta itemprop="description" content="Athamay est un duo anglais electro dark/darkwave composé actuellement de Sean (musique et programmation) et de Marlen (chant et paroles).">
-  
-</article>
-  </div></section>
-  <section class="programme-mois"><h2 class="section-title mois-titre">mars 2027</h2><div class="events-grid">
-    <article class="card" data-genre="concert" itemscope itemtype="https://schema.org/MusicEvent">
-  <a href="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">
-    <div class="card-img-wrap">
-      <img class="card-img" src="https://images.weserv.nl/?url=cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Concerts de Christine Plays Viola et Numa Echos" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
-      <div class="card-date-badge"><span class="card-date-day">13</span><span class="card-date-month">MAR</span></div>
-      <div class="card-category">Concert</div>
-      <div class="card-price">12€</div>
-    </div>
-    <div class="card-content">
-      <div class="card-title" itemprop="name">Concerts de Christine Plays Viola et Numa Echos</div>
-      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>l'Altherax</div>
-      
-    </div>
+</article><article class="city-card">
+  <a href="/salle/la-comedie-des-suds-cabries">
+    <strong>La Comédie des Suds</strong>
+    <span class="dept">Cabriès</span>
+    <span class="count">82 spectacles</span>
   </a>
-  <div class="card-actions"><a class="card-btn" href="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">En savoir plus</a><a class="card-btn card-btn-reserver" href="https://www.helloasso.com/associations/dark-paca/evenements/concerts-de-christine-plays-viola-et-numa-echos" target="_blank" rel="noopener sponsored nofollow">Réserver</a></div>
-  <meta itemprop="startDate" content="2027-03-13">
-  <meta itemprop="endDate" content="2027-03-13">
-  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
-  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
-  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">
-  <meta itemprop="image" content="https://cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg">
-  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
-    <meta itemprop="name" content="l'Altherax">
-    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <meta itemprop="addressLocality" content="Nice">
-      <meta itemprop="addressRegion" content="PACA">
-      <meta itemprop="addressCountry" content="FR">
-    </div>
-  </div>
-  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="12.0"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.helloasso.com/associations/dark-paca/evenements/concerts-de-christine-plays-viola-et-numa-echos"><meta itemprop="availability" content="https://schema.org/InStock"></div>
-  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="l'Altherax"></div>
-  <meta itemprop="description" content="Christine Plays Viola est un quatuor originaire des Abruzzes, qui délivre un intense mélange de darkwave, de post-punk et de rock gothique.  Venue de Venise, Numa Echos a d’abord connu une carrière...">
-  
-</article>
-  </div></section>
-
-  <section class="infos-pratiques">
-    <h2 class="section-title">Infos pratiques</h2>
-    <ul style="list-style:none;padding:0;line-height:1.9">
-      <li><strong>Adresse :</strong> 105 Route de Canta Galet, Nice</li>
-      <li><strong>Itinéraire :</strong> <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.702472,7.222019" target="_blank" rel="noopener">ouvrir dans Google Maps</a></li>
-    </ul>
-  </section>
-
-  
-<div class="internal-links" style="margin-top:40px">
-  <h3>Idées de sortie autour de Nice</h3>
-  
-<div style="margin-top:22px">
-  <h3 style="font-family:var(--font-head);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:10px">
-    À voir autour de Nice
-  </h3>
-  <div class="links-grid">
-    
-<a class="link-pill" href="https://www.openstreetmap.org/node/7706781947" target="_blank" rel="noopener">
-  📍 Salle Jean Vigo — Lieu · 2.2 km
-</a>
-<a class="link-pill" href="https://www.openstreetmap.org/node/4688828348" target="_blank" rel="noopener">
-  📍 Musée National du Sport — Musée · 2.4 km
-</a>
-<a class="link-pill" href="https://www.openstreetmap.org/node/5457002083" target="_blank" rel="noopener">
-  📍 Pathé Gare du Sud — Lieu · 3.2 km
-</a>
-<a class="link-pill" href="https://www.openstreetmap.org/node/1872477879" target="_blank" rel="noopener">
-  📍 Cinéma Variétés — Lieu · 3.6 km
-</a>
-  </div>
-</div>
-  
-</div>
-
-  <p class="sds-integrer" style="max-width:1200px;margin:24px auto 8px;padding:0 16px;font-size:14px;color:#9a9490"><a href="/integrer.html?salle=altherax-music-nice" style="color:inherit">Vous avez un site (mairie, salle, association)&#160;? Affichez cet agenda chez vous, gratuitement&#160;→</a></p>
-
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-de-la-fontaine-d-argent-aix-en-provence">
+    <strong>Café théâtre de la Fontaine d'Argent</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">82 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-comedie-d-aix-aix-en-provence">
+    <strong>La Comédie d'Aix</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">73 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-archange-theatre-marseille">
+    <strong>L'Archange Théâtre</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">64 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-julien-marseille">
+    <strong>Espace Julien</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">64 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-de-l-alcazar-marseille">
+    <strong>Bibliothèque de l'Alcazar</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">63 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-le-flibustier-aix-en-provence">
+    <strong>Café Théâtre le Flibustier</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">58 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-dome-marseille">
+    <strong>Le Dôme</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">55 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-art-du-marseille">
+    <strong>L'Art Dû</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">44 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/arena-du-pays-d-aix-aix-en-provence">
+    <strong>Arena du Pays d'Aix</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">44 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-salins-martigues">
+    <strong>Théâtre des Salins</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">42 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/marseille-comedy-club-marseille">
+    <strong>Marseille Comedy Club</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">40 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-louis-aragon-martigues">
+    <strong>Médiathèque Louis Aragon</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">39 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/6mic-club-aix-en-provence">
+    <strong>6MIC Aix-en-Provence</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">38 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/arena-du-pays-d-aix-les-milles">
+    <strong>Arena du Pays d'Aix</strong>
+    <span class="dept">Les Milles</span>
+    <span class="count">30 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-joliette-marseille">
+    <strong>Théâtre Joliette</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">30 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-alpilium-saint-remy-de-provence">
+    <strong>L'Alpilium</strong>
+    <span class="dept">Saint-Rémy-De-Provence</span>
+    <span class="count">28 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/opera-de-marseille-marseille">
+    <strong>Opéra de Marseille</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">27 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-public-numerique-maison-de-la-formation-martigues">
+    <strong>Espace public numérique (Maison de la formation)</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">27 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-criee-theatre-national-de-marseille-marseille">
+    <strong>La Criée - Théâtre National de Marseille</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">26 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/planetarium-peiresc-aix-en-provence">
+    <strong>Planétarium Peiresc</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">25 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-municipal-armand-salon-de-provence">
+    <strong>Théâtre municipal Armand</strong>
+    <span class="dept">Salon-de-Provence</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-comoedia-aubagne">
+    <strong>Théâtre Comoedia</strong>
+    <span class="dept">Aubagne</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-usine-istres">
+    <strong>L'Usine</strong>
+    <span class="dept">Istres</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mucem-marseille">
+    <strong>Mucem</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">23 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cite-de-la-musique-de-marseille-l-auditorium-marseille">
+    <strong>Cité de la Musique de Marseille - L'Auditorium</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">23 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-de-l-etoile-chateaurenard">
+    <strong>Salle de l'Etoile</strong>
+    <span class="dept">Châteaurenard</span>
+    <span class="count">23 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-du-merlan-marseille">
+    <strong>Bibliothèque du Merlan</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">21 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pasino-aix-en-provence">
+    <strong>Pasino Grand</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">21 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/badaboum-theatre-marseille">
+    <strong>Badaboum Théâtre</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-tetard-marseille">
+    <strong>Théâtre du Têtard</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-zef-marseille">
+    <strong>Le Zef</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-marie-jeanne-marseille">
+    <strong>Théâtre Marie-Jeanne</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/grand-theatre-aix-en-provence">
+    <strong>Grand Théâtre</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-salim-hatubou-marseille">
+    <strong>Médiathèque Salim-Hatubou</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-d-histoire-de-marseille-marseille">
+    <strong>Musée d'Histoire de Marseille</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-du-pharo-marseille">
+    <strong>Palais du Pharo</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/divine-comedie-marseille">
+    <strong>Divine Comédie</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">16 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/grand-theatre-aix-en-provence">
+    <strong>Grand Théâtre de Provence</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">16 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-frederic-mistral-chateauneuf-le-rouge">
+    <strong>Salle Frédéric Mistral</strong>
+    <span class="dept">Châteauneuf-le-Rouge</span>
+    <span class="count">16 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-makeda-marseille">
+    <strong>Le Makeda</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-astronef-marseille">
+    <strong>L'Astronef</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-d-arles-arles">
+    <strong>Théâtre d'Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-bois-de-l-aune-aix-en-provence">
+    <strong>Théâtre du Bois de l'Aune</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/friche-belle-de-mai-marseille">
+    <strong>Friche Belle de Mai</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-chartreux-marseille">
+    <strong>Théâtre des Chartreux</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/jeu-de-paume-aix-en-provence">
+    <strong>Théâtre du Jeu de Paume</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-massalia-marseille">
+    <strong>Théâtre Massalia</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cargo-de-nuit-arles">
+    <strong>Cargo de Nuit</strong>
+    <span class="dept">Arles</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-antidote-marseille">
+    <strong>L'Antidote</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/divadlo-theatre-marseille">
+    <strong>Divadlo Théâtre</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pavillon-noir-aix-en-provence">
+    <strong>Pavillon Noir</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-moliere-marignane">
+    <strong>Théâtre Molière</strong>
+    <span class="dept">Marignane</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-meson-marseille">
+    <strong>La Mesón</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-odeon-marseille">
+    <strong>Théâtre de l'Odéon</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-carre-rond-marseille">
+    <strong>Théâtre du Carré Rond</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-la-colonne-miramas">
+    <strong>Théâtre La Colonne</strong>
+    <span class="dept">Miramas</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-manufacture-aix-en-provence">
+    <strong>La Manufacture</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antoine-vitez-aix-en-provence">
+    <strong>Théâtre Antoine Vitez</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/snc-la-chaudronnerie-la-ciotat">
+    <strong>Snc La Chaudronnerie</strong>
+    <span class="dept">La Ciotat</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/6mic-club-aix-en-provence">
+    <strong>6Mic</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-socio-culturel-cabannes">
+    <strong>Centre socio-culturel</strong>
+    <span class="dept">Cabannes</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-grange-marseille">
+    <strong>La Grange</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-de-la-fontaine-d-argent-aix-en-provence">
+    <strong>Théâtre La Fontaine d'Argent</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-art-du-marseille">
+    <strong>Théâtre L'Art Dû</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/vieille-charite-marseille">
+    <strong>Vieille Charité</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-de-la-grognarde-marseille">
+    <strong>Bibliothèque de la Grognarde</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/jeu-de-paume-aix-en-provence">
+    <strong>Jeu de Paume</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-artea-carnoux-en-provence">
+    <strong>L'Artéa</strong>
+    <span class="dept">Carnoux-En-Provence</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-des-arts-cabries">
+    <strong>Maison des Arts</strong>
+    <span class="dept">Cabriès</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-molotov-marseille">
+    <strong>Le Molotov</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-ainsi-de-suite-aix-en-provence">
+    <strong>Théâtre Ainsi de Suite</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antique-arles">
+    <strong>Théâtre Antique</strong>
+    <span class="dept">Arles</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/comedie-club-vieux-port-espace-kev-adams-marseille">
+    <strong>Comédie Club Vieux Port (Espace Kev Adams)</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-d-art-contemporain-marseille">
+    <strong>Musée d'Art Contemporain</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-gerard-philipe-port-saint-louis-du-rhone">
+    <strong>Espace Gérard Philipe</strong>
+    <span class="dept">Port-Saint-Louis-du-Rhône</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-saint-andre-marseille">
+    <strong>Bibliothèque Saint-André</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-semaphore-port-de-bouc">
+    <strong>Théâtre Le Sémaphore</strong>
+    <span class="dept">Port-de-Bouc</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/petit-cab-marseille">
+    <strong>Petit Cab</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-des-cinq-avenues-marseille">
+    <strong>Bibliothèque des Cinq-Avenues</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/klap-maison-pour-la-danse-marseille">
+    <strong>KLAP Maison pour la Danse</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-cantini-marseille">
+    <strong>Musée Cantini</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-la-gare-marseille">
+    <strong>Théâtre de la Gare</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-de-l-etincelle-venelles">
+    <strong>Pole culturel de l'Etincelle</strong>
+    <span class="dept">Venelles</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-ruban-vert-aix-en-provence">
+    <strong>Théâtre Le Ruban Vert</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-municipal-de-tarascon-tarascon">
+    <strong>Théâtre Municipal de Tarascon</strong>
+    <span class="dept">Tarascon</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-ruban-vert-aix-en-provence">
+    <strong>Théâtre du Ruban Vert</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-rotonde-chateaurenard">
+    <strong>La Rotonde</strong>
+    <span class="dept">Châteaurenard</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/amphitheatre-romain-darles-arles">
+    <strong>Amphithéâtre romain d’Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/magic-mirrors-istres">
+    <strong>Magic Mirrors</strong>
+    <span class="dept">Istres</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-sevigne-lambesc">
+    <strong>Salle Sévigné</strong>
+    <span class="dept">Lambesc</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-halle-martigues">
+    <strong>La Halle</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-de-l-emperi-salon-de-provence">
+    <strong>Château de l'Empéri</strong>
+    <span class="dept">Salon-De-Provence</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-manare-st-mitre-les-remparts">
+    <strong>LA MANARE</strong>
+    <span class="dept">St Mitre Les Remparts</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cabaret-theatre-l-etoile-bleue-marseille">
+    <strong>Cabaret-Théâtre L'Étoile Bleue</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-du-panier-marseille">
+    <strong>Bibliothèque du Panier</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-robert-hossein-grans">
+    <strong>Espace Robert Hossein</strong>
+    <span class="dept">Grans</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-ruban-vert-aix-en-provence">
+    <strong>Le Ruban Vert</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-criee-theatre-national-de-marseille-marseille">
+    <strong>La Criée</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chapelle-du-mejan-arles">
+    <strong>Chapelle du Méjan</strong>
+    <span class="dept">Arles</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-moulin-a-jazz-vitrolles">
+    <strong>Le Moulin à Jazz</strong>
+    <span class="dept">Vitrolles</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-la-manare-saint-mitre-les-remparts">
+    <strong>Théâtre La Manare</strong>
+    <span class="dept">Saint-Mitre-les-Remparts</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/abbaye-saint-victor-marseille">
+    <strong>Abbaye Saint-Victor</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-strapontin-marseille">
+    <strong>Théâtre strapontin</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/temple-grignan-marseille">
+    <strong>Temple Grignan</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-les-bernardines-marseille">
+    <strong>Théâtre Les Bernardines</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/odeon-theatre-du-gymnase-hors-les-murs-aix-en-provence">
+    <strong>Odéon / Théâtre du Gymnase - Hors les Murs</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-r-de-la-mer-marseille">
+    <strong>L'R de la Mer</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-dodu-marseille">
+    <strong>Le Dodu</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-affranchi-marseille">
+    <strong>L'Affranchi</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/conservatoire-darius-milhaud-aix-en-provence">
+    <strong>Conservatoire Darius Milhaud</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/garage-comedy-marseille">
+    <strong>Garage Comedy</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-ziem-martigues">
+    <strong>Musée Ziem</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eden-cinema-la-ciotat">
+    <strong>Eden Cinéma</strong>
+    <span class="dept">La Ciotat</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-vig-s-marseille">
+    <strong>Le Vig's</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-paul-eluard-la-ciotat">
+    <strong>Salle Paul Eluard</strong>
+    <span class="dept">La Ciotat</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-de-developpement-culturel-saint-martin-de-crau">
+    <strong>Centre de développement culturel</strong>
+    <span class="dept">Saint-Martin-de-Crau</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/portail-coucou-salon-de-provence">
+    <strong>Portail Coucou</strong>
+    <span class="dept">Salon-de-Provence</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-fos-fos-sur-mer">
+    <strong>Théâtre de Fos</strong>
+    <span class="dept">Fos-sur-Mer</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-guy-obino-vitrolles">
+    <strong>Salle Guy Obino</strong>
+    <span class="dept">Vitrolles</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cours-mirabeau-aix-en-provence">
+    <strong>Cours Mirabeau</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-fontblanche-vitrolles">
+    <strong>Théatre de Fontblanche</strong>
+    <span class="dept">Vitrolles</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/esplanade-gisele-halimi-marseille">
+    <strong>Esplanade Gisèle Halimi</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/les-arcades-aix-en-provence">
+    <strong>Les Arcades</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-atelier-des-arts-marseille">
+    <strong>Théâtre Atelier des Arts</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-cadran-ensues-la-redonne">
+    <strong>Théâtre Le Cadran</strong>
+    <span class="dept">Ensuès-La-Redonne</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-oppidum-cornillon-confoux">
+    <strong>L'Oppidum</strong>
+    <span class="dept">Cornillon-Confoux</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/luma-arles-arles">
+    <strong>LUMA Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/auditorium-de-l-atrium-salon-de-provence">
+    <strong>Auditorium de l'Atrium</strong>
+    <span class="dept">Salon-De-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-des-libertes-aubagne">
+    <strong>Espace des Libertés</strong>
+    <span class="dept">Aubagne</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-de-l-etoile-chateaurenard">
+    <strong>Espace Culturel et Festif de l'Etoile</strong>
+    <span class="dept">Châteaurenard</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-d-arts-plastiques-fernand-leger-port-de-bouc">
+    <strong>Centre d'Arts Plastiques Fernand Léger</strong>
+    <span class="dept">Port-de-Bouc</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/3-bis-f-aix-en-provence">
+    <strong>3 Bis F</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-charles-trenet-salon-de-provence">
+    <strong>Espace Charles Trenet</strong>
+    <span class="dept">Salon-De-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-scene-aix-en-provence">
+    <strong>La Scène</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-ouvre-boite-aix-en-provence">
+    <strong>L'Ouvre-Boîte</strong>
+    <span class="dept">Aix-en-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chemin-du-mas-de-lafont-chateaurenard">
+    <strong>Chemin du Mas de Lafont</strong>
+    <span class="dept">Châteaurenard</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-nova-velaux">
+    <strong>Espace Nova</strong>
+    <span class="dept">Velaux</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-centaure-marseille">
+    <strong>Théâtre du Centaure</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parc-chanot-marseille">
+    <strong>Parc Chanot</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/agence-blancarde-marseille">
+    <strong>Agence BLANCARDE</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/amphitheatre-de-la-manufacture-aix-en-provence">
+    <strong>Amphithéâtre de la Manufacture</strong>
+    <span class="dept">Aix-En-Provence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-sports-marseille">
+    <strong>Palais des Sports</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-citadelle-de-marseille-marseille">
+    <strong>La Citadelle de Marseille</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antique-arles">
+    <strong>Théâtre Antique d'Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parc-borely-marseille">
+    <strong>Parc Borely</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-calanques-marseille">
+    <strong>Théâtre des Calanques</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-phare-marseille">
+    <strong>Théâtre Le Phare</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/paddy-mullin-s-arles">
+    <strong>Paddy Mullin's</strong>
+    <span class="dept">Arles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/draille-des-capelans-saintes-maries-de-la-mer">
+    <strong>draille des Capelans</strong>
+    <span class="dept">Saintes-Maries-de-la-Mer</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/abbaye-de-montmajour-arles">
+    <strong>Abbaye de Montmajour</strong>
+    <span class="dept">Arles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-musical-hyperion-marseille">
+    <strong>Espace Musical Hypérion</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/thermes-de-constantin-arles">
+    <strong>Thermes de Constantin</strong>
+    <span class="dept">Arles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-de-la-vie-associative-d-arles-arles">
+    <strong>Maison de la Vie Associative d'Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-castellane-marseille">
+    <strong>Place Castellane</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-du-chant-marseille">
+    <strong>Maison du Chant</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-lalcazar-marseille">
+    <strong>Bibliothèque l’Alcazar</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-ritt-salle-moliere-la-ciotat">
+    <strong>Maison Ritt - Salle Molière</strong>
+    <span class="dept">La Ciotat</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-cadran-ensues-la-redonne">
+    <strong>Le Cadran</strong>
+    <span class="dept">Ensuès-La-Redonne</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-du-roucas-vitrolles">
+    <strong>Salle du Roucas</strong>
+    <span class="dept">Vitrolles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/scene-mediterranee-marseille">
+    <strong>Scène Méditerranée</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-de-la-confluence-auriol">
+    <strong>Espace de la Confluence</strong>
+    <span class="dept">Auriol</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/site-pablo-picasso-martigues">
+    <strong>Site Pablo Picasso</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/ville-de-martigues-martigues">
+    <strong>Ville de Martigues</strong>
+    <span class="dept">Martigues</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cabaret-aleatoire-marseille">
+    <strong>Cabaret Aléatoire</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-citron-jaune-port-saint-louis-du-rhone">
+    <strong>Le Citron Jaune</strong>
+    <span class="dept">Port-Saint-Louis-Du-Rhône</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-silvain-marseille">
+    <strong>Théâtre Silvain</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-d-if-marseille">
+    <strong>Château d'If</strong>
+    <span class="dept">Marseille</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-municipal-d-arles-arles">
+    <strong>Théâtre Municipal d'Arles</strong>
+    <span class="dept">Arles</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
+<h2 class="dept-title">Var</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/theatre-le-colbert-toulon">
+    <strong>Théâtre Le Colbert</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">84 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/zenith-toulon-toulon">
+    <strong>Zénith de Toulon</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">53 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-galli-sanary-sur-mer">
+    <strong>Théâtre Galli</strong>
+    <span class="dept">Sanary-sur-Mer</span>
+    <span class="count">52 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-esplanade-draguignan">
+    <strong>Théâtre de l'Esplanade</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">37 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-chalucet-toulon">
+    <strong>Médiathèque Chalucet</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">34 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pasino-de-hyeres-hyeres">
+    <strong>Pasino de Hyères</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">32 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/carre-leon-gaumont-sainte-maxime">
+    <strong>Carré Léon Gaumont</strong>
+    <span class="dept">Sainte-Maxime</span>
+    <span class="count">32 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/relais-socioculturel-peiresc-toulon">
+    <strong>Relais Socioculturel Peiresc</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">32 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/complexe-saint-exupery-draguignan">
+    <strong>Complexe Saint Exupéry</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">27 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-liberte-scene-nationale-de-toulon-toulon">
+    <strong>Le Liberté, Scène Nationale de Toulon</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">26 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-neptune-toulon">
+    <strong>Palais Neptune</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">26 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-daudet-six-fours-les-plages">
+    <strong>Théâtre Daudet</strong>
+    <span class="dept">Six-Fours-Les-Plages</span>
+    <span class="count">25 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-mozart-toulon">
+    <strong>Salle Mozart</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">25 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-comedia-toulon">
+    <strong>Espace Comédia</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-porte-d-italie-toulon">
+    <strong>Café Théâtre de la Porte d'Italie</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">23 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-forum-frejus">
+    <strong>Théâtre Le Forum</strong>
+    <span class="dept">Fréjus</span>
+    <span class="count">22 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-escale-la-garde">
+    <strong>L'Escale</strong>
+    <span class="dept">La Garde</span>
+    <span class="count">22 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-denis-hyeres">
+    <strong>Théâtre Denis</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cinema-pathe-liberte-toulon">
+    <strong>Cinéma Pathé Liberté</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-neptune-toulon">
+    <strong>Palais des Congrès Neptune</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-victor-hugo-puget-sur-argens">
+    <strong>Espace Culturel Victor Hugo</strong>
+    <span class="dept">Puget-Sur-Argens</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateauvallon-scene-nationale-d-ollioules-ollioules">
+    <strong>Châteauvallon, scène nationale d'Ollioules</strong>
+    <span class="dept">Ollioules</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-jean-despas-saint-tropez">
+    <strong>Salle Jean-Despas</strong>
+    <span class="dept">Saint-Tropez</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/conservatoire-tpm-site-de-toulon-toulon">
+    <strong>Conservatoire TPM - Site de Toulon</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">16 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-marelios-la-valette-du-var">
+    <strong>Théâtre Marelios</strong>
+    <span class="dept">La Valette-du-Var</span>
+    <span class="count">16 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-jules-verne-bandol">
+    <strong>Théâtre Jules Verne</strong>
+    <span class="dept">Bandol</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-poustou-boutique-theatre-florence-tourtour">
+    <strong>Le Poustou - Boutique Théâtre Florence</strong>
+    <span class="dept">Tourtour</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-pole-le-revest-les-eaux">
+    <strong>Le Pôle</strong>
+    <span class="dept">Le Revest-les-Eaux</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-bras">
+    <strong>Médiathèque</strong>
+    <span class="dept">Bras</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-yann-piat-la-londe-les-maures">
+    <strong>Salle Yann Piat</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-des-sports-et-de-la-jeunesse-draguignan">
+    <strong>Maison des Sports et de la Jeunesse</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-carre-ste-maxime-sainte-maxime">
+    <strong>Le Carré Ste Maxime</strong>
+    <span class="dept">Sainte-Maxime</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-national-de-la-marine-toulon">
+    <strong>Musée national de la Marine</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-des-arts-le-beausset">
+    <strong>Maison des Arts</strong>
+    <span class="dept">Le Beausset</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-des-beaux-arts-draguignan">
+    <strong>Musée des Beaux Arts</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-d-histoire-de-toulon-et-sa-region-toulon">
+    <strong>Musée d'histoire de Toulon et sa région</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chapelle-de-l-observance-draguignan">
+    <strong>Chapelle de l'Observance</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-chabran-draguignan">
+    <strong>Auditorium du Pôle culturel Chabran</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/sanctuaire-notre-dame-de-graces-cotignac">
+    <strong>Sanctuaire Notre-Dame de Grâces</strong>
+    <span class="dept">Cotignac</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-chabran-draguignan">
+    <strong>Pôle culturel Chabran</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-felix-martin-saint-raphael">
+    <strong>Espace Félix Martin</strong>
+    <span class="dept">Saint Raphaël</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-live-toulon">
+    <strong>Le Live</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/boka-club-anciennement-le-magot-toulon">
+    <strong>BOKA Club (anciennement Le Magot)</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-du-thouar-le-muy">
+    <strong>Château du Thouar</strong>
+    <span class="dept">Le Muy</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-municipale-mireille-durand-saint-cyr-sur-mer">
+    <strong>Bibliothèque Municipale Mireille Durand</strong>
+    <span class="dept">Saint-Cyr-sur-Mer</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-des-arts-le-pradet">
+    <strong>Espace des arts</strong>
+    <span class="dept">Le Pradet</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-culturel-tisot-la-seyne-sur-mer">
+    <strong>Centre Culturel Tisot</strong>
+    <span class="dept">La Seyne-Sur-Mer</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-de-tourisme-de-gassin-gassin">
+    <strong>Office de tourisme de Gassin</strong>
+    <span class="dept">Gassin</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/casino-joa-la-seyne-sur-mer-la-seyne-sur-mer">
+    <strong>Casino Joa La Seyne sur Mer</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-francois-mitterrand-lorgues">
+    <strong>Espace François Mitterrand</strong>
+    <span class="dept">Lorgues</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-congres-saint-raphael">
+    <strong>Palais des Congrès</strong>
+    <span class="dept">Saint-Raphaël</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-carre-sainte-maxime-grande-salle-sainte-maxime">
+    <strong>LE CARRÉ SAINTE-MAXIME - Grande Salle</strong>
+    <span class="dept">Sainte-Maxime</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-polyculturelle-vidauban">
+    <strong>Salle polyculturelle</strong>
+    <span class="dept">Vidauban</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibi-comedia-saint-raphael">
+    <strong>Bibi Comedia</strong>
+    <span class="dept">Saint-Raphaël</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/zenith-toulon-toulon">
+    <strong>Zénith Toulon</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-de-tourisme-intercommunal-la-londe-les-maures">
+    <strong>Office de tourisme Intercommunal</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-jacques-duhamel-sanary-sur-mer">
+    <strong>Médiathèque Jacques Duhamel</strong>
+    <span class="dept">Sanary-sur-Mer</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-de-l-ormeau-ramatuelle">
+    <strong>Place de l'Ormeau</strong>
+    <span class="dept">Ramatuelle</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-de-tourisme-de-roquebrune-sur-argens-roquebrune-sur-argens">
+    <strong>Office de Tourisme de Roquebrune-sur-Argens</strong>
+    <span class="dept">Roquebrune-sur-Argens</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-municipale-jehanne-arnaud-sainte-maxime">
+    <strong>Médiathèque Municipale Jehanne Arnaud</strong>
+    <span class="dept">Sainte-Maxime</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-roger-legrand-puget-sur-argens">
+    <strong>Salle Roger Legrand</strong>
+    <span class="dept">Puget-sur-Argens</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-de-fabregas-romain-bouteille-la-seyne-sur-mer">
+    <strong>Café théâtre de Fabrégas Romain Bouteille</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/moulin-saint-andre-vinon-sur-verdon">
+    <strong>Théâtre Moulin Saint-André</strong>
+    <span class="dept">Vinon-sur-Verdon</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-en-dracenie-draguignan">
+    <strong>Théâtre en Dracénie</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-oiseau-lyre-les-arcs-sur-argens">
+    <strong>L'Oiseau Lyre</strong>
+    <span class="dept">Les Arcs-sur-Argens</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-oiseau-lyre-les-arcs">
+    <strong>L'Oiseau Lyre</strong>
+    <span class="dept">Les Arcs</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/petit-galli-sanary-sur-mer">
+    <strong>Petit Galli</strong>
+    <span class="dept">Sanary-sur-Mer</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/domaine-du-rayol-le-jardin-des-mediterranees-rayol-canadel-sur-mer">
+    <strong>Domaine du Rayol - Le Jardin des Méditerranées</strong>
+    <span class="dept">Rayol-Canadel-sur-Mer</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-des-arcades-grimaud">
+    <strong>Maison des Arcades</strong>
+    <span class="dept">Grimaud</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/tour-des-templiers-hyeres">
+    <strong>Tour des Templiers</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-de-la-fleur-ollioules">
+    <strong>Musée de la Fleur</strong>
+    <span class="dept">Ollioules</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/front-de-mer-le-lavandou">
+    <strong>Front de mer</strong>
+    <span class="dept">Le Lavandou</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-des-arts-et-traditions-populaires-atp-draguignan">
+    <strong>Musée des Arts et Traditions populaires (ATP)</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-de-saint-martin-taradeau">
+    <strong>Château de Saint Martin</strong>
+    <span class="dept">Taradeau</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salin-des-pesquiers-hyeres">
+    <strong>Salin des Pesquiers</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-beausoleil-grimaud">
+    <strong>Salle Beausoleil</strong>
+    <span class="dept">Grimaud</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-de-tourisme-de-hyeres-hyeres">
+    <strong>Office de Tourisme de Hyères</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-des-gueules-rouges-tourves">
+    <strong>Musée des Gueules rouges</strong>
+    <span class="dept">Tourves</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-de-grimaud-grimaud">
+    <strong>Médiathèque de Grimaud</strong>
+    <span class="dept">Grimaud</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-du-patrimoine-grimaud">
+    <strong>Musée du Patrimoine</strong>
+    <span class="dept">Grimaud</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/batterie-du-cap-negre-six-fours-les-plages">
+    <strong>Batterie du Cap Nègre</strong>
+    <span class="dept">Six-Fours-les-Plages</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-de-la-clef-et-de-la-serrure-ollioules">
+    <strong>Musée de la clef et de la serrure</strong>
+    <span class="dept">Ollioules</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/site-des-moulins-regusse">
+    <strong>Site des Moulins</strong>
+    <span class="dept">Régusse</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cercle-des-arts-cotignac">
+    <strong>Cercle des Arts</strong>
+    <span class="dept">Cotignac</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-albert-raphael-ramatuelle">
+    <strong>Espace Culturel Albert Raphaël</strong>
+    <span class="dept">Ramatuelle</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-grainage-cotignac">
+    <strong>Le Grainage</strong>
+    <span class="dept">Cotignac</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/temple-protestant-toulon">
+    <strong>Temple Protestant</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-du-cygne-six-fours-les-plages">
+    <strong>Maison du Cygne</strong>
+    <span class="dept">Six-Fours-les-Plages</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-municipale-jeunesse-charles-vildrac-saint-tropez">
+    <strong>Bibliothèque municipale jeunesse «Charles Vildrac»</strong>
+    <span class="dept">Saint-Tropez</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parc-de-l-estalle-la-crau">
+    <strong>Parc de l'Estalle</strong>
+    <span class="dept">La Crau</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-fraternelle-correns">
+    <strong>La Fraternelle</strong>
+    <span class="dept">Correns</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-romain-frejus">
+    <strong>Théâtre Romain Philippe Léotard</strong>
+    <span class="dept">Fréjus</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-romain-frejus">
+    <strong>Théâtre Romain</strong>
+    <span class="dept">Fréjus</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/domaine-la-martinette-lorgues">
+    <strong>Domaine La Martinette</strong>
+    <span class="dept">Lorgues</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-des-arts-et-traditions-populaires-atp-draguignan">
+    <strong>Musée des ATP</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-balaguier-la-seyne-sur-mer">
+    <strong>Musée Balaguier</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-de-l-artillerie-draguignan">
+    <strong>Musée de l'Artillerie</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-pouillon-la-seyne-sur-mer">
+    <strong>Maison Pouillon</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-manfredo-borsi-montauroux">
+    <strong>Espace Manfredo Borsi</strong>
+    <span class="dept">Montauroux</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-intercommunale-joseph-piegay-vinon-sur-verdon">
+    <strong>Médiathèque intercommunale Joseph Piégay</strong>
+    <span class="dept">Vinon-sur-Verdon</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-michel-grimaud">
+    <strong>Église Saint-Michel</strong>
+    <span class="dept">Grimaud</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/basilique-notre-dame-de-la-victoire-saint-raphael">
+    <strong>Basilique Notre Dame de la Victoire</strong>
+    <span class="dept">Saint-Raphaël</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-de-saint-cyr-sur-mer-saint-cyr-sur-mer">
+    <strong>Église de Saint-Cyr-sur-Mer</strong>
+    <span class="dept">Saint-Cyr-sur-Mer</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/atelier-boutique-ferme-du-lambert-collobrieres">
+    <strong>Atelier-boutique Ferme du Lambert</strong>
+    <span class="dept">Collobrières</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/faculte-de-droit-draguignan">
+    <strong>Faculté de Droit</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-telegraphe-toulon">
+    <strong>Le Télégraphe</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/casino-de-sanary-le-colombet-sanary-sur-mer">
+    <strong>Casino de Sanary - Le Colombet</strong>
+    <span class="dept">Sanary-sur-Mer</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/rue-peiresc-belgentier">
+    <strong>Rue Peiresc</strong>
+    <span class="dept">Belgentier</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-pour-tous-montauroux">
+    <strong>Maison pour tous</strong>
+    <span class="dept">Montauroux</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-de-la-gare-sainte-anastasie-sur-issole">
+    <strong>Place de la gare</strong>
+    <span class="dept">Sainte-Anastasie-sur-Issole</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parc-de-la-navale-la-seyne-sur-mer">
+    <strong>Parc de la Navale</strong>
+    <span class="dept">La Seyne-Sur-Mer</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-des-tourneurs-sur-bois-aiguines">
+    <strong>Musée des tourneurs sur bois</strong>
+    <span class="dept">Aiguines</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-waldberg-seillans">
+    <strong>Maison Waldberg</strong>
+    <span class="dept">Seillans</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bureau-d-information-touristique-fayence">
+    <strong>Bureau d'Information Touristique</strong>
+    <span class="dept">Fayence</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/villa-theo-le-lavandou">
+    <strong>Villa Théo</strong>
+    <span class="dept">Le Lavandou</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bureau-d-information-touristique-bagnols-en-foret">
+    <strong>Bureau d'information touristique</strong>
+    <span class="dept">Bagnols-en-Forêt</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/villa-noailles-hyeres">
+    <strong>Villa Noailles</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-archeologique-saint-raphael">
+    <strong>Musée Archéologique</strong>
+    <span class="dept">Saint-Raphaël</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-d-art-sebastien-saint-cyr-sur-mer">
+    <strong>Centre d'Art Sébastien</strong>
+    <span class="dept">Saint-Cyr-sur-Mer</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/villa-tamaris-la-seyne-sur-mer">
+    <strong>Villa Tamaris</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mhab-musee-d-histoire-et-d-art-de-bormes-bormes-les-mimosas">
+    <strong>MHAB : Musée d'histoire et d'art de Bormes</strong>
+    <span class="dept">Bormes-les-Mimosas</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/quartier-medieval-du-parage-les-arcs-sur-argens">
+    <strong>Quartier Médiéval du Parage</strong>
+    <span class="dept">Les Arcs-sur-Argens</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/village-de-bauduen-bauduen">
+    <strong>Village de Bauduen</strong>
+    <span class="dept">Bauduen</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-edouard-goerg-callian">
+    <strong>Espace Edouard GOERG</strong>
+    <span class="dept">Callian</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-de-rians-rians">
+    <strong>Eglise de Rians</strong>
+    <span class="dept">Rians</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/vignoble-arnaud-saint-maximin-la-sainte-baume">
+    <strong>Vignoble Arnaud</strong>
+    <span class="dept">Saint-Maximin-la-Sainte-Baume</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-du-patrimoine-la-seyne-sur-mer">
+    <strong>Maison du patrimoine</strong>
+    <span class="dept">La Seyne-sur-Mer</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/galerie-michel-estades-toulon">
+    <strong>Galerie Michel Estades</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chapelle-des-penitents-blancs-de-mons-mons">
+    <strong>Chapelle des Pénitents Blancs de Mons</strong>
+    <span class="dept">Mons</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-culture-toulon">
+    <strong>Café Culture</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chapelle-saint-jean-la-garde-freinet">
+    <strong>Chapelle Saint-Jean</strong>
+    <span class="dept">La Garde-Freinet</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/hotel-des-arts-centre-d-art-tpm-toulon">
+    <strong>Hôtel des Arts - Centre d'Art TPM</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/lavoir-vasserot-saint-tropez">
+    <strong>Lavoir Vasserot</strong>
+    <span class="dept">Saint-Tropez</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cabinet-d-arts-graphiques-du-mat-toulon">
+    <strong>Cabinet d'Arts graphiques du MAT</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-banque-musee-des-cultures-et-du-paysage-d-hyeres-hyeres">
+    <strong>La Banque - Musée des Cultures et du Paysage d'Hyères</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/phare-de-camarat-ramatuelle">
+    <strong>Phare de Camarat</strong>
+    <span class="dept">Ramatuelle</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/galerie-horace-vernet-la-londe-les-maures">
+    <strong>Galerie Horace Vernet</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-du-tourisme-bormes-les-mimosas">
+    <strong>Office de Tourisme et des loisirs</strong>
+    <span class="dept">Bormes-les-Mimosas</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-ramatuelle">
+    <strong>Eglise</strong>
+    <span class="dept">Ramatuelle</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-grand-jardin-fayence">
+    <strong>Le Grand Jardin</strong>
+    <span class="dept">Fayence</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/domaine-du-castellas-agay">
+    <strong>Domaine du Castellas</strong>
+    <span class="dept">Agay</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-tourisme-mediatheque-bargemon">
+    <strong>Espace Tourisme & Médiathèque</strong>
+    <span class="dept">Bargemon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-pas-du-cerf-la-londe-les-maures">
+    <strong>Château Pas du Cerf</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/vieux-salins-hyeres">
+    <strong>Vieux Salins</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mairie-d-honneur-toulon">
+    <strong>Mairie d'Honneur</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cafe-theatre-porte-d-italie-toulon">
+    <strong>Café théâtre Porte d'Italie</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mat-musee-d-art-de-toulon-toulon">
+    <strong>MAT - Musée d'Art de Toulon</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/esterel-arena-saint-raphael">
+    <strong>Estérel Arena</strong>
+    <span class="dept">Saint-Raphaël</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-andre-malraux-six-fours-les-plages">
+    <strong>Espace culturel André Malraux</strong>
+    <span class="dept">Six-Fours-les-Plages</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-du-patrimoine-francois-flohic-six-fours-les-plages">
+    <strong>Maison du Patrimoine François Flohic</strong>
+    <span class="dept">Six-Fours-les-Plages</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/lycee-dumont-d-urville-toulon">
+    <strong>Lycée Dumont d'Urville</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/villa-aurelienne-frejus">
+    <strong>Villa Aurélienne</strong>
+    <span class="dept">Fréjus</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-du-tourisme-ollioules">
+    <strong>Office du Tourisme</strong>
+    <span class="dept">Ollioules</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-en-dracenie-draguignan">
+    <strong>Théâtres en Dracénie</strong>
+    <span class="dept">Draguignan</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-sollies-pont">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Solliès-Pont</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/abbaye-de-la-celle-la-celle">
+    <strong>Abbaye de la Celle</strong>
+    <span class="dept">La Celle</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/alpha-scene-montauroux">
+    <strong>Alpha Scène</strong>
+    <span class="dept">Montauroux</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-victor-hugo-puget-sur-argens">
+    <strong>Espace Victor Hugo Puget sur Argens</strong>
+    <span class="dept">Puget-sur-Argens</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/fort-sainte-agathe-hyeres">
+    <strong>Fort Sainte Agathe</strong>
+    <span class="dept">Hyères</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/jardin-des-oliviers-la-londe-les-maures">
+    <strong>Jardin des Oliviers</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parvis-du-zenith-toulon">
+    <strong>Parvis du Zénith</strong>
+    <span class="dept">Toulon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pinede-de-la-plage-de-l-argentiere-la-londe-les-maures">
+    <strong>Pinède de la plage de l'Argentière</strong>
+    <span class="dept">La Londe-les-Maures</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/base-nature-frejus">
+    <strong>Base Nature François Léotard</strong>
+    <span class="dept">Fréjus</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
+<h2 class="dept-title">Alpes-Maritimes</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/palais-nikaia-nice">
+    <strong>Palais Nikaia</strong>
+    <span class="dept">Nice</span>
+    <span class="count">68 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-l-alphabet-nice">
+    <strong>Théâtre L'Alphabet</strong>
+    <span class="dept">Nice</span>
+    <span class="count">43 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/anthea-antibes">
+    <strong>Anthéa</strong>
+    <span class="dept">Antibes</span>
+    <span class="count">42 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-lino-ventura-nice">
+    <strong>Théâtre Lino Ventura</strong>
+    <span class="dept">Nice</span>
+    <span class="count">38 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-le-tribunal-antibes">
+    <strong>Théâtre Le Tribunal</strong>
+    <span class="dept">Antibes</span>
+    <span class="count">36 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-festivals-et-des-congres-de-cannes-cannes">
+    <strong>Palais des Festivals et des Congrès de Cannes</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">33 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-la-cite-nice">
+    <strong>Théâtre de la Cité</strong>
+    <span class="dept">Nice</span>
+    <span class="count">32 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/scene-55-mougins">
+    <strong>Scène 55</strong>
+    <span class="dept">Mougins</span>
+    <span class="count">32 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-national-de-nice-tnn-nice">
+    <strong>Théâtre National de Nice (Tnn)</strong>
+    <span class="dept">Nice</span>
+    <span class="count">25 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-eau-vive-nice">
+    <strong>Théâtre de l'Eau Vive</strong>
+    <span class="dept">Nice</span>
+    <span class="count">23 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antibea-antibes">
+    <strong>Théâtre Antibéa</strong>
+    <span class="dept">Antibes</span>
+    <span class="count">22 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/stockfish-nice">
+    <strong>Stockfish</strong>
+    <span class="dept">Nice</span>
+    <span class="count">22 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/auditorium-les-arlucs-cannes">
+    <strong>Auditorium les Arlucs</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">21 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/opera-de-nice-nice">
+    <strong>Opéra de Nice</strong>
+    <span class="dept">Nice</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-palestre-le-cannet">
+    <strong>La Palestre</strong>
+    <span class="dept">Le Cannet</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-petit-theatre-de-valbonne-valbonne">
+    <strong>Le petit Théâtre de Valbonne</strong>
+    <span class="dept">Valbonne</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-francis-gag-nice">
+    <strong>Théâtre Francis</strong>
+    <span class="dept">Nice</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-helice-contes">
+    <strong>Théâtre de l'Hélice</strong>
+    <span class="dept">Contes</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-pavillon-bleu-roquefort-les-pins">
+    <strong>Le Pavillon Bleu</strong>
+    <span class="dept">Roquefort-les-Pins</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-grasse-grasse">
+    <strong>Théâtre de Grasse</strong>
+    <span class="dept">Grasse</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-debussy-cannes">
+    <strong>Théâtre Debussy</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/casino-barriere-de-menton-menton">
+    <strong>Casino Barrière de Menton</strong>
+    <span class="dept">Menton</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-bellecour-nice">
+    <strong>Théâtre Bellecour</strong>
+    <span class="dept">Nice</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-auguste-escoffier-villeneuve-loubet">
+    <strong>Pôle Culturel Auguste Escoffier</strong>
+    <span class="dept">Villeneuve-Loubet</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/stade-allianz-riviera-nice">
+    <strong>Stade Allianz Riviera</strong>
+    <span class="dept">Nice</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-culturel-prince-jacques-beausoleil">
+    <strong>Centre Culturel Prince Jacques</strong>
+    <span class="dept">Beausoleil</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-culturel-la-providence-nice">
+    <strong>Centre Culturel La Providence</strong>
+    <span class="dept">Nice</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-magnan-nice">
+    <strong>Espace Magnan</strong>
+    <span class="dept">Nice</span>
+    <span class="count">13 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-leonard-de-vinci-mandelieu-la-napoule">
+    <strong>Espace Léonard de Vinci</strong>
+    <span class="dept">Mandelieu-La-Napoule</span>
+    <span class="count">12 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-de-la-mediterranee-nice">
+    <strong>Palais de la Méditerranée</strong>
+    <span class="dept">Nice</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-de-l-europe-menton">
+    <strong>Palais de l'Europe</strong>
+    <span class="dept">Menton</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-et-sportif-du-val-de-siagne-la-roquette-sur-siagne">
+    <strong>Espace Culturel et Sportif du Val de Siagne</strong>
+    <span class="dept">La Roquette-Sur-Siagne</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-francis-gag-nice">
+    <strong>Théâtre Francis Gag</strong>
+    <span class="dept">Nice</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/auditorium-joseph-raybaud-levens">
+    <strong>Auditorium Joseph Raybaud</strong>
+    <span class="dept">Levens</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-minotaure-vallauris">
+    <strong>Le Minotaure</strong>
+    <span class="dept">Vallauris</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-juliette-greco-carros">
+    <strong>Salle Juliette Gréco</strong>
+    <span class="dept">Carros</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-marie-jeanne-marie">
+    <strong>Théâtre Marie-Jeanne</strong>
+    <span class="dept">Marie</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/village-charlot-beausoleil">
+    <strong>Village Charlot</strong>
+    <span class="dept">Beausoleil</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-municipale-a-ca-d-brei-breil-sur-roya">
+    <strong>Salle municipale A Ca d'Breï</strong>
+    <span class="dept">Breil-sur-Roya</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-bouff-scene-nice">
+    <strong>Le Bouff'Scène</strong>
+    <span class="dept">Nice</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-minotaure-vallauris-golfe-juan">
+    <strong>Le Minotaure</strong>
+    <span class="dept">Vallauris Golfe Juan</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/casino-terrazur-cagnes-sur-mer">
+    <strong>Casino Terrazur</strong>
+    <span class="dept">Cagnes-Sur-Mer</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-les-funambules-cap-d-ail">
+    <strong>Théâtre Les Funambules</strong>
+    <span class="dept">Cap-d'Ail</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-miramar-cannes">
+    <strong>Espace Miramar</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-lavoir-theatre-menton">
+    <strong>Le Lavoir Théâtre</strong>
+    <span class="dept">Menton</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-palais-stephanie-jw-marriott-cannes-cannes">
+    <strong>THEATRE CROISETTE - JW MARRIOTT</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-la-semeuse-nice">
+    <strong>Théâtre de la Semeuse</strong>
+    <span class="dept">Nice</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-bocal-nice">
+    <strong>Théâtre du Bocal</strong>
+    <span class="dept">Nice</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-la-licorne-cannes">
+    <strong>Théâtre de la Licorne</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-verdure-nice">
+    <strong>Théâtre de Verdure</strong>
+    <span class="dept">Nice</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-oiseaux-nice">
+    <strong>Théâtre des Oiseaux</strong>
+    <span class="dept">Nice</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/limpertinent-nice">
+    <strong>L’Impertinent</strong>
+    <span class="dept">Nice</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pre-des-arts-valbonne">
+    <strong>Pré des Arts</strong>
+    <span class="dept">Valbonne</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-leonard-de-vinci-cannes">
+    <strong>Espace Léonard de Vinci</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/musee-departemental-des-merveilles-tende">
+    <strong>Musée départemental des Merveilles</strong>
+    <span class="dept">Tende</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-du-grand-jardin-vence">
+    <strong>Place du Grand Jardin</strong>
+    <span class="dept">Vence</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/fondation-maeght-saint-paul-de-vence">
+    <strong>Fondation Maeght</strong>
+    <span class="dept">Saint-Paul-De-Vence</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-de-l-agriculture-nice">
+    <strong>Palais de l'Agriculture</strong>
+    <span class="dept">Nice</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-municipal-du-rouret-le-rouret">
+    <strong>Théâtre municipal du Rouret</strong>
+    <span class="dept">Le Rouret</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-109-nice">
+    <strong>Le 109</strong>
+    <span class="dept">Nice</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cercle-des-artistes-saint-paul-de-vence">
+    <strong>Cercle des Artistes</strong>
+    <span class="dept">Saint-Paul-de-Vence</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-de-tourisme-2-rue-grande-06570-saint-paul-de-vence-saint-paul-de-vence">
+    <strong>Office de Tourisme, 2 rue Grande, 06570 Saint-Paul-de-Vence</strong>
+    <span class="dept">Saint-Paul-de-Vence</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-francois-de-paule-nice">
+    <strong>Église Saint-François-de-Paule</strong>
+    <span class="dept">Nice</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-forum-jorge-francois-nice">
+    <strong>Théâtre Forum Jorge François</strong>
+    <span class="dept">Nice</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cinema-d-hier-et-d-aujourd-hui-sospel">
+    <strong>Cinéma d'hier et d'aujourd'hui</strong>
+    <span class="dept">Sospel</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-martin-saint-augustin-nice">
+    <strong>Eglise Saint-Martin Saint-Augustin</strong>
+    <span class="dept">Nice</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-festivals-semec-cannes">
+    <strong>Palais des Festivals - Semec</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/office-du-tourisme-biot">
+    <strong>Office du tourisme</strong>
+    <span class="dept">Biot</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-impasse-nice">
+    <strong>Théâtre de l'Impasse</strong>
+    <span class="dept">Nice</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/crypte-de-l-eglise-beaulieu-sur-mer">
+    <strong>Crypte de l'Eglise</strong>
+    <span class="dept">Beaulieu-Sur-Mer</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-michel-daner-beausoleil">
+    <strong>Théâtre Michel Daner</strong>
+    <span class="dept">Beausoleil</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-jean-ferrat-drap">
+    <strong>Espace Jean Ferrat</strong>
+    <span class="dept">Drap</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-nice-saleya-nice">
+    <strong>Théâtre Nice-Saleya</strong>
+    <span class="dept">Nice</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/basilique-saint-michel-archange-menton">
+    <strong>Basilique Saint-Michel Archange</strong>
+    <span class="dept">Menton</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-des-platanes-sospel">
+    <strong>Place des Platanes</strong>
+    <span class="dept">Sospel</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-expo-congres-mandelieu-la-napoule">
+    <strong>Centre Expo Congrès</strong>
+    <span class="dept">Mandelieu-La-Napoule</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/altherax-music-nice">
+    <strong>Altherax Music</strong>
+    <span class="dept">Nice</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-avant-scene-vence">
+    <strong>Théâtre de l'Avant-Scène</strong>
+    <span class="dept">Vence</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/forum-jacques-prevert-carros">
+    <strong>Forum Jacques Prévert</strong>
+    <span class="dept">Carros</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-alexandre-iii-cannes">
+    <strong>Théâtre Alexandre III</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-palais-stephanie-jw-marriott-cannes-cannes">
+    <strong>Théâtre Palais Stéphanie, JW Marriott Cannes</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/les-espaces-du-fort-carre-antibes">
+    <strong>Les Espaces du Fort Carré</strong>
+    <span class="dept">Antibes</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/parvis-de-l-hotel-de-ville-saint-laurent-du-var">
+    <strong>Parvis de l'Hôtel de Ville</strong>
+    <span class="dept">Saint-Laurent-Du-Var</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mougins-village-mougins">
+    <strong>Mougins village</strong>
+    <span class="dept">Mougins</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-du-jeu-de-boules-saint-paul-de-vence">
+    <strong>Place du jeu de boules</strong>
+    <span class="dept">Saint-Paul-de-Vence</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-la-mer-jean-marais-vallauris">
+    <strong>Théâtre de la Mer Jean Marais</strong>
+    <span class="dept">Vallauris</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-francis-palmero-menton">
+    <strong>Théâtre Francis Palmero</strong>
+    <span class="dept">Menton</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-andre-malraux-villeneuve-loubet">
+    <strong>Espace Culturel André Malraux</strong>
+    <span class="dept">Villeneuve Loubet</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-raimu-cannes">
+    <strong>Salle Raimu</strong>
+    <span class="dept">Cannes</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-du-thiey-saint-vallier-de-thiey">
+    <strong>Espace du Thiey</strong>
+    <span class="dept">Saint-Vallier-De-Thiey</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/place-de-france-mandelieu-la-napoule">
+    <strong>Place de France</strong>
+    <span class="dept">Mandelieu-La-Napoule</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/min-dazur-nice">
+    <strong>MIN d’Azur</strong>
+    <span class="dept">Nice</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
+<h2 class="dept-title">Vaucluse</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/confluence-spectacles-avignon">
+    <strong>Confluence Spectacles</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">60 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/opera-grand-avignon-avignon">
+    <strong>Opéra Grand Avignon</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">55 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/marelle-des-teinturiers-avignon">
+    <strong>Marelle des Teinturiers</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-astrolabe-sorgues">
+    <strong>Théâtre de l'Astrolabe</strong>
+    <span class="dept">Sorgues</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-sablier-orange">
+    <strong>Théâtre du Sablier</strong>
+    <span class="dept">Orange</span>
+    <span class="count">19 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-observance-avignon">
+    <strong>Théâtre de l'Observance</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-garance-scene-nationale-de-cavaillon-cavaillon">
+    <strong>La Garance Scène Nationale de Cavaillon</strong>
+    <span class="dept">Cavaillon</span>
+    <span class="count">17 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-princes-orange">
+    <strong>Palais des Princes</strong>
+    <span class="dept">Orange</span>
+    <span class="count">15 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-boiserie-mazan">
+    <strong>La Boiserie</strong>
+    <span class="dept">Mazan</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-papes-avignon">
+    <strong>Palais des Papes</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-pertuis-pertuis">
+    <strong>Théâtre de Pertuis</strong>
+    <span class="dept">Pertuis</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-la-carreterie-avignon">
+    <strong>Théâtre la Carreterie</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-golovine-avignon">
+    <strong>Théâtre Golovine</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-cabaret-carpentras">
+    <strong>Le Cabaret</strong>
+    <span class="dept">Carpentras</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-halles-avignon">
+    <strong>Théâtre des Halles</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-chene-noir-avignon">
+    <strong>Théâtre du Chêne noir</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-cigaliere-bollene">
+    <strong>La Cigalière</strong>
+    <span class="dept">Bollène</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-balcon-avignon">
+    <strong>Théâtre du Balcon</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">8 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antique-vaison-la-romaine">
+    <strong>Théâtre Antique</strong>
+    <span class="dept">Vaison-La-Romaine</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-benoit-xii-avignon">
+    <strong>Théâtre Benoît XII</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-totem-avignon">
+    <strong>Le Totem</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-autre-scene-vedene-avignon">
+    <strong>L'Autre Scène (Vedène)</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-transversal-avignon">
+    <strong>Théâtre Transversal</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antique-orange">
+    <strong>Théâtre Antique d'Orange</strong>
+    <span class="dept">Orange</span>
+    <span class="count">5 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-grenier-a-sel-avignon">
+    <strong>Le Grenier à Sel</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-au-vieux-balancier-avignon">
+    <strong>Théâtre au Vieux Balancier</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/bibliotheque-renaud-barrault-avignon">
+    <strong>Bibliothèque Renaud Barrault</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-de-l-arbousiere-chateauneuf-de-gadagne">
+    <strong>Salle de l'Arbousière</strong>
+    <span class="dept">Chateauneuf De Gadagne</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-polyvalente-saint-didier">
+    <strong>Salle Polyvalente</strong>
+    <span class="dept">Saint-Didier</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/11-avignon-avignon">
+    <strong>11 - Avignon</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-alphonse-daudet-orange">
+    <strong>Espace Alphonse Daudet</strong>
+    <span class="dept">Orange</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-antique-orange">
+    <strong>Théâtre Antique</strong>
+    <span class="dept">Orange</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/atypik-theatre-avignon">
+    <strong>Atypik Théâtre</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/laurette-theatre-avignon">
+    <strong>Laurette Théâtre</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-comedie-d-avignon-avignon">
+    <strong>La Comédie d'Avignon</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-maubec">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Maubec</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mjc-cavaillon">
+    <strong>Mjc</strong>
+    <span class="dept">Cavaillon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-du-livre-et-de-la-culture-bonnieux">
+    <strong>Maison du Livre et de la Culture</strong>
+    <span class="dept">Bonnieux</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-culturel-des-augustins-pernes-les-fontaines">
+    <strong>Centre Culturel des Augustins</strong>
+    <span class="dept">Pernes-Les-Fontaines</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/au-chapeau-rouge-avignon">
+    <strong>Au Chapeau Rouge</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/confidentiel-theatre-sorgues">
+    <strong>Confidentiel Théâtre</strong>
+    <span class="dept">Sorgues</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/les-hivernales-avignon">
+    <strong>Les Hivernales</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-incongru-avignon">
+    <strong>L'Incongru</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/paradise-republique-avignon">
+    <strong>Paradise République</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/oliver-orange">
+    <strong>Oliver</strong>
+    <span class="dept">Orange</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-malemort-du-comtat">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Malemort-Du-Comtat</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-l-isle-sur-la-sorgue">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">L'Isle-Sur-La-Sorgue</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-roger-orlando-caumont-sur-durance">
+    <strong>Salle des Fêtes Roger Orlando</strong>
+    <span class="dept">Caumont-Sur-Durance</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-roseau-teinturiers-avignon">
+    <strong>Espace Roseau Teinturiers</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-carmes-avignon">
+    <strong>Théâtre des Carmes</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/auditorium-jean-moulin-le-thor">
+    <strong>Auditorium Jean Moulin</strong>
+    <span class="dept">Le Thor</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/fruitiere-numerique-lourmarin">
+    <strong>Fruitière Numérique</strong>
+    <span class="dept">Lourmarin</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-barthelemy-vacqueyras">
+    <strong>Eglise Saint-Barthélémy</strong>
+    <span class="dept">Vacqueyras</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-3-raisins-avignon">
+    <strong>Théâtre des 3 Raisins</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-du-barroux-le-barroux">
+    <strong>Château du Barroux</strong>
+    <span class="dept">Le Barroux</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-sonograf-le-thor">
+    <strong>Le Sonograf</strong>
+    <span class="dept">Le Thor</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-des-2-mondes-vaison-la-romaine">
+    <strong>Théâtre des 2 Mondes</strong>
+    <span class="dept">Vaison-La-Romaine</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-de-l-arrache-coeur-avignon">
+    <strong>Théâtre de l'Arrache Coeur</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/l-isle-sur-la-sorgue-l-isle-sur-la-sorgue">
+    <strong>L'Isle sur la Sorgue</strong>
+    <span class="dept">L'Isle-Sur-La-Sorgue</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-camille-claudel-sorgues">
+    <strong>Pôle Culturel Camille Claudel</strong>
+    <span class="dept">Sorgues</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-de-la-tour-d-aigues-la-tour-d-aigues">
+    <strong>Château de la Tour d'Aigues</strong>
+    <span class="dept">La Tour-D'Aigues</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-manutention-avignon">
+    <strong>La Manutention</strong>
+    <span class="dept">Avignon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-saignon">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Saignon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/saint-saturnin-les-apt-saint-saturnin-les-apt">
+    <strong>Saint Saturnin-Lès-Apt</strong>
+    <span class="dept">Saint-Saturnin-Lès-Apt</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-sorgues">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Sorgues</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-merindol">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Mérindol</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/domaine-rabasse-charavin-cairanne">
+    <strong>Domaine Rabasse Charavin</strong>
+    <span class="dept">Cairanne</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/les-terrasses-d-adrien-sannes">
+    <strong>Les Terrasses d'Adrien</strong>
+    <span class="dept">Sannes</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
+<h2 class="dept-title">Hautes-Alpes</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/le-quattro-gap">
+    <strong>Le Quattro</strong>
+    <span class="dept">Gap</span>
+    <span class="count">31 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-de-spectacle-hotel-club-le-1850-risoul">
+    <strong>Salle de spectacle Hôtel Club Le 1850</strong>
+    <span class="dept">Risoul</span>
+    <span class="count">24 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-du-brianconnais-briancon">
+    <strong>Théâtre du Briançonnais</strong>
+    <span class="dept">Briançon</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-la-passerelle-gap">
+    <strong>Théâtre La passerelle</strong>
+    <span class="dept">Gap</span>
+    <span class="count">20 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-de-spectacle-le-panoramic-puy-saint-vincent">
+    <strong>Salle de spectacle Le Panoramic</strong>
+    <span class="dept">Puy-Saint-Vincent</span>
+    <span class="count">14 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-du-dome-le-monetier-les-bains">
+    <strong>Salle du Dôme</strong>
+    <span class="dept">Le Monêtier-Les-Bains</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/le-fayore-saint-michel-de-chaillol">
+    <strong>Le Fayore</strong>
+    <span class="dept">Saint-Michel-De-Chaillol</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-ecrins-orcieres">
+    <strong>Salle des Écrins</strong>
+    <span class="dept">Orcières</span>
+    <span class="count">6 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-jean-paul-reynier-saint-jean-saint-nicolas">
+    <strong>Salle Jean-Paul Reynier</strong>
+    <span class="dept">Saint-Jean-Saint-Nicolas</span>
+    <span class="count">4 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/mediatheque-saint-jean-saint-nicolas">
+    <strong>Médiathèque</strong>
+    <span class="dept">Saint-Jean-Saint-Nicolas</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-du-queyron-guillestre">
+    <strong>Salle du Queyron</strong>
+    <span class="dept">Guillestre</span>
+    <span class="count">3 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/salle-des-fetes-arvieux">
+    <strong>Salle des Fêtes</strong>
+    <span class="dept">Arvieux</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/foyer-culturel-l-argentiere-la-bessee">
+    <strong>Foyer Culturel</strong>
+    <span class="dept">L'Argentière-La-Bessée</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/pole-culturel-le-quai-des-arts-veynes">
+    <strong>Pôle Culturel Le Quai des Arts</strong>
+    <span class="dept">Veynes</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-face-b-briancon">
+    <strong>La Face B</strong>
+    <span class="dept">Briançon</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-etienne-vallouise-pelvoux">
+    <strong>Église Saint Étienne</strong>
+    <span class="dept">Vallouise-Pelvoux</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/la-manutention-embrun">
+    <strong>La Manutention</strong>
+    <span class="dept">Embrun</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/chateau-de-montmaur-montmaur">
+    <strong>Château de Montmaur</strong>
+    <span class="dept">Montmaur</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
+<h2 class="dept-title">Alpes-de-Haute-Provence</h2>
+<div class="cities-grid"><article class="city-card">
+  <a href="/salle/theatre-durance-chateau-arnoux-saint-auban">
+    <strong>Théâtre Durance</strong>
+    <span class="dept">Château-Arnoux-Saint-Auban</span>
+    <span class="count">30 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/palais-des-congres-digne-les-bains">
+    <strong>Palais des Congrès</strong>
+    <span class="dept">Digne-Les-Bains</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-culturel-rene-char-digne-les-bains">
+    <strong>Centre Culturel René Char</strong>
+    <span class="dept">Digne-Les-Bains</span>
+    <span class="count">18 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/archives-departementales-digne-les-bains">
+    <strong>Archives départementales</strong>
+    <span class="dept">Digne-les-Bains</span>
+    <span class="count">11 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/centre-des-congres-l-etoile-greoux-les-bains">
+    <strong>Centre des Congrès L'Etoile</strong>
+    <span class="dept">Gréoux-Les-Bains</span>
+    <span class="count">10 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-jean-lebleu-manosque">
+    <strong>Théâtre Jean Lebleu</strong>
+    <span class="dept">Manosque</span>
+    <span class="count">9 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/theatre-henri-fluchere-sainte-tulle">
+    <strong>Théâtre Henri Fluchère</strong>
+    <span class="dept">Sainte-Tulle</span>
+    <span class="count">7 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-de-dauphin-dauphin">
+    <strong>Eglise de Dauphin</strong>
+    <span class="dept">Dauphin</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/forcalquier-forcalquier">
+    <strong>Forcalquier</strong>
+    <span class="dept">Forcalquier</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/maison-alexandra-david-neel-digne-les-bains">
+    <strong>Maison Alexandra David-Neel</strong>
+    <span class="dept">Digne-les-Bains</span>
+    <span class="count">2 spectacles</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cathedrale-notre-dame-des-pommiers-sisteron">
+    <strong>Cathédrale Notre-Dame des Pommiers</strong>
+    <span class="dept">Sisteron</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-saint-sauveur-manosque">
+    <strong>Eglise Saint Sauveur</strong>
+    <span class="dept">Manosque</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/eglise-de-la-nativite-la-garde">
+    <strong>Eglise de la Nativité</strong>
+    <span class="dept">La Garde</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/espace-culturel-bonne-fontaine-forcalquier">
+    <strong>Espace Culturel Bonne Fontaine</strong>
+    <span class="dept">Forcalquier</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/greoux-in-corsica-greoux-les-bains">
+    <strong>Greoux In Corsica</strong>
+    <span class="dept">Gréoux-Les-Bains</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article><article class="city-card">
+  <a href="/salle/cloitre-saint-dominique-sisteron">
+    <strong>Cloître Saint Dominique</strong>
+    <span class="dept">Sisteron</span>
+    <span class="count">1 spectacle</span>
+  </a>
+</article></div>
 </main>
 <footer class="site-footer">
   <div class="footer-links">
@@ -1016,5 +4053,5 @@ document.addEventListener('DOMContentLoaded', function() {
   </div>
   <p>© Scènes du Sud — Agenda des spectacles vivants en région PACA</p>
 </footer>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e91e5edd824ff8',t:'MTc5ODA0NzI4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e91e5edd824ff8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e92161586aacc5',t:'MTc5ODA0NzQwNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e92161586aacc5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
