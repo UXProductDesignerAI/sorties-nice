@@ -183,13 +183,90 @@ def page_mama(s):
                         ad="21 boulevard de Riquier, 06300 Nice",
                         u="https://fr.mamashelter.com/nice/agenda/", src="Mama Shelter")
 
+# ---------- Palais Nikaïa (Ville de Nice) ----------
+
+def casse(nom):
+    """« ONE NIGHT OF QUEEN » devient « One Night Of Queen »."""
+    return re.sub(r"[^\W\d_]+", lambda m: m.group().capitalize(), nom) if nom.isupper() else nom
+
+def page_nikaia(s):
+    for art in re.findall(r'<article class="bloc-event.*?</article>', s, re.S):
+        nom = casse(premier(r'<h1 itemprop="name">(.*?)</h1>', art))
+        a = re.search(r'itemprop="startDate" datetime="([\d-]+)(?:T(\d\d:\d\d))?', art)
+        if not nom or not a:
+            continue
+        h = a.group(2) if a.group(2) not in (None, "00:00") else ""
+        fin = premier(r'itemprop="endDate" datetime="([\d-]+)', art)
+        prix = premier(r'itemprop="offers" content="([^"\n]*)', art)
+        yield evenement(
+            n=nom, ty="Spectacle", d=jours(a.group(1), fin), h=[h] if h else [], l="Palais Nikaïa",
+            ad="163 boulevard du Mercantour, 06200 Nice", p=prix if re.search(r"\d", prix) else "",
+            eve=0 if h else 1, src="Palais Nikaïa",
+            u="https://www.nikaia.fr" + premier(r'<a href="(/programmation/[^"]+)"', art))
+
+def nikaia():
+    vus = set()
+    for n in range(1, 21):
+        lot = [e for e in page_nikaia(lire(f"https://www.nikaia.fr/programmation?page_programmation={n}"))
+               if (e["u"], e["d"][0]) not in vus]
+        if not lot:
+            return
+        vus |= {(e["u"], e["d"][0]) for e in lot}
+        yield from lot
+        time.sleep(1)
+
+# ---------- Scènes du Sud, salle par salle ----------
+
+SALLES = {"altherax-music-nice": ("Altherax", "105 route de Canta Galet, 06200 Nice"),
+          "palais-de-la-mediterranee-nice": ("Palais de la Méditerranée", "13 promenade des Anglais, 06000 Nice"),
+          "stade-allianz-riviera-nice": ("Allianz Riviera", "Boulevard des Jardiniers, 06200 Nice")}
+
+def page_scenes(s, lieu, adresse):
+    for art in re.findall(r'<article class="card".*?</article>', s, re.S):
+        nom = premier(r'itemprop="name">(.*?)</div>', art)
+        debut = premier(r'itemprop="startDate" content="(\d{4}-\d\d-\d\d)', art)
+        if not nom or not debut or "EventCancelled" in art:
+            continue
+        h = premier(r'itemprop="startDate" content="[\d-]+T(\d\d:\d\d)', art)
+        h = "" if h == "00:00" else h
+        fin = premier(r'itemprop="endDate" content="(\d{4}-\d\d-\d\d)', art)
+        d = jours(debut, fin)
+        if len(d) > 4:
+            continue
+        genre = premier(r'class="card-category">(.*?)</div>', art)
+        nom = re.sub(r"^Concerts? (?:de |d['’])", "", nom)
+        yield evenement(
+            n=nom, ty=famille([plat(genre)]), d=d, h=[h] if h else [], l=lieu, ad=adresse,
+            p=re.sub(r"^(?=\d)", "Dès ", premier(r'class="card-price">(.*?)</div>', art)), eve=0 if h else 1,
+            u=premier(r'itemprop="url" content="([^"]+)"', art), src="Scènes du Sud")
+
+def scenes():
+    for slug, (lieu, adresse) in SALLES.items():
+        yield from page_scenes(lire(f"https://scenesdusud.fr/salle/{slug}"), lieu, adresse)
+        time.sleep(1)
+
 # ---------- assemblage ----------
+
+VIDES = set("theatre palais salle stade concert spectacle festival soiree nice avec dans pour".split())
+
+def mots(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return {m for m in re.findall(r"[a-z0-9]+", s) if len(m) > 2 and m not in VIDES}
+
+def memes(a, b):
+    """Même sortie annoncée par deux sources : même salle et noms très proches."""
+    if not mots(a.get("l", "")) & mots(b.get("l", "")):
+        return False
+    x, y = mots(a["n"]), mots(b["n"])
+    return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.75
 
 def assembler(listes, aujourdhui, limite):
     """Une ligne par (nom, lieu, jour), les horaires du jour réunis. La première source gagne."""
-    vus, par_jour = {}, {}
+    vus, par_jour, retenus = {}, {}, {}
     for liste in listes:
         deja = set(vus)
+        avant = {j: list(l) for j, l in retenus.items()}
         for e in liste:
             for jour in e["d"]:
                 if not aujourdhui <= jour <= limite:
@@ -197,7 +274,10 @@ def assembler(listes, aujourdhui, limite):
                 cle = (plat(e["n"]), jour)
                 if cle in deja:  # déjà donné par une source prioritaire
                     continue
+                if any(memes(e, autre) for autre in avant.get(jour, [])):
+                    continue
                 vus[cle] = True
+                retenus.setdefault(jour, []).append(e)
                 k = cle + (plat(e.get("l", "")),)
                 if k not in par_jour:
                     par_jour[k] = {**e, "d": [jour], "h": list(e.get("h", []))}
@@ -220,12 +300,10 @@ def main():
     if len(v) < MINIMUM_VILLE:
         sys.exit("Trop peu d'événements de la Ville : la version en ligne est conservée.")
     listes, absentes = [v], []
-    for nom, url, lecteur in [
-            ("Le 109", "https://le109.nice.fr/", page_109),
-            ("Panda Events", "https://www.panda-events.com/agenda/", page_panda),
-            ("Mama Shelter", "https://fr.mamashelter.com/nice/agenda/", page_mama)]:
+
+    def ajouter(nom, lecture):
         try:
-            lot = list(lecteur(lire(url)))
+            lot = list(lecture())
         except Exception as err:
             print(f"::warning::{nom} illisible : {err}")
             lot = []
@@ -234,12 +312,20 @@ def main():
             print(f"::warning::{nom} : aucun événement lu")
             absentes.append(nom)
         listes.append(lot)
+
+    ajouter("Le 109", lambda: page_109(lire("https://le109.nice.fr/")))
+    ajouter("Panda Events", lambda: page_panda(lire("https://www.panda-events.com/agenda/")))
+    ajouter("Mama Shelter", lambda: page_mama(lire("https://fr.mamashelter.com/nice/agenda/")))
+    ajouter("Palais Nikaïa", nikaia)
     listes.append(json.loads((RACINE / "scripts/manuel.json").read_text("utf-8")))
+    ajouter("Scènes du Sud", scenes)
     ev = assembler(listes, auj, limite)
     (RACINE / "site/events.json").write_text(
         json.dumps({"maj": maintenant.isoformat(timespec="minutes"), "absentes": absentes, "ev": ev},
                    ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"Écrits : {len(ev)}")
+    for salle in ("Stockfish", "Altherax", "Mama", "109", "Frigo", "Nikaïa", "Dix-Huit", "Allianz"):
+        print(f"  {salle} : {sum(salle.lower() in e.get('l', '').lower() for e in ev)}")
 
 if __name__ == "__main__":
     main()

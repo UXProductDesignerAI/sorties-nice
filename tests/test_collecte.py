@@ -14,6 +14,16 @@ MAMA = '''<li class="o-events__item"><h3 class="m-event__title a">Nico</h3>
 <span class="m-event__multidate">De retour le 09/01/2027</span><span>Dj set</span>
 <time class="m-event__infos__hours" datetime="">de 20h30 à 00h30</time></li>'''
 
+NIKAIA = '''<article class="bloc-event" itemscope><a href="/programmation/one-night"><img></a>
+<h1 itemprop="name">ONE NIGHT OF QUEEN</h1><meta itemprop="offers" content="De 49 à 82€
+
+Contact"><time itemprop="startDate" datetime="2027-01-09T20:30">samedi</time></article>'''
+
+SCENES = '''<article class="card" data-genre="concert"><div class="card-category">Concert</div>
+<div class="card-price">12€</div><div class="card-title" itemprop="name">Concert d'ATHAMAY</div>
+<meta itemprop="startDate" content="2027-01-09"><meta itemprop="endDate" content="2027-01-09">
+<meta itemprop="url" content="https://scenesdusud.fr/spectacle/x"></article>'''
+
 class Collecte(unittest.TestCase):
     def test_ville(self):
         e = next(c.page_ville(VILLE))
@@ -24,6 +34,22 @@ class Collecte(unittest.TestCase):
         e = next(c.page_mama(MAMA))
         self.assertEqual((e["d"], e["ty"], e["h"]),
                          (["2026-12-26", "2027-01-09"], "Soirée", ["20:30-00:30"]))
+
+    def test_nikaia(self):
+        e = next(c.page_nikaia(NIKAIA))
+        self.assertEqual((e["n"], e["d"], e["h"], e["p"]),
+                         ("One Night Of Queen", ["2027-01-09"], ["20:30"], "De 49 à 82€"))
+
+    def test_scenes_du_sud(self):
+        e = next(c.page_scenes(SCENES, "Altherax", "Nice"))
+        self.assertEqual((e["n"], e["ty"], e["l"], e["p"], e["eve"]), ("ATHAMAY", "Concert", "Altherax", "Dès 12€", 1))
+
+    def test_noms_proches_meme_salle(self):
+        a = [{"n": "Shen Yun 2027", "l": "Palais Nikaïa", "d": ["2027-02-02"], "h": [], "src": "1"}]
+        b = [{"n": "SHEN YUN", "l": "Nikaïa", "d": ["2027-02-02"], "h": [], "src": "2"},
+             {"n": "SHEN YUN", "l": "Opéra", "d": ["2027-02-02"], "h": [], "src": "3"}]
+        ev = c.assembler([a, b], "2026-12-23", "2027-04-01")
+        self.assertEqual(sorted(e["src"] for e in ev), ["1", "3"])
 
     def test_doublons_et_dates_passees(self):
         a = [{"n": "Outcast Torino", "l": "Frigo 16", "d": ["2027-01-22"], "h": ["20:00"], "src": "1"}]

@@ -8,7 +8,7 @@ iPhone : ouvrir la page dans Safari, Partager, « Sur l'écran d'accueil ». And
 
 ## Mise à jour
 
-GitHub Actions relit les agendas trois fois par jour (`scripts/collecte.py`), puis publie la page. Sources lues : Ville de Nice, Le 109, Panda Events, Mama Shelter. Les dates d'Antibes, Cannes, Villeneuve-Loubet et quelques autres sont saisies à la main (`scripts/manuel.json`).
+GitHub Actions relit les agendas trois fois par jour (`scripts/collecte.py`), puis publie la page. Sources lues : Ville de Nice, Le 109, Panda Events, Mama Shelter, Palais Nikaïa, et Scènes du Sud pour l'Altherax, le Palais de la Méditerranée et l'Allianz Riviera. Les dates d'Antibes, Cannes, Villeneuve-Loubet et quelques autres sont saisies à la main (`scripts/manuel.json`).
 
 ## Limites
 
