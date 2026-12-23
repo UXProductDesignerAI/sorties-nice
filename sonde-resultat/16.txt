@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html class="gemino" lang="fr-fr">
+    <head>
+        <link rel="stylesheet" type="text/css" href="https://my.weezevent.com/_static/weezevent-base-a7683fcfaa03ca42b6c0.css" />
+        <link rel="stylesheet" type="text/css" href="https://static.weezevent.com/icons/WeezFont.css">
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-K89VXH3JTP"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-K89VXH3JTP');
+        </script>
+        <link rel="icon" href="https://weezevent.com/favicon.ico" />
+        
+
+        
+
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <meta http-equiv="content-language" content="fr-fr">
+        <meta http-equiv="X-UA-Compatible" content="IE=11">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+
+        
+
+         
+<meta property="og:title" content="Le Nouvel An des Frenchy, au Stade Allianz Riviera NICE"/>
+<meta property="og:description" content="
+
+
+
+
+
+
+
+
+
+
+
+NICE, PRÊTS À PASSER EN 2027 AVEC LES FRENCHY ? 
+
+												Pour clôturer 2026 comme il se doit, L’apéro des Frenchy voit les choses en grand !
+
+
+ 1 BILLET = 1 CONSOMMATION OFFERTE* ! 
+
+
+												Le jeudi 31 décembre, on vous donne rendez-vous dès 19h30 dans les salons VIP Est de l’Allianz Riviera pour un réveillon festif, convivial et haut en couleur, à partager en famille ou entre amis.
+
+ LE NOUVEL AN DES FRENCHY
+												Une soirée 100 % chanson française, des classiques indémodables aux tubes d’aujourd’hui !
+
+												Au programme : des refrains repris à tue-tête, des souvenirs, des éclats de rire et surtout, une immense envie de faire la fête ensemble.
+
+												Et à minuit ? On accueille 2027 comme il se doit, tous réunis sur les plus grands hits français ! 
+
+												----------------------------------------------------------------
+
+ Dress code : cabaret strass &amp;amp; paillettes, sortez le grand jeu !
+
+ Animations : Photobox et surprises...
+
+ Restauration : plusieurs prestataires locaux pour vous régaler !
+
+ Mineurs autorisés ! Un réveillon pour toutes les générations ! Petits et grands sont les bienvenus pour célébrer la nouvelle année ensemble.
+
+ Suivez-nous sur instagram : @aperodesfrenchy
+www.instagram.com/aperodesfrenchy
+
+ Animaux de compagnie non autorisés 
+
+ Evénement filmé et photographié
+
+ Pour des raisons de sécurité, les gourdes, bouteilles et contenants personnels ne sont pas autorisés
+
+
+
+
+
+
+
+
+
+
+
+
+	 
+"/>
+<title>Le Nouvel An des Frenchy, au Stade Allianz Riviera NICE</title>
+<meta name="description" content="
+
+
+
+
+
+
+
+
+
+
+
+NICE, PRÊTS À PASSER EN 2027 AVEC LES FRENCHY ? 
+
+												Pour clôturer 2026 comme il se doit, L’apéro des Frenchy voit les choses en grand !
+
+
+ 1 BILLET = 1 CONSOMMATION OFFERTE* ! 
+
+
+												Le jeudi 31 décembre, on vous donne rendez-vous dès 19h30 dans les salons VIP Est de l’Allianz Riviera pour un réveillon festif, convivial et haut en couleur, à partager en famille ou entre amis.
+
+ LE NOUVEL AN DES FRENCHY
+												Une soirée 100 % chanson française, des classiques indémodables aux tubes d’aujourd’hui !
+
+												Au programme : des refrains repris à tue-tête, des souvenirs, des éclats de rire et surtout, une immense envie de faire la fête ensemble.
+
+												Et à minuit ? On accueille 2027 comme il se doit, tous réunis sur les plus grands hits français ! 
+
+												----------------------------------------------------------------
+
+ Dress code : cabaret strass &amp;amp; paillettes, sortez le grand jeu !
+
+ Animations : Photobox et surprises...
+
+ Restauration : plusieurs prestataires locaux pour vous régaler !
+
+ Mineurs autorisés ! Un réveillon pour toutes les générations ! Petits et grands sont les bienvenus pour célébrer la nouvelle année ensemble.
+
+ Suivez-nous sur instagram : @aperodesfrenchy
+www.instagram.com/aperodesfrenchy
+
+ Animaux de compagnie non autorisés 
+
+ Evénement filmé et photographié
+
+ Pour des raisons de sécurité, les gourdes, bouteilles et contenants personnels ne sont pas autorisés
+
+
+
+
+
+
+
+
+
+
+
+
+	 
+"/>
+
+
+    <meta property="og:image" content="https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg"/>
+    
+    
+
+        <meta property="og:url" content="https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice"/>
+        <meta property="og:type" content="website"/>
+
+        <link rel="canonical" href="https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice"/>
+
+        
+
+        <style type="text/css">
+	:root {
+		--wz-primary-color: #F29789;
+		--wz-background-color: #F5F5F5;
+		--wz-light-primary-color: #F5F5F5;
+		--wz-font-family: Graphik;
+		--wz-banner-background-disabled: 1;
+	}
+</style>
+
+
+        
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Le Nouvel An des Frenchy, au Stade Allianz Riviera NICE",
+        "startDate": "2026-12-31T18:30:00+00:00",
+        "endDate": "2027-01-01T00:30:00+00:00",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+            "@type": "Place",
+            "name": "Allianz Riviera",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "",
+                "postalCode": "06200",
+                "addressCountry": "FR"
+            }
+        },
+        "description": "NICE, PRÊTS À PASSER EN 2027 AVEC LES FRENCHY ? Pour clôturer 2026 comme il se doit, L’apéro des Frenchy voit les choses en grand ! 1 BILLET = 1 CONSOMMATION OFFERTE* ! Le jeudi 31 décembre, on vous donne rendez-vous dès 19h30 dans les salons VIP Est de l’Allianz Riviera pour un réveillon festif, convivial et haut en couleur, à partager en famille ou entre amis. LE NOUVEL AN DES FRENCHY Une soirée 100 % chanson française, des classiques indémodables aux tubes d’aujourd’hui ! Au programme : des refrains repris à tue-tête, des souvenirs, des éclats de rire et surtout, une immense envie de faire la fête ensemble. Et à minuit ? On accueille 2027 comme il se doit, tous réunis sur les plus grands hits français ! ---------------------------------------------------------------- Dress code : cabaret strass &amp; paillettes, sortez le grand jeu ! Animations : Photobox et surprises... Restauration : plusieurs prestataires locaux pour vous régaler ! Mineurs autorisés ! Un réveillon pour toutes les générations ! Petits et grands sont les bienvenus pour célébrer la nouvelle année ensemble. Suivez-nous sur instagram : @aperodesfrenchy www.instagram.com/aperodesfrenchy Animaux de compagnie non autorisés Evénement filmé et photographié Pour des raisons de sécurité, les gourdes, bouteilles et contenants personnels ne sont pas autorisés",
+        "full_picture": ""
+    }
+</script>
+
+    </head>
+
+    <body class="gemino-minisite">
+        
+<!-- // old html for blur image in background -->
+<!-- <div class="gemino-bg-container">
+    <div class="gemino-bg-image">
+        <div class="gemino-bg-blur"></div>
+    </div>
+</div> -->
+
+<div class="gemino-container gemino-main-container">
+    <div class="gemino-main-content gemino-margin-top-50">
+        
+
+<div class="gemino-img-container">
+    <img src="https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg" class="gemino-img-fluid gemino-img-banner" id="gemino-img-banner" alt="Responsive image">
+
+    <style type="text/css">
+	    :root {
+		    --wz-banner-url: url('https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg');
+		    --wz-banner-blur: 5;
+	    }
+    </style>
+</div>
+
+
+
+        <div id="gemino-header" class="gemino-data-event gemino-sticky">
+            <div class="gemino-data-event-content">
+                
+
+<h1 class="gemino-data-event-title">Le Nouvel An des Frenchy, au Stade Allianz Riviera NICE</h1>
+
+
+
+<div class="gemino-data-event-container">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="15" viewBox="0 0 14 15" fill="none">
+        <path class="gemino-data-event-date-icon-path" fill-rule="evenodd" clip-rule="evenodd"
+            d="M1.5 15H12C12.8273 15 13.5 14.3273 13.5 13.5V4.5V3C13.5 2.17275 12.8273 1.5 12 1.5H10.5V0H9V1.5H4.5V0H3V1.5H1.5C0.67275 1.5 0 2.17275 0 3V4.5V13.5C0 14.3273 0.67275 15 1.5 15ZM12 4.50088L12.0007 13.5009H1.49996V4.50088H12ZM2.99993 6.75H4.49993V8.25H2.99993V6.75ZM2.99998 9.75059H4.49998V11.2506H2.99998V9.75059ZM7.4999 6.75H5.9999V8.25H7.4999V6.75ZM5.9999 9.75059H7.4999V11.2506H5.9999V9.75059ZM10.5 6.75H8.99999V8.25H10.5V6.75ZM8.99983 9.75059H10.4998V11.2506H8.99983V9.75059Z"
+            />
+    </svg>
+    <span class="gemino-data-event-date">
+
+
+
+    <span>Du 31 décembre 2026 19:30</span><br><span>Au 1 janvier 2027 01:30</span>
+
+
+</span>
+</div>
+
+
+
+
+
+<div class="gemino-data-event-container">
+    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
+        <g clip-path="url(#clip0_7634_3052)">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M8.24999 9.74999L7.5 11.25L6.75 9.74999V5.8935C5.45925 5.55825 4.5 4.3935 4.5 3C4.5 1.3455 5.8455 0 7.5 0C9.15449 0 10.5 1.3455 10.5 3C10.5 4.3935 9.54074 5.55825 8.24999 5.8935V9.74999ZM7.5 1.5C6.67275 1.5 6 2.17275 6 3C6 3.82725 6.67275 4.5 7.5 4.5C8.32724 4.5 8.99999 3.82725 8.99999 3C8.99999 2.17275 8.32724 1.5 7.5 1.5ZM10.3005 7.86825L10.7002 6.42225C13.3522 7.155 15 8.71725 15 10.5C15 13.023 11.7052 15 7.5 15C3.29475 15 0 13.023 0 10.5C0 8.71725 1.64775 7.155 4.3005 6.4215L4.70025 7.8675C2.75625 8.40525 1.5 9.438 1.5 10.5C1.5 11.919 3.96375 13.5 7.5 13.5C11.0362 13.5 13.5 11.919 13.5 10.5C13.5 9.438 12.2437 8.40525 10.3005 7.86825Z"
+                fill="black" />
+        </g>
+    </svg>
+    <span class="gemino-data-event-location">
+         <span>Allianz Riviera, </span>
+         <span>Boulevard des Jardiniers, </span>
+         
+         <span>06200, Nice</span>
+         
+         
+         
+         <span>France</span>
+         
+    </span>
+</div>
+
+
+<div class="gemino-data-event-info gemino-data-event-info__organizer">
+    <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-person-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+    </svg>
+    <span class="gemino-info-text">CMEA Consulting SAS</span>
+</div>
+
+            </div>
+            <div class="gemino-data-event-cta-container">
+                
+                
+<div class="gemino-data-event-cta">
+    <a href="#gemino-ticketing-container" class="gemino-btn gemino-btn-primary gemino-btn-block gemino-btn-buy" id="gemino-btn-buy">
+        
+            Billetterie
+        
+    </a>
+</div>
+
+            </div>
+        </div>
+        <div class="gemino-row">
+            <div class="gemino-column-left">
+                  
+<div class="gemino-card-body">
+  <h2 class="gemino-card-title">Description</h2>
+  <div class="gemino-card-text gemino-custom-html">
+    
+      <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style='margin: 0px; overflow-wrap: break-word; font-family: "Segoe UI Historic", "Segoe UI", Helvetica, Arial, sans-serif; color: rgb(8, 8, 9); font-size: 15px;'>
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin: 0px; overflow-wrap: break-word;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="overflow-wrap: break-word; margin-inline: 0px; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style='margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px; font-family: system-ui, -apple-system, "system-ui", ".SFNSText-Regular", sans-serif;'>
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0px;">
+<strong>NICE, PRÊTS À PASSER EN 2027 AVEC LES FRENCHY ? </strong><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/tae/2/16/1f942.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span></div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+												Pour clôturer 2026 comme il se doit, L’apéro des Frenchy voit les choses en grand !</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????️" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t77/2/16/1f39f.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> 1 BILLET = 1 CONSOMMATION OFFERTE* ! <span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/tae/2/16/1f942.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span></div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+												Le jeudi 31 décembre, on vous donne rendez-vous dès 19h30 dans les salons VIP Est de l’Allianz Riviera pour un réveillon festif, convivial et haut en couleur, à partager en famille ou entre amis.</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/td3/2/16/1f1eb_1f1f7.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span><strong> LE NOUVEL AN DES FRENCHY</strong><br class="html-br"/>
+												Une soirée 100 % chanson française, des classiques indémodables aux tubes d’aujourd’hui !</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+												Au programme : des refrains repris à tue-tête, des souvenirs, des éclats de rire et surtout, une immense envie de faire la fête ensemble.</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+												Et à minuit ? On accueille 2027 comme il se doit, tous réunis sur les plus grands hits français ! <span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t2b/2/16/1f389.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span></div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+												----------------------------------------------------------------</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="✨" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t75/2/16/2728.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Dress code : cabaret strass &amp; paillettes, sortez le grand jeu !</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t2b/2/16/1f389.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Animations : Photobox et surprises...</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t9d/2/16/1f32e.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Restauration : plusieurs prestataires locaux pour vous régaler !</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????‍????‍????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/tab/2/16/1f468_200d_1f469_200d_1f467.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Mineurs autorisés ! Un réveillon pour toutes les générations ! Petits et grands sont les bienvenus pour célébrer la nouvelle année ensemble.</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/te4/2/16/1faf6_1f3fc.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Suivez-nous sur instagram : @aperodesfrenchy<br class="html-br"/>
+<a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Faperodesfrenchy%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFKTkN4QVRCQUNobUNKZnU1c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH16lpafdfhcZ5CnHSiGgvhm6VsWhZTbjgU5l9yt0tLS-nNYKoLfRNO6ImQY1_aem_wsIH7Ux1mFCvFVd1qWGGGg&amp;h=AUCmr3bIkr5KVVoaIkJf9NMhid_cW-X7QkVD41DA54w-odtWa1RwAuoHgLP6RLElfwX-7xN0XOk3m6zgd8yGdmfk1mJRLM7EjokUz4aM4ucqFFG9IXfs5kDl-cG7TbdUogLeJiO167MYygV1zWT37U9VkK2T1lne29o&amp;__tn__=q&amp;c[0]=AUDxBOXkpS4p4WfWW9teOvJgwmW9qr51Zc3OzLPu5rFnRcJAEOEcxcL-QUDUdsmJiZuuk6Rk0s1t_ML9MRdSyZ4At1fMZRYyyU7Oxts80KpfqZkvfKqhoV6SuBqwF2ppsRIA3ZB9O47VZ0Szwzk7hIoMDwBlqqWZrvU" rel="nofollow noreferrer" role="link" style="color: rgb(0, 100, 209); cursor: pointer; text-decoration: none; outline: none; border-inline-width: 0px; margin-inline: 0px; text-align: inherit; border-inline-style: none; padding-inline: 0px; -webkit-tap-highlight-color: transparent; font-weight: 600; list-style-type: none; box-sizing: border-box; touch-action: manipulation; background-color: transparent; display: inline; padding-bottom: 0px; border-top-style: none; border-bottom-width: 0px; border-bottom-style: none; border-top-width: 0px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; font-family: inherit;" tabindex="0" target="_blank">www.instagram.com/aperodesfrenchy</a></div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/tce/2/16/1f436.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Animaux de compagnie non autorisés <span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="⚠️" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t5d/2/16/26a0.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span></div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/t7d/2/16/1f4f8.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Evénement filmé et photographié</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s" style="margin-inline: 0px; overflow-wrap: break-word; margin-bottom: 0px; margin-top: 0.5em;">
+<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od" style="text-align: inherit; padding-inline: 0px; margin-inline: 1px; overflow-wrap: break-word; display: inline-flex; vertical-align: middle; padding-bottom: 0px; width: 16px; margin-bottom: 0px; margin-top: 0px; padding-top: 0px; height: 16px; font-family: inherit;"><img alt="????" class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" height="16" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/images/emoji.php/v9/te/2/16/1f6ab.png" style="border: 0px; border-start-start-radius: 0px; border-end-end-radius: 0px; border-start-end-radius: 0px; border-end-start-radius: 0px; object-fit: fill;" width="16"/></span> Pour des raisons de sécurité, les gourdes, bouteilles et contenants personnels ne sont pas autorisés</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>
+	 </p>
+
+    
+  </div>
+</div>
+
+
+
+
+
+    
+
+
+
+
+
+<div id="gemino-buy">
+    <div class="gemino-card-body gemino-card-widget">
+        <h2 class="gemino-card-title">
+            
+                Billetterie
+            
+        </h2>
+        <div id="gemino-ticketing-container">
+            <a
+                title=Logiciel de billetterie en ligne
+                href="https://weezevent.com/?c=sys_widget"
+                class="weezevent-widget-integration"
+                target="_blank"
+                data-src="https://widget.weezevent.com/ticket/E2587835/?color_primary=F29789&amp;locale=fr-fr&amp;width_auto=1&amp;code=69375"
+                data-width="650"
+                data-height="600"
+                data-id=""
+                data-resize="1"
+                data-width_auto="1"
+                data-noscroll="0"
+                data-nopb="1"
+                data-type="neo">
+                Billetterie Weezevent
+            </a>
+        </div>
+    </div>
+</div>
+
+
+<div class="gemino-lighter-card" id="more">
+    <div class="gemino-card-body">
+        <h2 class="gemino-card-title">Calendrier</h2>
+        <p class="gemino-card-text gemino-timeline" id="">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
+                <path
+                    d="M13 15H2.5C1.67275 15 1 14.3273 1 13.5V3C1 2.17275 1.67275 1.5 2.5 1.5H4V0H5.5V1.5H10V0H11.5V1.5H13C13.8273 1.5 14.5 2.17275 14.5 3V13.5C14.5 14.3273 13.8273 15 13 15ZM13.0008 13.5L13 4.5H2.5V13.5H13.0008ZM5.5 6.75H4V8.25H5.5V6.75ZM5.5 9.75H4V11.25H5.5V9.75ZM8.5 6.75H7V8.25H8.5V6.75ZM8.5 9.75H7V11.25H8.5V9.75ZM11.5 6.75H10V8.25H11.5V6.75ZM11.5 9.75H10V11.25H11.5V9.75Z"
+                    fill="black"
+                />
+            </svg>
+            <span class="gemino-card-content">
+                
+
+
+
+    <span>Du 31 décembre 2026 19:30</span><br><span>Au 1 janvier 2027 01:30</span>
+
+
+
+            </span>
+        </p>
+        <div class="gemino-add-to-calendar gemino-contact-us" style="display: block;">
+            <a href="https://api.weezevent.com/sites/view/live/E2587835.ics" target="_blank" rel="noopener noreferrer">
+                Ajouter au calendrier
+            </a>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="gemino-lighter-card" id="location">
+    <div class="gemino-card-body">
+        <h2 class="gemino-card-title">Localisation</h2>
+        
+        <p class="gemino-card-text">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
+                <path
+                    d="M8.24999 9.74999L7.5 11.25L6.75 9.74999V5.8935C5.45925 5.55825 4.5 4.3935 4.5 3C4.5 1.3455 5.8455 0 7.5 0C9.15449 0 10.5 1.3455 10.5 3C10.5 4.3935 9.54074 5.55825 8.24999 5.8935V9.74999ZM7.5 1.5C6.67275 1.5 6 2.17275 6 3C6 3.82725 6.67275 4.5 7.5 4.5C8.32724 4.5 8.99999 3.82725 8.99999 3C8.99999 2.17275 8.32724 1.5 7.5 1.5ZM10.3005 7.86825L10.7002 6.42225C13.3522 7.155 15 8.71725 15 10.5C15 13.023 11.7052 15 7.5 15C3.29475 15 0 13.023 0 10.5C0 8.71725 1.64775 7.155 4.3005 6.4215L4.70025 7.8675C2.75625 8.40525 1.5 9.438 1.5 10.5C1.5 11.919 3.96375 13.5 7.5 13.5C11.0362 13.5 13.5 11.919 13.5 10.5C13.5 9.438 12.2437 8.40525 10.3005 7.86825Z"
+                    fill="black" 
+                />
+            </svg>
+            <span class="gemino-card-content">
+                <span>Allianz Riviera, </span>
+                <span>Boulevard des Jardiniers, </span>
+                
+                <span>06200, Nice</span>
+                
+                
+                
+                <span>France</span>
+                
+            </span>
+        </p>
+        <div class="gemino-direction">
+            
+            <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&hl=fr-fr&destination=Boulevard%20des%20Jardiniers 06200 Nice FR" class="gemino-get-direction">
+                Itinéraire
+            </a>
+        </div>
+        <div class="gemino-get-direction">
+            
+<div class="gemino-maps-container">
+    <div id="gemino-google-maps">
+        <iframe
+            width="100%"
+            height="150"
+            frameborder="0" style="border:0"
+            src="https://www.google.com/maps/embed/v1/place?key=AIzaSyCaacYGQYNwTFt2TBh2jVcaK10H83HxlkQ&&amp;region=FR&amp;language=fr-fr&amp;q=Boulevard%20des%20Jardiniers%2006200%20Nice%20FR&zoom=14" allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+        </div>
+        
+    </div>
+</div>
+
+
+<div class="gemino-lighter-card" id="organization">
+    <div class="gemino-card-body">
+        <h2 class="gemino-card-title">Contact</h2>
+        <div class="gemino-card-text">
+            
+                
+
+<div class="gemino-container-contact">
+    <div class="gemino-infos-contact">
+        
+        <div class="gemino-data-contact">
+            <div class="gemino-data-glyph">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
+                    <path
+                        d="M7.5 0C3.43425 0 0 3.43425 0 7.5C0 11.5658 3.43425 15 7.5 15C11.5658 15 15 11.5658 15 7.5C15 3.43425 11.5658 0 7.5 0ZM7.5 3.75C8.79525 3.75 9.75 4.704 9.75 6C9.75 7.296 8.79525 8.25 7.5 8.25C6.2055 8.25 5.25 7.296 5.25 6C5.25 4.704 6.2055 3.75 7.5 3.75ZM3.6705 11.079C4.34325 10.089 5.46525 9.429 6.75 9.429H8.25C9.5355 9.429 10.6568 10.089 11.3295 11.079C10.371 12.105 9.01125 12.75 7.5 12.75C5.98875 12.75 4.629 12.105 3.6705 11.079Z"
+                        fill="black" />
+                </svg>
+            </div>
+            <div class="gemino-data-content">
+                
+                <div class="gemino-data-event-entity">L&#x27;apéro des Frenchy / CMEA CONSULTING SAS</div>
+                
+
+                
+
+                
+            </div>
+        </div>
+        
+
+        
+
+        
+        <div class="gemino-data-contact">
+            <div class="gemino-data-glyph">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    style="fill:rgba(0, 0, 0, 1);transform:;-ms-filter:">
+                    <path
+                        d="M12,2C6.486,2,2,6.486,2,12s4.486,10,10,10s10-4.486,10-10S17.514,2,12,2z M4,12c0-0.899,0.156-1.762,0.431-2.569L6,11l2,2 v2l2,2l1,1v1.931C7.061,19.436,4,16.072,4,12z M18.33,16.873C17.677,16.347,16.687,16,16,16v-1c0-1.104-0.896-2-2-2h-4v-2v-1 c1.104,0,2-0.896,2-2V7h1c1.104,0,2-0.896,2-2V4.589C17.928,5.778,20,8.65,20,12C20,13.835,19.373,15.522,18.33,16.873z">
+                    </path>
+                </svg>
+            </div>
+            <div class="gemino-data-content">
+                
+                <div class="gemino-data-event-website">
+                    <a href="https://aperodesfrenchy.fr/" target="_blank" rel="noopener noreferrer">https://aperodesfrenchy.fr/</a>
+                </div>
+                
+            </div>
+        </div>
+        
+
+        
+        <div class="gemino-data-contact">
+            <div class="gemino-data-glyph">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
+                    <path
+                        d="M8.24999 9.74999L7.5 11.25L6.75 9.74999V5.8935C5.45925 5.55825 4.5 4.3935 4.5 3C4.5 1.3455 5.8455 0 7.5 0C9.15449 0 10.5 1.3455 10.5 3C10.5 4.3935 9.54074 5.55825 8.24999 5.8935V9.74999ZM7.5 1.5C6.67275 1.5 6 2.17275 6 3C6 3.82725 6.67275 4.5 7.5 4.5C8.32724 4.5 8.99999 3.82725 8.99999 3C8.99999 2.17275 8.32724 1.5 7.5 1.5ZM10.3005 7.86825L10.7002 6.42225C13.3522 7.155 15 8.71725 15 10.5C15 13.023 11.7052 15 7.5 15C3.29475 15 0 13.023 0 10.5C0 8.71725 1.64775 7.155 4.3005 6.4215L4.70025 7.8675C2.75625 8.40525 1.5 9.438 1.5 10.5C1.5 11.919 3.96375 13.5 7.5 13.5C11.0362 13.5 13.5 11.919 13.5 10.5C13.5 9.438 12.2437 8.40525 10.3005 7.86825Z"
+                        fill="black" 
+                    />
+                </svg>
+            </div>
+            <div class="gemino-data-content">
+                
+
+                
+
+                
+
+                
+                
+                <div class="gemino-data-event-country">
+                    France
+                </div>
+                
+            </div>
+        </div>
+        
+
+        
+    </div>
+    
+    <div class="gemino-btn-contact">
+        <button type="button" class="gemino-open-modal" id="open-form-contact-modal">
+            <div class="gemino-btn gemino-btn-primary gemino-btn-block">
+                Contacter l'organisateur
+            </div>
+        </button>
+    </div>
+</div>
+<template id="template-form-contact-modal" >
+    <div class="gemino-modal" id="form-contact-modal">
+        <div class="gemino-modal-content">
+            <header class="gemino-modal-header">
+                Nous contacter
+                <i class="wz-font wz-font-cross" id="close-form-contact-modal"></i>
+            </header>
+            <form id="contact-form" data-action="https://api.weezevent.com/sites/form/0f5c1454-0639-42a8-f1f6-e55496035320">
+                <div class="gemino-field">
+                    <label for="first_name">Prénom </label>
+                    <input id="first_name" type="text" name="first_name" placeholder="Votre prénom" required />
+                </div>
+                <div class="gemino-field">
+                    <label for="last_name">Nom </label>
+                    <input id="last_name" type="text" name="last_name" placeholder="Votre nom" required />
+                </div>
+                <div class="gemino-field">
+                    <label for="email">Adresse électronique</label>
+                    <input type="email" id="email" name="email" placeholder="Votre adresse email" required />
+                </div>
+                <div class="gemino-field">
+                    <label for="message" class="col-form-label">Contenu du message</label>
+                    <textarea id="message-text" name="message" rows="6" placeholder="Votre message" required></textarea>
+                </div>
+                <div class="altcha-container">
+                
+                  <altcha-widget 
+                      challengeurl="https://api.weezevent.com/sites/form/0f5c1454-0639-42a8-f1f6-e55496035320/altcha"
+                  </altcha-widget>
+                
+                </div>
+                <footer class="gemino-modal-footer">
+                    <button type="submit" class="gemino-btn gemino-form-actions" id="form-contact-submit">Envoyer</button>
+                </footer>
+            </form>
+        </div>
+    </div>
+</template>
+<template id="template-success-toast">
+    <div class="gemino-toast gemino-toast-success">
+        <div class="gemino-toast-body">
+            <i class="wz-font wz-font-check"></i>
+            Votre message a bien été envoyé
+        </div>
+        <button type="button" class="gemino-toast-close"><i class="wz-font wz-font-cross"></i></button>
+    </div>
+</template>
+<template id="template-error-toast">
+    <div class="gemino-toast gemino-toast-error">
+        <div class="gemino-toast-body">
+            <i class="wz-font wz-font-message-error"></i>
+            Message non envoyé. Veuillez réessayer plus tard
+        </div>
+        <button type="button" class="gemino-toast-close"><i class="wz-font wz-font-cross"></i></button>
+    </div>
+</template>
+
+
+            
+        </div>
+    </div>
+</div>
+
+
+<div class="gemino-social">
+    <span class="gemino-title">Partager</span>
+    <div class="gemino-icons">
+        
+        <a target="_blank"
+           href="https://www.facebook.com/sharer?u=https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice">
+            <svg role="img" viewBox="5 5 38 38" xmlns="http://www.w3.org/2000/svg" fill="#157DC3"><title>Facebook</title><path d="M24 5A19 19 0 1 0 24 43A19 19 0 1 0 24 5Z"/><path fill="#FFF" d="M26.572,29.036h4.917l0.772-4.995h-5.69v-2.73c0-2.075,0.678-3.915,2.619-3.915h3.119v-4.359c-0.548-0.074-1.707-0.236-3.897-0.236c-4.573,0-7.254,2.415-7.254,7.917v3.323h-4.701v4.995h4.701v13.729C22.089,42.905,23.032,43,24,43c0.875,0,1.729-0.08,2.572-0.194V29.036z"/></svg>
+        </a>
+        
+        
+        <a target="_blank"
+           href="https://www.linkedin.com/sharing/share-offsite/?url=https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice">
+            <svg role="img" xmlns="http://www.w3.org/2000/svg" fill="#0288d1" viewBox="4 4 40 40"><title>Linkedin</title><path d="M24 4A20 20 0 1 0 24 44A20 20 0 1 0 24 4Z"/><path fill="#fff" d="M14 19H18V34H14zM15.988 17h-.022C14.772 17 14 16.11 14 14.999 14 13.864 14.796 13 16.011 13c1.217 0 1.966.864 1.989 1.999C18 16.11 17.228 17 15.988 17zM35 24.5c0-3.038-2.462-5.5-5.5-5.5-1.862 0-3.505.928-4.5 2.344V19h-4v15h4v-8c0-1.657 1.343-3 3-3s3 1.343 3 3v8h4C35 34 35 24.921 35 24.5z"/></svg>
+        </a>
+        
+        
+        <a target="_blank"
+           href="https://twitter.com/intent/tweet?text=https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice">
+            <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 512 512"><title>X</title><path d="M256 0c141.385 0 256 114.615 256 256S397.385 512 256 512 0 397.385 0 256 114.615 0 256 0z"/><path fill="#fff" d="M318.64 157.549h33.401l-72.973 83.407 85.85 113.495h-67.222l-52.647-68.836-60.242 68.836h-33.423l78.052-89.212-82.354-107.69h68.924l47.59 62.917 55.044-62.917zm-11.724 176.908h18.51L205.95 176.493h-19.86l120.826 157.964z"/></svg>
+        </a>
+        
+        
+        
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="gemino-container gemino-footer">
+    
+    <span class="gemino-footer-weezevent">
+        <span class="gemino-power-by">Propulsé par <a href="https://weezevent.com/?c=sys_minisite" target="_blank" rel="noopener">Weezevent</a></span>
+        <a href=https://weezevent.com/fr/cgv-weezticket/ target="_blank" rel="noopener">Voir nos CGV</a>
+    </span>
+</div>
+
+        <script src="https://my.weezevent.com/_static/weezevent-base-8877a1e4fa4d2060c53c.js"></script>
+        <script type="text/javascript" src="https://widget.weezevent.com/weez.js"></script>
+    </body>
+</html>

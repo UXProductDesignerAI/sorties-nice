@@ -1,0 +1,365 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                        
+        <title>Palais Nikaia - Nice | Palais Nikaia - Nice</title>
+    <meta name="description" content="Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice."/>
+        <meta property="og:locale" content="en" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Palais Nikaia - Nice | Palais Nikaia - Nice" />
+        <meta property="og:description" content="Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice." />
+        <meta property="og:url" content="https://www.nikaia.fr/robots.txt" />
+        <meta property="og:site_name" content="Palais Nikaia - Nice" />
+        <meta name="robots" content="index, follow" />
+        <!-- This site is being optimized with the Bob Bolt SEO Premium Extension™ v1.1.0 Platinum Edition Pro. -->
+
+    
+    <link rel=icon href="/theme/nikaia/images/favicon.png" sizes="32x32" type="image/png">
+
+    
+    <link href="https://fonts.googleapis.com/css?family=Hind:400,700|Roboto:400,400i,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/motion-ui@1.2.3/dist/motion-ui.min.css" />
+    <link rel="stylesheet" href="/theme/nikaia/css/app.css?v=2026">
+	
+	<!-- Matomo -->
+	<script>
+	  var _paq = window._paq = window._paq || [];
+	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+	  _paq.push(["disableCookies"]);
+	  _paq.push(['trackPageView']);
+	  _paq.push(['enableLinkTracking']);
+	  (function() {
+		var u="https://stats.nice.fr/";
+		_paq.push(['setTrackerUrl', u+'matomo.php']);
+		_paq.push(['setSiteId', '47']);
+		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+		g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+	  })();
+	</script>
+	<!-- End Matomo Code -->
+
+	<meta name="generator" content="Bolt">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="menu-accessibilite" aria-label="Liens d'accès rapide">
+        <ul class="acces-rapide">
+            <li><a href="#zone-contenu">Aller au contenu</a></li>
+            <li><a href="#menu">Aller au menu</a></li>
+            <li><a href="#focus" class="show-searchform">Aller à la recherche</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="grid-container border-b">
+
+    <div class="accesdirect grid-x align-center-middle">
+
+
+        <div class="cell small-12 show-for-small-only border-b pb05">
+
+            <div class="logo">
+                <a href="/">
+                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-6 medium-4">
+
+            <ul class="contact-list">
+                <li title="Téléphone"><i class="fa-solid fa-square-phone"></i><span class="show-for-sr">Téléphone</span> <span class="smaller">+33(0)4 89 98 29 99</span></li>
+                                <li title="Courriel"><i class="fa-solid fa-envelope"></i></i><span class="show-for-sr">Courriel</span> <span class="smaller">info@nikaia.fr</span></li>
+            </ul>
+
+        </div>
+
+        <div class="cell medium-4 show-for-medium">
+
+            <div class="logo">
+                <a href="/">
+                    <img src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="cell small-6 medium-4">
+
+            <div class="grid-x align-right align-middle">
+
+                <div class="cell small-12 medium-6">
+
+                    <ul class="picto-list">
+                        <li>
+                            <a href="/page/acces" title="Venir au Palais Nikaïa">
+                                <i class="fa-solid fa-location-dot fa-xl"></i><span class="show-for-sr">Venir au Palais Nikaïa</span>
+                            </a>
+                        </li>
+                        <li>
+                            <button class="show-searchform"><i class="fa-solid fa-magnifying-glass fa-xl"></i><span class="show-for-sr">Rechercher</span></button>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="cell small-12 medium-6">
+
+                    <ul class="picto-list">
+                        <li>
+                            <a target="_blank" href="https://www.facebook.com/palaisnikaia/" title="Nous suivre sur facebook (nouvel onglet)">
+                                <i class="fa-brands fa-square-facebook fa-xl"></i><span class="show-for-sr">Nous suivre sur facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://x.com/palaisnikaia" title="Nous suivre sur twitter (nouvel onglet)">
+                                <i class="fa-brands fa-square-x-twitter fa-xl"></i><span class="show-for-sr">Nous suivre sur X</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://www.instagram.com/palaisnikaia/" title="Nous suivre sur Instagram (nouvel onglet)">
+                                <i class="fa-brands fa-square-instagram fa-xl"></i><span class="show-for-sr">Nous suivre sur Instagram</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<form id="searchform" class="searchclass" method="get" action="/search" enctype="text/plain">
+
+    <div class="grid-container border-b">
+
+        <div class="grid-x align-center">
+
+            <div class="cell small-12 medium-6 large-4">
+
+                <div class="input-group">
+
+                    <label for="focus" class="show-for-sr">Votre recherche</label>
+                    <input id="focus" class="input-group-field" type="search" value="" placeholder="Recherche …" name="search">
+                    <div class="input-group-button">
+                        <input type="submit" class="button" value="Rechercher">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</form>
+
+<div class="title-bar" data-responsive-toggle="main-menu" data-hide-for="medium">
+    <button class="menu-icon" type="button" data-toggle="example-menu"></button>
+    <div class="title-bar-title">Menu</div>
+</div>
+
+<div data-sticky-container>
+
+    <nav id="main-menu" data-sticky data-options="marginTop:0;" data-anchor="ancre-menu">
+
+        
+    
+
+<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
+    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
+                    <li class="index-1 first
+    "><a href="/programmation" title="" class="" >Programmation</a></li>
+                        <li class="index-2
+    "><a href="/actualites" title="" class="" >Actualités</a></li>
+                        <li class="index-3 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
+    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
+    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
+    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
+    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
+    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
+    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
+                        <li class="index-4 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
+    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
+                        <li class="index-5 last
+    "><a href="/page/contact" title="" class="" >Contact</a></li>
+    </ul>
+        
+    </nav>
+
+</div>
+
+
+
+</header>
+
+<div id="ancre-menu" class="container">
+
+
+
+    <!--[if lt IE 10]>
+    <div class="callout alert">
+        <p class="browsehappy text-center">
+            Vous utilisez une <strong>version obsolète</strong> de votre navigateur.<br>
+            Merci de <a href="http://browsehappy.com/?locale=fr_FR">mettre à jour votre navigateur</a> pour améliorer votre expérience de navigation et votre sécurité sur Internet.
+        </p>
+    </div>
+    <![endif]-->
+
+    
+        
+
+    <main id="zone-contenu">
+
+        
+    <div class="row titre-pages">
+
+        <div class="column small-12 bg-secondary">
+
+            <h1>Erreur 404 - Page non trouvée !</h1>
+
+        </div>
+
+    </div>
+
+    <div class="row page-simple mt1">
+
+        <div class="column small-12">
+
+            <div class="textholder">
+
+                <p class="lead text-center">Cette page n'existe pas, ou a été renommée ou supprimée...<br> Retrouvez votre chemin grâce au menu :</p>
+
+                <div class="navbar mt1">
+
+                    <div class="columns small-12 medium-6">
+
+                        
+    
+
+<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
+    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
+                    <li class="index-1 first
+    "><a href="/programmation" title="" class="" >Programmation</a></li>
+                        <li class="index-2
+    "><a href="/actualites" title="" class="" >Actualités</a></li>
+                        <li class="index-3 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
+    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
+    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
+    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
+    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
+    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
+    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
+                        <li class="index-4 submenu-parent
+    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
+    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
+    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
+                        <li class="index-5 last
+    "><a href="/page/contact" title="" class="" >Contact</a></li>
+    </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    </main>
+
+        
+
+    
+    <!-- Footer -->
+
+<footer>
+
+    <div class="grid-container">
+
+        <div class="grid-x align-middle">
+
+            <div class="cell small-12 mt1 text-center">
+                
+
+
+
+<ul class="menu ">
+                    <li class="index-1 first"><a href="/page/mentions-legales" title='' class=''>Mentions légales</a></li>
+                        <li class="index-2"><a href="/page/reglement-interieur" title='' class=''>Règlement interieur</a></li>
+                        <li class="index-3"><a href="/page/contact" title='' class=''>Contact</a></li>
+                        <li class="index-4 last"><a href="/page/professionnels" title='' class=''>Professionnels</a></li>
+    </ul>
+
+
+            </div>
+
+
+
+            <div class="cell small-12 medium-6 mt1">
+                <p class="text-center">
+                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
+                </p>
+
+
+                
+
+                
+            </div>
+
+            <div class="cell small-12 medium-6 mt1">
+
+                <p class="text-center">
+                    <img class="logo-footer" src="/theme/nikaia/images/logo-ville-de-nice-blanc.png" alt="Logo de la ville de Nice"><br>
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <div class="ptb bg-light">
+
+        <p class="text-center mb0">
+            &copy; 2026 Ville de Nice
+        </p>
+
+    </div>
+
+
+</footer>
+
+</div>
+
+<script src="/theme/nikaia/js/modernizr.custom.js"></script>
+<script src="/theme/nikaia/js/jquery.min.js"></script>
+<script src="/theme/nikaia/js/foundation.js"></script>
+<script src="/theme/nikaia/js/app.js"></script>
+
+</body>
+</html>

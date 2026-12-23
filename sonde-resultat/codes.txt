@@ -1,0 +1,19 @@
+1 https://www.data.gouv.fr/api/1/datasets/liste-des-evenements-publics-recenses-par-l-office-du-tourisme/ 200 6926 application/json https://www.data.gouv.fr/api/1/datasets/liste-des-evenements-publics-recenses-par-loffice-du-tourisme-metropolitain-nice-cote-dazur/
+2 https://www.explorenicecotedazur.com/robots.txt 200 2927 text/plain; charset=utf-8 https://www.explorenicecotedazur.com/robots.txt
+3 https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/ 200 331996 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/
+4 https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/page/2/ 200 331392 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/explorer/villes-villages/littoral/nice/agenda/page/2/
+5 https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/ 200 224883 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/
+6 https://www.explorenicecotedazur.com/structure/le-dix-huit/ 200 312010 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/structure/le-dix-huit/
+7 https://www.explorenicecotedazur.com/mentions-legales/ 200 175944 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/mentions-legales/
+8 https://www.helloasso.com/robots.txt 200 4059 text/plain https://www.helloasso.com/robots.txt
+9 https://www.helloasso.com/associations/dark-paca 403 52942 text/html; charset=UTF-8 https://www.helloasso.com/associations/dark-paca
+10 https://www.frequence-sud.fr/rss.php 404 16 text/html; charset=UTF-8 https://www.frequence-sud.fr/rss.php
+11 https://www.frequence-sud.fr/legal.php 200 127199 text/html; charset=UTF-8 https://www.frequence-sud.fr/legal.php
+12 https://www.frequence-sud.fr/local/Nice.html 200 288918 text/html; charset=UTF-8 https://www.frequence-sud.fr/local/Nice.html
+13 https://www.frequence-sud.fr/recherche/agenda.php?search_art=soiree 200 250061 text/html; charset=UTF-8 https://www.frequence-sud.fr/recherche/agenda.php?search_art=soiree
+14 https://www.nikaia.fr/robots.txt 404 14318 text/html; charset=UTF-8 https://www.nikaia.fr/robots.txt
+15 https://www.nikaia.fr/ 200 52177 text/html; charset=UTF-8 https://www.nikaia.fr/
+16 https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice 200 44316 text/html https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice
+17 https://frenchyprod.fr/notre-agenda 200 481197 text/html; charset=UTF-8 https://frenchyprod.fr/notre-agenda
+18 https://www.explorenicecotedazur.com/sitemap_index.xml 200 6782 text/xml; charset=UTF-8 https://www.explorenicecotedazur.com/sitemap_index.xml
+19 https://www.explorenicecotedazur.com/?s=altherax 200 343982 text/html; charset=UTF-8 https://www.explorenicecotedazur.com/
