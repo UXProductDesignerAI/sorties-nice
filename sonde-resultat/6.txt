@@ -1,1258 +1,222 @@
-<!doctype html>
-<html lang="fr-FR">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="profile" href="https://gmpg.org/xfn/11">
-	<title>STOCKFISH - Le portail des étudiants</title>
-<link data-rocket-prefetch href="https://matomo.nicecotedazur.org" rel="dns-prefetch">
-<link data-rocket-prefetch href="https://fonts.googleapis.com" rel="dns-prefetch">
-<link data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" rel="preload">
-<link href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
-<noscript data-wpr-hosted-gf-parameters=""><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap"></noscript><link rel="preload" data-rocket-preload as="image" href="https://etudiants.nice.fr/wp-content/uploads/2022/11/photo-15.png" fetchpriority="high">
-<meta name="description" content="STOCKFISH La plus petite des grandes salles avec les plus grands talents. Découvrez la programmation ! Le Stockfish, la plus petite des grandes salles est LA salle de spectacle qui monte et compte ! Implantée au cœur de la Maison de l’Etudiant, elle offre une expérience musicale unique. C’est un…">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="canonical" href="https://etudiants.nice.fr/stockfish/">
-<meta property="og:url" content="https://etudiants.nice.fr/stockfish/">
-<meta property="og:site_name" content="Le portail des étudiants">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:type" content="website">
-<meta property="og:title" content="STOCKFISH - Le portail des étudiants">
-<meta property="og:description" content="STOCKFISH La plus petite des grandes salles avec les plus grands talents. Découvrez la programmation ! Le Stockfish, la plus petite des grandes salles est LA salle de spectacle qui monte et compte ! Implantée au cœur de la Maison de l’Etudiant, elle offre une expérience musicale unique. C’est un…">
-<meta property="og:image" content="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1.png">
-<meta property="og:image:secure_url" content="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1.png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="STOCKFISH - Le portail des étudiants">
-<meta name="twitter:description" content="STOCKFISH La plus petite des grandes salles avec les plus grands talents. Découvrez la programmation ! Le Stockfish, la plus petite des grandes salles est LA salle de spectacle qui monte et compte ! Implantée au cœur de la Maison de l’Etudiant, elle offre une expérience musicale unique. C’est un…">
-<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
-<link rel="alternate" type="application/rss+xml" title="Le portail des étudiants &raquo; Flux" href="https://etudiants.nice.fr/feed/" />
-<link rel="alternate" type="application/rss+xml" title="Le portail des étudiants &raquo; Flux des commentaires" href="https://etudiants.nice.fr/comments/feed/" />
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://etudiants.nice.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fetudiants.nice.fr%2Fstockfish%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://etudiants.nice.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fetudiants.nice.fr%2Fstockfish%2F&#038;format=xml" />
-<style id="wp-img-auto-sizes-contain-inline-css">
-img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
-/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
-</style>
-<link rel='stylesheet' id='mec-select2-style-css' href='https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/select2/select2.min.css?ver=7.36.4.1790082515' media='all' />
-<link data-minify="1" rel='stylesheet' id='mec-font-icons-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/css/iconfonts.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='mec-frontend-style-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/css/frontend.min.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='mec-tooltip-style-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltip.css?ver=1796593820' media='all' />
-<link rel='stylesheet' id='mec-tooltip-shadow-style-css' href='https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltipster-sideTip-shadow.min.css?ver=7.36.4.1790082515' media='all' />
-<link data-minify="1" rel='stylesheet' id='featherlight-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/packages/featherlight/featherlight.css?ver=1796593820' media='all' />
-<link rel='stylesheet' id='mec-lity-style-css' href='https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/lity/lity.min.css?ver=7.36.4.1790082515' media='all' />
-<link data-minify="1" rel='stylesheet' id='mec-general-calendar-style-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/css/mec-general-calendar.css?ver=1796593820' media='all' />
-<style id="wp-emoji-styles-inline-css">
+# As a condition of accessing this website, you agree to abide by the following
+# content signals:
 
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
-/*# sourceURL=wp-emoji-styles-inline-css */
-</style>
-<style id="global-styles-inline-css">
-:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
-:root :where(.wp-block-icon svg){width: 24px;}
-:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
-/*# sourceURL=global-styles-inline-css */
-</style>
-<link rel='stylesheet' id='cmplz-general-css' href='https://etudiants.nice.fr/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1789026001' media='all' />
-<link data-minify="1" rel='stylesheet' id='hello-elementor-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/reset.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='hello-elementor-theme-style-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/theme.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='chld_thm_cfg_child-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/themes/hello-elementor-child/style.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='hello-elementor-header-footer-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=1796593820' media='all' />
-<link rel='stylesheet' id='elementor-frontend-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='elementor-post-5-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-5.css?ver=1796593818' media='all' />
-<link rel='stylesheet' id='elementor-post-9269-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-9269.css?ver=1796593818' media='all' />
-<link rel='stylesheet' id='elementor-post-9254-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-9254.css?ver=1796593818' media='all' />
-<link rel='stylesheet' id='elementor-post-1198-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-1198.css?ver=1796593818' media='all' />
-<link rel='stylesheet' id='widget-search-form-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/css/widget-search-form.min.css?ver=4.2.3' media='all' />
-<link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3' media='all' />
-<link data-minify="1" rel='stylesheet' id='elementor-icons-fa-solid-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=1796593820' media='all' />
-<link rel='stylesheet' id='e-animation-fadeIn-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='widget-icon-list-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='widget-image-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='widget-nav-menu-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.3' media='all' />
-<link rel='stylesheet' id='widget-heading-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='e-animation-fadeInRight-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInRight.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='e-popup-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.2.3' media='all' />
-<link data-minify="1" rel='stylesheet' id='elementor-icons-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='swiper-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=1796594232' media='all' />
-<link rel='stylesheet' id='e-swiper-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='widget-slides-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/css/widget-slides.min.css?ver=4.2.3' media='all' />
-<link rel='stylesheet' id='widget-divider-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='widget-image-box-css' href='https://etudiants.nice.fr/wp-content/plugins/elementor/assets/css/widget-image-box.min.css?ver=4.2.4' media='all' />
-<link rel='stylesheet' id='elementor-post-158-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-158.css?ver=1796594231' media='all' />
-<link rel='stylesheet' id='elementor-post-5894-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-5894.css?ver=1796593819' media='all' />
-<link rel='stylesheet' id='elementor-post-835-css' href='https://etudiants.nice.fr/wp-content/uploads/elementor/css/post-835.css?ver=1796593819' media='all' />
-<style id="elementor-pro-custom-fonts-inline-css">
-@font-face {
-	font-family: 'Author-Medium';
-	font-style: normal;
-	font-weight: normal;
-	font-display: auto;
-	src: url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Medium-1.woff2') format('woff2'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Medium-2.woff') format('woff'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Medium-1.ttf') format('truetype');
-}
+# (a)  If a Content-Signal = yes, you may collect content for the corresponding
+#      use.
+# (b)  If a Content-Signal = no, you may not collect content for the
+#      corresponding use.
+# (c)  If the website operator does not include a Content-Signal for a
+#      corresponding use, the website operator neither grants nor restricts
+#      permission via Content-Signal with respect to the corresponding use.
 
-@font-face {
-	font-family: 'Author-Regular';
-	font-style: normal;
-	font-weight: normal;
-	font-display: auto;
-	src: url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Regular-1.woff2') format('woff2'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Regular-2.woff') format('woff'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Regular-1.ttf') format('truetype');
-}
+# The content signals and their meanings are:
 
-@font-face {
-	font-family: 'Author-Bold';
-	font-style: normal;
-	font-weight: normal;
-	font-display: auto;
-	src: url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Bold-2.woff2') format('woff2'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Bold-2.woff') format('woff'),
-		url('https://etudiants.nice.fr/wp-content/uploads/2022/01/Author-Bold-1.ttf') format('truetype');
-}
+# search:   building a search index and providing search results (e.g., returning
+#           hyperlinks and short excerpts from your website's contents). Search does not
+#           include providing AI-generated search summaries.
+# ai-input: inputting content into one or more AI models (e.g., retrieval
+#           augmented generation, grounding, or other real-time taking of content for
+#           generative AI search answers).
+# ai-train: training or fine-tuning AI models.
+# use:      how AI systems may consume the content (immediate, reference, or full).
 
-/*# sourceURL=elementor-pro-custom-fonts-inline-css */
-</style>
-<link data-minify="1" rel='stylesheet' id='bdt-uikit-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/bdthemes-element-pack-lite/assets/css/bdt-uikit.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='ep-helper-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/bdthemes-element-pack-lite/assets/css/ep-helper.css?ver=1796593820' media='all' />
-<link data-minify="1" rel='stylesheet' id='cmplz-banner-1-optin-css' href='https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1796593820' media='all' />
+# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
+# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
+# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+
+# BEGIN Cloudflare Managed content
 
 
-<script id="jquery-core-js" src="https://etudiants.nice.fr/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
-<script id="jquery-migrate-js" src="https://etudiants.nice.fr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
-<link rel="https://api.w.org/" href="https://etudiants.nice.fr/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://etudiants.nice.fr/wp-json/wp/v2/pages/158" />
-<link rel='shortlink' href='https://etudiants.nice.fr/?p=158' />
-			<style>.cmplz-hidden {
-					display: none !important;
-				}</style>
-				<meta name="generator" content="Elementor 4.2.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
-			<style>
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
-					background-image: none !important;
-				}
-				@media screen and (max-height: 1024px) {
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-				@media screen and (max-height: 640px) {
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-			</style>
-			<link rel="icon" href="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1-32x32.png" sizes="32x32" />
-<link rel="icon" href="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1-192x192.png" sizes="192x192" />
-<link rel="apple-touch-icon" href="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1-180x180.png" />
-<meta name="msapplication-TileImage" content="https://etudiants.nice.fr/wp-content/uploads/2022/01/cropped-favicon-1-270x270.png" />
+User-agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
+Allow: /
 
-<script data-minify="1" class="mediaby_script" src="https://etudiants.nice.fr/wp-content/cache/min/1/cdn/other/1744116048947.js?ver=1790085108"></script><style>:root,::before,::after{--mec-heading-font-family: inherit;--mec-paragraph-font-family: inherit;--mec-color-skin: #333333;--mec-color-skin-rgba-1: rgba(51,51,51,.25);--mec-color-skin-rgba-2: rgba(51,51,51,.5);--mec-color-skin-rgba-3: rgba(51,51,51,.75);--mec-color-skin-rgba-4: rgba(51,51,51,.11);--mec-primary-border-radius: 12px;--mec-secondary-border-radius: 3px;--mec-container-normal-width: 1196px;--mec-container-large-width: 1690px;--mec-title-color: #000000;--mec-content-color: #000000;--mec-fes-main-color: #40d9f1;--mec-fes-main-color-rgba-1: rgba(64, 217, 241, 0.12);--mec-fes-main-color-rgba-2: rgba(64, 217, 241, 0.23);--mec-fes-main-color-rgba-3: rgba(64, 217, 241, 0.03);--mec-fes-main-color-rgba-4: rgba(64, 217, 241, 0.3);--mec-fes-main-color-rgba-5: rgb(64 217 241 / 7%);--mec-fes-main-color-rgba-6: rgba(64, 217, 241, 0.2);--mec-fes-main-color-rgba-7: rgba(64, 217, 241, 0.5);</style><style>.mec-event-date{
-    background-color: black;
-    color: #fff!important;
-}
+# Training crawlers
+User-agent: Amazonbot
+Disallow: /
 
-.mec-event-date span{
-    color: #fff!important;
-}
+User-agent: Applebot-Extended
+Disallow: /
 
+User-agent: Bytespider
+Disallow: /
 
-</style><meta name="generator" content="WP Rocket 3.24.3" data-wpr-features="wpr_minify_js wpr_preconnect_external_domains wpr_oci wpr_minify_css wpr_cdn wpr_desktop wpr_insights" /></head>
-<body class="wp-singular page-template-default page page-id-158 page-parent wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-elementor-child mec-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-5 elementor-page elementor-page-158">
+User-agent: CCBot
+Disallow: /
 
+User-agent: ClaudeBot
+Disallow: /
 
-<a class="skip-link screen-reader-text" href="#content">Aller au contenu</a>
+User-agent: Diffbot
+Disallow: /
 
-		<header  data-elementor-type="header" data-elementor-id="5894" class="elementor elementor-5894 elementor-location-header" data-elementor-post-type="elementor_library">
-					<section class="elementor-section elementor-top-section elementor-element elementor-element-71866938 elementor-section-full_width elementor-hidden-mobile elementor-hidden-tablet elementor-section-height-default elementor-section-height-default" data-id="71866938" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-1e2c5833" data-id="1e2c5833" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4200cd7f elementor-search-form--skin-minimal elementor-widget elementor-widget-search-form" data-id="4200cd7f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;skin&quot;:&quot;minimal&quot;}" data-widget_type="search-form.default">
-				<div class="elementor-widget-container">
-							<search role="search">
-			<form class="elementor-search-form" action="https://etudiants.nice.fr" method="get">
-												<div class="elementor-search-form__container">
-					<label class="elementor-screen-only" for="elementor-search-form-4200cd7f">Rechercher </label>
+User-agent: Google-Extended
+Disallow: /
 
-											<div class="elementor-search-form__icon">
-							<i aria-hidden="true" class="fas fa-search"></i>							<span class="elementor-screen-only">Rechercher </span>
-						</div>
-					
-					<input id="elementor-search-form-4200cd7f" placeholder="Recherche..." class="elementor-search-form__input" type="search" name="s" value="">
-					
-					
-									</div>
-			</form>
-		</search>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-caf3ca6" data-id="caf3ca6" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-0ef5abc pa-display-conditions-yes" data-id="0ef5abc" data-element_type="column" data-e-type="column" data-settings="{&quot;pa_display_conditions_switcher&quot;:&quot;yes&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-7d76e6e elementor-align-left elementor-invisible elementor-widget elementor-widget-button" data-id="7d76e6e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-xs" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjkyNTQiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Matchons-nous !</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-45b4cf63" data-id="45b4cf63" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-2a0177 elementor-icon-list--layout-inline elementor-widget__width-auto elementor-align-end elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="2a0177" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items elementor-inline-items">
-							<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://www.facebook.com/lamdenice" target="_blank">
+User-agent: GPTBot
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" width="10.813" height="20" viewBox="0 0 10.813 20"><g id="facebook-logo-svgrepo-com" transform="translate(-22.077)"><path id="Trac&#xE9;_4812" data-name="Trac&#xE9; 4812" d="M32.483,0,29.889,0a4.555,4.555,0,0,0-4.8,4.922V7.191H22.485a.408.408,0,0,0-.408.408v3.288a.408.408,0,0,0,.408.408h2.608v8.3A.408.408,0,0,0,25.5,20h3.4a.408.408,0,0,0,.408-.408V11.3h3.049a.408.408,0,0,0,.408-.408V7.6a.408.408,0,0,0-.408-.408H29.31V5.268c0-.925.22-1.394,1.425-1.394h1.747a.408.408,0,0,0,.408-.408V.412A.408.408,0,0,0,32.483,0Z" transform="translate(0)" fill="#fff"></path></g></svg>						</span>
-										<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://www.instagram.com/mde.nice/" target="_blank">
+User-agent: omgili
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Composant_15_3" data-name="Composant 15 &#x2013; 3" width="20" height="20.004" viewBox="0 0 20 20.004"><defs><clipPath id="clip-path"><rect id="Rectangle_44" data-name="Rectangle 44" width="20" height="20.004" fill="#fff"></rect></clipPath></defs><g id="Groupe_28" data-name="Groupe 28" clip-path="url(#clip-path)"><path id="Trac&#xE9;_115" data-name="Trac&#xE9; 115" d="M19.949,5.881a7.306,7.306,0,0,0-.465-2.426A4.876,4.876,0,0,0,18.327,1.68,4.927,4.927,0,0,0,16.557.527,7.339,7.339,0,0,0,14.13.063C13.059.012,12.72,0,10,0S6.948.012,5.881.059A7.329,7.329,0,0,0,3.455.523,4.887,4.887,0,0,0,1.68,1.68,4.925,4.925,0,0,0,.527,3.45,7.321,7.321,0,0,0,.063,5.877C.012,6.948,0,7.288,0,10s.012,3.055.059,4.122a7.308,7.308,0,0,0,.465,2.427A5.123,5.123,0,0,0,3.45,19.48a7.319,7.319,0,0,0,2.427.465C6.944,19.992,7.284,20,10,20s3.056-.012,4.123-.059a7.294,7.294,0,0,0,2.426-.465,5.117,5.117,0,0,0,2.927-2.927,7.341,7.341,0,0,0,.465-2.427C19.988,13.059,20,12.72,20,10s0-3.056-.051-4.123m-1.8,8.167A5.481,5.481,0,0,1,17.8,15.9a3.321,3.321,0,0,1-1.9,1.9,5.494,5.494,0,0,1-1.856.344c-1.055.047-1.372.059-4.041.059s-2.989-.012-4.041-.059A5.473,5.473,0,0,1,4.111,17.8a3.073,3.073,0,0,1-1.149-.747,3.108,3.108,0,0,1-.747-1.149,5.507,5.507,0,0,1-.344-1.856c-.047-1.055-.059-1.372-.059-4.041s.012-2.989.059-4.041a5.483,5.483,0,0,1,.344-1.856,3.047,3.047,0,0,1,.75-1.149A3.114,3.114,0,0,1,4.115,2.22a5.513,5.513,0,0,1,1.856-.344c1.055-.047,1.372-.059,4.041-.059s2.989.012,4.041.059a5.486,5.486,0,0,1,1.856.344,3.081,3.081,0,0,1,1.149.746A3.113,3.113,0,0,1,17.8,4.115a5.505,5.505,0,0,1,.344,1.856c.047,1.055.059,1.372.059,4.041s-.012,2.981-.059,4.037" transform="translate(0 0)" fill="#fff"></path><path id="Trac&#xE9;_116" data-name="Trac&#xE9; 116" d="M16.927,11.788a5.139,5.139,0,1,0,5.139,5.139,5.14,5.14,0,0,0-5.139-5.139m0,8.472a3.333,3.333,0,1,1,3.333-3.333,3.334,3.334,0,0,1-3.333,3.333" transform="translate(-6.923 -6.923)" fill="#fff"></path><path id="Trac&#xE9;_117" data-name="Trac&#xE9; 117" d="M36.673,9.589a1.2,1.2,0,1,1-1.2-1.2,1.2,1.2,0,0,1,1.2,1.2" transform="translate(-20.128 -4.927)" fill="#fff"></path></g></svg>						</span>
-										<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="mailto:mde@ville-nice.fr">
+User-agent: anthropic-ai
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" width="21.048" height="21.972" viewBox="0 0 21.048 21.972"><g id="Groupe_78" data-name="Groupe 78" transform="translate(-2207.189 -1120.842)"><g id="Groupe_76" data-name="Groupe 76" transform="translate(2213.264 1126.125)"><path id="Trac&#xE9;_152" data-name="Trac&#xE9; 152" d="M2275.956,1188.725a2.707,2.707,0,0,1-2.156-1.017c-1.214-1.49-1.1-4.187-.84-5.546.145-.757.778-3.313,2.851-4.408a4.457,4.457,0,0,1,2.1-.5,7.6,7.6,0,0,1,2.99.705.4.4,0,0,1,.24.383l-.261,6.7a.4.4,0,0,1-.04.158c-.069.145-1.735,3.532-4.825,3.532Zm1.961-10.672a3.664,3.664,0,0,0-1.732.409c-1.759.929-2.311,3.182-2.439,3.85-.3,1.586-.221,3.792.674,4.89a1.917,1.917,0,0,0,1.548.723h0c2.472,0,3.962-2.708,4.124-3.018l.244-6.354A7.16,7.16,0,0,0,2277.918,1178.053Z" transform="translate(-2272.792 -1177.252)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path></g><g id="Groupe_77" data-name="Groupe 77" transform="translate(2207.696 1121.342)"><path id="Trac&#xE9;_153" data-name="Trac&#xE9; 153" d="M2217.575,1142.314a11.166,11.166,0,0,1-5.685-1.344,8.491,8.491,0,0,1-4.01-6.483c-1-6.688,2.228-11.025,5.868-12.358a13.765,13.765,0,0,1,4.552-.786c2.684,0,6.27.832,8.115,4.8,2.181,4.687,1.095,7.692.252,9.065a4.679,4.679,0,0,1-3.521,2.395l-.107,0a2.146,2.146,0,0,1-1.614-.656,4.587,4.587,0,0,1-.866-3.082.4.4,0,0,1,.4-.37.408.408,0,0,1,.4.431,3.852,3.852,0,0,0,.647,2.468,1.358,1.358,0,0,0,1.034.408,3.875,3.875,0,0,0,2.948-2.014c.758-1.237,1.728-3.963-.3-8.31-1.668-3.583-4.943-4.335-7.4-4.335a12.909,12.909,0,0,0-4.269.739c-3.336,1.221-6.284,5.246-5.352,11.488a7.732,7.732,0,0,0,3.622,5.911,10.392,10.392,0,0,0,5.289,1.245,19.889,19.889,0,0,0,5.8-.931.4.4,0,1,1,.286.748A20.675,20.675,0,0,1,2217.575,1142.314Z" transform="translate(-2207.696 -1121.342)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path></g></g></svg>						</span>
-										<span class="elementor-icon-list-text">Contact</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://www.nice.fr/" target="_blank">
+User-agent: Claude-Web
+Disallow: /
 
-											<span class="elementor-icon-list-text"> Nice.fr</span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-531c20e2 gtranslate" data-id="531c20e2" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-31506793 elementor-hidden-mobile gtranslate elementor-widget elementor-widget-shortcode" data-id="31506793" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-shortcode"><div class="gtranslate_wrapper" id="gt-wrapper-13586474"></div></div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section  class="elementor-section elementor-top-section elementor-element elementor-element-42eedab8 elementor-section-full_width elementor-hidden-mobile elementor-hidden-tablet elementor-section-height-default elementor-section-height-default" data-id="42eedab8" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-76b2bf74" data-id="76b2bf74" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1b15052e elementor-widget elementor-widget-image" data-id="1b15052e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://etudiants.nice.fr">
-							<img width="305" height="98" src="https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse.png" class="attachment-large size-large wp-image-4180" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse.png 305w, https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse-300x96.png 300w" sizes="(max-width: 305px) 100vw, 305px" />								</a>
-															</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-207c1ac4" data-id="207c1ac4" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-6dcbeafb" data-id="6dcbeafb" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4d6d09f3 elementor-nav-menu__align-center text-stock elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="4d6d09f3" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;},&quot;layout&quot;:&quot;horizontal&quot;,&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
-				<div class="elementor-widget-container">
-								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
-				<ul id="menu-1-4d6d09f3" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-158 current_page_item menu-item-has-children menu-item-269"><a href="https://etudiants.nice.fr/stockfish/" aria-current="page" class="elementor-item elementor-item-active"><i class="fas fa-arrow-down"></i>STOCKFISH</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8144"><a href="https://etudiants.nice.fr/stockfish/programmation/" class="elementor-sub-item">Programmation</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12606"><a href="https://etudiants.nice.fr/stockfish/les-petits-poissons/" class="elementor-sub-item">Les Petits Poissons</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12914"><a href="https://etudiants.nice.fr/stockfish/les-stockfish-endimanches/" class="elementor-sub-item">Les Stockfish endimanchés</a></li>
-</ul>
-</li>
-</ul>			</nav>
-					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Permuter le menu" aria-expanded="false">
-			<i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open eicon-menu-bar"></i><i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close eicon-close"></i>		</div>
-					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
-				<ul id="menu-2-4d6d09f3" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-158 current_page_item menu-item-has-children menu-item-269"><a href="https://etudiants.nice.fr/stockfish/" aria-current="page" class="elementor-item elementor-item-active" tabindex="-1"><i class="fas fa-arrow-down"></i>STOCKFISH</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8144"><a href="https://etudiants.nice.fr/stockfish/programmation/" class="elementor-sub-item" tabindex="-1">Programmation</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12606"><a href="https://etudiants.nice.fr/stockfish/les-petits-poissons/" class="elementor-sub-item" tabindex="-1">Les Petits Poissons</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12914"><a href="https://etudiants.nice.fr/stockfish/les-stockfish-endimanches/" class="elementor-sub-item" tabindex="-1">Les Stockfish endimanchés</a></li>
-</ul>
-</li>
-</ul>			</nav>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-2d583c7d" data-id="2d583c7d" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4d6de635 elementor-nav-menu__align-start elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="4d6de635" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;},&quot;layout&quot;:&quot;horizontal&quot;,&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
-				<div class="elementor-widget-container">
-								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
-				<ul id="menu-1-4d6de635" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-179"><a href="https://etudiants.nice.fr/vie-quotidienne/" class="elementor-item"><i class="fas fa-arrow-down"></i> VIE QUOTIDIENNE</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-180"><a href="https://etudiants.nice.fr/vie-quotidienne/logement/" class="elementor-sub-item">Logement</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-181"><a href="https://etudiants.nice.fr/vie-quotidienne/transport/" class="elementor-sub-item">Transport</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-182"><a href="https://etudiants.nice.fr/vie-quotidienne/aides-sociales/" class="elementor-sub-item">Aides sociales</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-183"><a href="https://etudiants.nice.fr/vie-quotidienne/sante/" class="elementor-sub-item">Santé</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-184"><a href="https://etudiants.nice.fr/scolarite/" class="elementor-item"><i class="fas fa-arrow-down"></i> FORMATION</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-447"><a href="https://etudiants.nice.fr/scolarite/informations/" class="elementor-sub-item">Informations</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-448"><a href="https://etudiants.nice.fr/scolarite/filieres-uca/" class="elementor-sub-item">Filières UCA</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-449"><a href="https://etudiants.nice.fr/scolarite/mobilite-internationale/" class="elementor-sub-item">Mobilité internationale</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-185"><a href="https://etudiants.nice.fr/loisirs/" class="elementor-item"><i class="fas fa-arrow-down"></i> LOISIRS</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-962"><a href="https://etudiants.nice.fr/loisirs/culture/" class="elementor-sub-item">Culture</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-961"><a href="https://etudiants.nice.fr/loisirs/sports/" class="elementor-sub-item">Sports</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-960"><a href="https://etudiants.nice.fr/loisirs/engagement-citoyen/" class="elementor-sub-item">Engagement citoyen</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://etudiants.nice.fr/jobs-stages/" class="elementor-item"><i class="fas fa-arrow-down"></i> JOBS/STAGES</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1101"><a href="https://etudiants.nice.fr/jobs-stages/accompagnement/" class="elementor-sub-item">Accompagnement/outils</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1100"><a href="https://etudiants.nice.fr/jobs-stages/offres-demploi-stages/" class="elementor-sub-item">Offres d’emploi/stages</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5603"><a href="https://etudiants.nice.fr/jobs-stages/entrepreneuriat/" class="elementor-sub-item">Entrepreneuriat</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-13492"><a href="https://etudiants.nice.fr/en-ce-moment-3/" class="elementor-item">EN CE MOMENT</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13483"><a href="https://etudiants.nice.fr/stockfish/actus/" class="elementor-sub-item">Actus</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13460"><a href="https://etudiants.nice.fr/evenements-mde/" class="elementor-sub-item">Programmation</a></li>
-</ul>
-</li>
-</ul>			</nav>
-					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Permuter le menu" aria-expanded="false">
-			<i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open eicon-menu-bar"></i><i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close eicon-close"></i>		</div>
-					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
-				<ul id="menu-2-4d6de635" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-179"><a href="https://etudiants.nice.fr/vie-quotidienne/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> VIE QUOTIDIENNE</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-180"><a href="https://etudiants.nice.fr/vie-quotidienne/logement/" class="elementor-sub-item" tabindex="-1">Logement</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-181"><a href="https://etudiants.nice.fr/vie-quotidienne/transport/" class="elementor-sub-item" tabindex="-1">Transport</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-182"><a href="https://etudiants.nice.fr/vie-quotidienne/aides-sociales/" class="elementor-sub-item" tabindex="-1">Aides sociales</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-183"><a href="https://etudiants.nice.fr/vie-quotidienne/sante/" class="elementor-sub-item" tabindex="-1">Santé</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-184"><a href="https://etudiants.nice.fr/scolarite/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> FORMATION</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-447"><a href="https://etudiants.nice.fr/scolarite/informations/" class="elementor-sub-item" tabindex="-1">Informations</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-448"><a href="https://etudiants.nice.fr/scolarite/filieres-uca/" class="elementor-sub-item" tabindex="-1">Filières UCA</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-449"><a href="https://etudiants.nice.fr/scolarite/mobilite-internationale/" class="elementor-sub-item" tabindex="-1">Mobilité internationale</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-185"><a href="https://etudiants.nice.fr/loisirs/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> LOISIRS</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-962"><a href="https://etudiants.nice.fr/loisirs/culture/" class="elementor-sub-item" tabindex="-1">Culture</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-961"><a href="https://etudiants.nice.fr/loisirs/sports/" class="elementor-sub-item" tabindex="-1">Sports</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-960"><a href="https://etudiants.nice.fr/loisirs/engagement-citoyen/" class="elementor-sub-item" tabindex="-1">Engagement citoyen</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://etudiants.nice.fr/jobs-stages/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> JOBS/STAGES</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1101"><a href="https://etudiants.nice.fr/jobs-stages/accompagnement/" class="elementor-sub-item" tabindex="-1">Accompagnement/outils</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1100"><a href="https://etudiants.nice.fr/jobs-stages/offres-demploi-stages/" class="elementor-sub-item" tabindex="-1">Offres d’emploi/stages</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5603"><a href="https://etudiants.nice.fr/jobs-stages/entrepreneuriat/" class="elementor-sub-item" tabindex="-1">Entrepreneuriat</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-13492"><a href="https://etudiants.nice.fr/en-ce-moment-3/" class="elementor-item" tabindex="-1">EN CE MOMENT</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13483"><a href="https://etudiants.nice.fr/stockfish/actus/" class="elementor-sub-item" tabindex="-1">Actus</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13460"><a href="https://etudiants.nice.fr/evenements-mde/" class="elementor-sub-item" tabindex="-1">Programmation</a></li>
-</ul>
-</li>
-</ul>			</nav>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-29701d21 elementor-section-full_width elementor-hidden-desktop elementor-section-height-default elementor-section-height-default" data-id="29701d21" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-6a33dc5a" data-id="6a33dc5a" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-6ed3dd9d elementor-search-form--skin-minimal elementor-widget elementor-widget-search-form" data-id="6ed3dd9d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;skin&quot;:&quot;minimal&quot;}" data-widget_type="search-form.default">
-				<div class="elementor-widget-container">
-							<search role="search">
-			<form class="elementor-search-form" action="https://etudiants.nice.fr" method="get">
-												<div class="elementor-search-form__container">
-					<label class="elementor-screen-only" for="elementor-search-form-6ed3dd9d">Rechercher </label>
+User-agent: cohere-ai
+Disallow: /
 
-											<div class="elementor-search-form__icon">
-							<i aria-hidden="true" class="fas fa-search"></i>							<span class="elementor-screen-only">Rechercher </span>
-						</div>
-					
-					<input id="elementor-search-form-6ed3dd9d" placeholder="Recherche..." class="elementor-search-form__input" type="search" name="s" value="">
-					
-					
-									</div>
-			</form>
-		</search>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-64d6a4f1" data-id="64d6a4f1" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-563b6e7 elementor-align-center pa-display-conditions-yes elementor-widget elementor-widget-button" data-id="563b6e7" data-element_type="widget" data-e-type="widget" data-settings="{&quot;pa_display_conditions_switcher&quot;:&quot;yes&quot;}" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-xs" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjkyNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Stockfishez-vous !</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-4fe3f64d" data-id="4fe3f64d" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4e84bec9 elementor-view-default elementor-widget elementor-widget-icon" data-id="4e84bec9" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-icon-wrapper">
-			<a class="elementor-icon" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExOTgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
-			<i aria-hidden="true" class="fas fa-align-justify"></i>			</a>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section  class="elementor-section elementor-top-section elementor-element elementor-element-f461b8d elementor-section-full_width elementor-hidden-desktop elementor-section-height-default elementor-section-height-default" data-id="f461b8d" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-7aeac904" data-id="7aeac904" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-f61cafd elementor-hidden-desktop elementor-widget elementor-widget-image" data-id="f61cafd" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://etudiants.nice.fr">
-							<img width="305" height="98" src="https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse.png" class="attachment-large size-large wp-image-4180" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse.png 305w, https://etudiants.nice.fr/wp-content/uploads/2022/02/logos-mde-stockfish-reverse-300x96.png 300w" sizes="(max-width: 305px) 100vw, 305px" />								</a>
-															</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-66 elementor-top-column elementor-element elementor-element-3b26ee83" data-id="3b26ee83" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				</header>
-		
-<main  id="content" class="site-main post-158 page type-page status-publish hentry">
+User-agent: MistralAI-Training
+Disallow: /
 
-	
-	<div  class="page-content">
-				<div  data-elementor-type="wp-page" data-elementor-id="158" class="elementor elementor-158" data-elementor-post-type="page">
-						<section class="elementor-section elementor-top-section elementor-element elementor-element-5ea89d1d elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="5ea89d1d" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-no">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-35182e9c" data-id="35182e9c" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1296ce56 elementor--h-position-center elementor--v-position-middle elementor-arrows-position-inside elementor-pagination-position-inside elementor-widget elementor-widget-slides" data-id="1296ce56" data-element_type="widget" data-e-type="widget" data-settings="{&quot;autoplay_speed&quot;:3000,&quot;transition_speed&quot;:2000,&quot;navigation&quot;:&quot;both&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;transition&quot;:&quot;slide&quot;}" data-widget_type="slides.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-swiper">
-					<div class="elementor-slides-wrapper elementor-main-swiper swiper" role="region" aria-roledescription="carousel" aria-label="Diapositives" dir="ltr" data-animation="">
-				<div class="swiper-wrapper elementor-slides">
-										<div class="elementor-repeater-item-41217fb swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="5J2A9658"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-cdd9978 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="Agence la Crème ©Marie Genin-0172"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-142e869 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="aloise"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-03fdef9 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="JoeyStarr et Cut Killer"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-e2d739d swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="5J2A9653"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-e9d77b0 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="©Marie Genin-4830"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-026281d swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="DSC_4098"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-7a34ee4 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="photo 19"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-d4c6979 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="DSC_9448"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-04fc24b swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="photo-16.png"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-0168ae1 swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="pexels-maria-verkhoturtseva-21177529-9726738"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div><div class="elementor-repeater-item-a985e9d swiper-slide" role="group" aria-roledescription="slide"><div class="swiper-slide-bg" role="img" aria-label="photo 15"></div><div class="swiper-slide-inner" ><div class="swiper-slide-contents"></div></div></div>				</div>
-															<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Diapositive précédente">
-							<i aria-hidden="true" class="eicon-chevron-left"></i>						</div>
-						<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Diapositive suivante">
-							<i aria-hidden="true" class="eicon-chevron-right"></i>						</div>
-																<div class="swiper-pagination"></div>
-												</div>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-53798e39 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="53798e39" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-no">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7560bbad" data-id="7560bbad" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-2d67c0fc elementor-align-center hellobtn elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="2d67c0fc" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="#">
-						<span class="elementor-button-content-wrapper">
-						<span class="elementor-button-icon">
-				<i aria-hidden="true" class="fas fa-arrow-down"></i>			</span>
-									<span class="elementor-button-text">STOCKFISH</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-4043ce2b elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="4043ce2b" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6cf16505" data-id="6cf16505" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-54ea1fa3 elementor-widget elementor-widget-heading" data-id="54ea1fa3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">La plus petite des grandes salles avec les plus grands talents.<br> Découvrez la programmation !</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-4730cfe9 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="4730cfe9" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-e33c5ce elementor-hidden-desktop elementor-hidden-tablet elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e33c5ce" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b4f18ae" data-id="b4f18ae" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-e34f075 elementor-widget elementor-widget-text-editor" data-id="e34f075" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="MsoNormal"><span style="color: #000000;">Le Stockfish, la plus petite des grandes salles est LA salle de spectacle qui monte et compte ! Implantée au cœur de la Maison de l’Etudiant, elle offre une expérience musicale unique. C’est un espace désormais incontournable de découverte, de convivialité et de partage.</span></p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-2a4ef22f elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2a4ef22f" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6fd05267" data-id="6fd05267" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-317acc51 elementor-hidden-mobile elementor-widget elementor-widget-text-editor" data-id="317acc51" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="MsoNormal"><span style="color: #000000;">Le Stockfish a tout pour être grand ! Bienvenue dans la plus petite des grandes salles : <strong>une salle intimiste avec les plus grands talents !</strong></span></p><p class="MsoNormal"><span style="color: #000000;">Sa programmation est conçue par la Ville de Nice, en partenariat avec les principaux producteurs locaux du spectacle vivant, mobilisés pour donner de nouvelles tonalités et sonorités à cet espace culturel et festif.</span></p><p class="MsoNormal"><span style="color: #000000;">Une belle<b> programmation éclectique et ouverte à tous</b> avec de grands noms des musiques actuelles, enthousiastes à l’idée de jouer dans une salle niçoise incontournable de découverte, de convivialité et de partage, loin des grandes salles ou zéniths où ils se produisent habituellement.</span></p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-5a104369 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5a104369" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2e50b072" data-id="2e50b072" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<section class="elementor-section elementor-inner-section elementor-element elementor-element-739cf57e hellocolors elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="739cf57e" data-element_type="section" data-e-type="section">
-						<div  class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-62a1259e" data-id="62a1259e" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4e751c2c hellobgcolor elementor-position-top elementor-widget elementor-widget-image-box" data-id="4e751c2c" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://etudiants.nice.fr/stockfish/programmation/" tabindex="-1"><img fetchpriority="high" decoding="async" width="1920" height="542" src="https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg.png" class="attachment-full size-full wp-image-12881" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg.png 1920w, https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg-300x85.png 300w, https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg-1024x289.png 1024w, https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg-768x217.png 768w, https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg-1536x434.png 1536w, https://etudiants.nice.fr/wp-content/uploads/2024/11/porggg-350x100.png 350w" sizes="(max-width: 1920px) 100vw, 1920px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://etudiants.nice.fr/stockfish/programmation/">LA PROGRAMMATION </a></h3><p class="elementor-image-box-description">La programmation de la saison.</p></div></div>				</div>
-				</div>
-				<div class="elementor-element elementor-element-879a6e0 hellobgcolor elementor-position-top elementor-widget elementor-widget-image-box" data-id="879a6e0" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://etudiants.nice.fr/stockfish/les-stockfish-endimanches/" tabindex="-1"><img decoding="async" width="1920" height="542" src="https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU.png" class="attachment-full size-full wp-image-12877" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU.png 1920w, https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU-300x85.png 300w, https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU-1024x289.png 1024w, https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU-768x217.png 768w, https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU-1536x434.png 1536w, https://etudiants.nice.fr/wp-content/uploads/2024/11/BANDEU-350x100.png 350w" sizes="(max-width: 1920px) 100vw, 1920px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://etudiants.nice.fr/stockfish/les-stockfish-endimanches/">LES STOCKFISH ENDIMANCHÉ</a></h3><p class="elementor-image-box-description">On ouvre nos portes aux séniors deux fois par mois pour des dimanches après-midi festifs ! </p></div></div>				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-41aec74" data-id="41aec74" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-f644d6e hellobgcolor elementor-position-top elementor-widget elementor-widget-image-box" data-id="f644d6e" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://etudiants.nice.fr/stockfish/les-petits-poissons/" tabindex="-1"><img loading="lazy" decoding="async" width="1920" height="542" src="https://etudiants.nice.fr/wp-content/uploads/2024/10/1.png" class="attachment-full size-full wp-image-12789" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2024/10/1.png 1920w, https://etudiants.nice.fr/wp-content/uploads/2024/10/1-300x85.png 300w, https://etudiants.nice.fr/wp-content/uploads/2024/10/1-1024x289.png 1024w, https://etudiants.nice.fr/wp-content/uploads/2024/10/1-768x217.png 768w, https://etudiants.nice.fr/wp-content/uploads/2024/10/1-1536x434.png 1536w, https://etudiants.nice.fr/wp-content/uploads/2024/10/1-350x100.png 350w" sizes="(max-width: 1920px) 100vw, 1920px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://etudiants.nice.fr/stockfish/les-petits-poissons/">LES PETITS POISSONS</a></h3><p class="elementor-image-box-description">Des stages créatifs pour les 9-14 ans en lien avec la programmation de la plus petite des grandes salles.</p></div></div>				</div>
-				</div>
-				<div class="elementor-element elementor-element-2879fc36 hellobgcolor elementor-position-top elementor-widget elementor-widget-image-box" data-id="2879fc36" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://etudiants.nice.fr/stockfish/la-presse-en-parle/" tabindex="-1"><img loading="lazy" decoding="async" width="1920" height="542" src="https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6.png" class="attachment-full size-full wp-image-13358" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6.png 1920w, https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6-300x85.png 300w, https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6-1024x289.png 1024w, https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6-768x217.png 768w, https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6-1536x434.png 1536w, https://etudiants.nice.fr/wp-content/uploads/2025/01/foodtruck-post-6-350x100.png 350w" sizes="(max-width: 1920px) 100vw, 1920px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://etudiants.nice.fr/stockfish/la-presse-en-parle/">LA PRESSE EN PARLE</a></h3><p class="elementor-image-box-description">Dévorer les petits papiers du Stockfish ! </p></div></div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-		
-		
-			</div>
+User-agent: meta-externalagent
+Disallow: /
 
-	
-</main>
+User-agent: GoogleOther
+Disallow: /
 
-			<footer data-elementor-type="footer" data-elementor-id="835" class="elementor elementor-835 elementor-location-footer" data-elementor-post-type="elementor_library">
-					<section class="elementor-section elementor-top-section elementor-element elementor-element-b199875 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="b199875" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ce5c798" data-id="ce5c798" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-6f502a0d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6f502a0d" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-6fbc7534" data-id="6fbc7534" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-34992275 elementor-widget elementor-widget-image" data-id="34992275" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img width="800" height="326" src="https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-1024x417.png" class="attachment-large size-large wp-image-12856" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-1024x417.png 1024w, https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-300x122.png 300w, https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-768x313.png 768w, https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-1536x626.png 1536w, https://etudiants.nice.fr/wp-content/uploads/2022/01/stockfish-baseline-vert-jaune-2048x834.png 2048w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7c01b7ac" data-id="7c01b7ac" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-156e7ed4 elementor-widget elementor-widget-heading" data-id="156e7ed4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<p class="elementor-heading-title elementor-size-default">STOCKFISH</p>				</div>
-				</div>
-				<div class="elementor-element elementor-element-bec6e71 hia elementor-widget elementor-widget-text-editor" data-id="bec6e71" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p><br />5 Av. François Mitterrand, 06300 Nice<br />Arrêt ligne 1 de tram Vauban</p><p>Contact : <a style="font-weight: var( --e-global-typography-text-font-weight ); word-spacing: 0.54px; background-color: #0e0e0e;" href="mailto:stockfish@ville-nice.fr" target="_blank" rel="noopener"><u>stockfish@ville-nice.fr</u></a><br /><a href="https://www.instagram.com/stockfishnice/"><span style="text-decoration: underline;">Instagram</span></a> / <span style="text-decoration: underline;"><a href="https://www.facebook.com/Stockfishnice/">Facebook</a></span></p>								</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-1d9a7fb8" data-id="1d9a7fb8" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-32f0fdc8 elementor-widget elementor-widget-image" data-id="32f0fdc8" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img width="136" height="120" src="https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-blanc.png" class="attachment-large size-large wp-image-42" alt="" />															</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-40a249c8" data-id="40a249c8" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-2ac409a2 elementor-widget elementor-widget-heading" data-id="2ac409a2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<p class="elementor-heading-title elementor-size-default">LA MAISON DE L'ÉTUDIANT</p>				</div>
-				</div>
-				<div class="elementor-element elementor-element-48195ad5 hia elementor-widget elementor-widget-text-editor" data-id="48195ad5" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>5 Av. François Mitterrand, 06300 Nice <span style="font-weight: var( --e-global-typography-text-font-weight ); word-spacing: 0.54px;">Arrêt ligne 1 de tram Vauban</span><span style="font-weight: var( --e-global-typography-text-font-weight ); word-spacing: 0.54px;"> </span></p><p>Contact : <span style="text-decoration: underline;"><a href="mailto:mde@ville-nice.fr">mde@ville-nice.fr</a><br /><a href="https://www.instagram.com/mde.nice/">Instagram</a></span> / <a href="https://www.facebook.com/lamdenice"><span style="text-decoration: underline;">Facebook</span></a></p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-342aea91 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="342aea91" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6b3497c6" data-id="6b3497c6" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-77898c56 elementor-widget elementor-widget-image" data-id="77898c56" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img width="300" height="28" src="https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1-300x28.png" class="attachment-medium size-medium wp-image-228" alt="" srcset="https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1-300x28.png 300w, https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1-24x2.png 24w, https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1-36x3.png 36w, https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1-48x5.png 48w, https://etudiants.nice.fr/wp-content/uploads/2022/01/ville-de-nice-logo-1.png 660w" sizes="(max-width: 300px) 100vw, 300px" />															</div>
-				</div>
-				<div class="elementor-element elementor-element-682c67f3 footer-menu elementor-widget elementor-widget-text-editor" data-id="682c67f3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p><a href="https://etudiants.nice.fr/mentions-legales/">Mentions légales</a> | <a href="https://etudiants.nice.fr/donnees-personnelles/">Données personnelles</a> | <a href="https://etudiants.nice.fr/politique-de-cookies/">Politique de cookies</a> | <a href="mailto:mde@ville-nice.fr">Contact</a> |<a href="https://www.nice.fr/fr/"> nice.fr</a></p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</footer>
-		
-<script type="speculationrules">
-{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor-child/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
-</script>
+User-agent: Baiduspider
+Disallow: /
 
-<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
-<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 bottom-right-view-preferences optin cmplz-center cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
-	<div class="cmplz-header">
-		<div class="cmplz-logo"><a href="https://etudiants.nice.fr/" class="custom-logo-link" rel="home"><img width="150" height="132" src="https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-noir-1.png" class="custom-logo" alt="Le portail des étudiants" decoding="async" srcset="https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-noir-1.png 150w, https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-noir-1-24x21.png 24w, https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-noir-1-36x32.png 36w, https://etudiants.nice.fr/wp-content/uploads/2022/01/logo-maison-de-l-etudiant-nice-noir-1-48x42.png 48w" sizes="(max-width: 150px) 100vw, 150px" /></a></div>
-		<div class="cmplz-title" id="cmplz-header-1-optin">Gérer l'utilisation de vos données personnelles</div>
-		<div class="cmplz-close" tabindex="0" role="button" aria-label="Fermer la boîte de dialogue">
-			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
-		</div>
-	</div>
+User-agent: PetalBot
+Disallow: /
 
-	<div class="cmplz-divider cmplz-divider-header"></div>
-	<div class="cmplz-body">
-		<div class="cmplz-message" id="cmplz-message-1-optin">Pour offrir les meilleures expériences, nous utilisons des technologies telles que les cookies pour stocker et/ou accéder aux informations des appareils. Le fait de consentir à ces technologies nous permettra de traiter des données telles que le comportement de navigation ou les ID uniques sur ce site. Le fait de ne pas consentir ou de retirer son consentement peut avoir un effet négatif sur certaines caractéristiques et fonctions.</div>
-		<!-- categories start -->
-		<div class="cmplz-categories">
-			<div class="cmplz-category cmplz-functional">
-				<div class="cmplz-category-header">
-					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Fonctionnel</span>
-					<span class='cmplz-always-active'>
-						<span class="cmplz-banner-checkbox">
-							<input type="checkbox"
-									id="cmplz-functional-optin"
-									data-category="cmplz_functional"
-									class="cmplz-consent-checkbox cmplz-functional"
-									size="40"
-									value="1"/>
-							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Fonctionnel</span></label>
-						</span>
-						Toujours activé					</span>
-					<button class="cmplz-category-toggle"
-							aria-expanded="false"
-							aria-controls="cmplz-desc-functional-1-optin"
-							aria-labelledby="cmplz-title-functional-1-optin">
-						<span class="cmplz-icon cmplz-open">
-							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
-						</span>
-					</button>
-				</div>
-				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
-					<span class="cmplz-description-functional">Le stockage ou l’accès technique est strictement nécessaire dans la finalité d’intérêt légitime de permettre l’utilisation d’un service spécifique explicitement demandé par l’abonné ou l’utilisateur, ou dans le seul but d’effectuer la transmission d’une communication sur un réseau de communications électroniques.</span>
-				</div>
-			</div>
+User-agent: AwarioSmartBot
+User-agent: AwarioRssBot
+Disallow: /
 
-			<div class="cmplz-category cmplz-preferences">
-				<div class="cmplz-category-header">
-					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Préférences</span>
-					<span class="cmplz-banner-checkbox">
-						<input type="checkbox"
-								id="cmplz-preferences-optin"
-								data-category="cmplz_preferences"
-								class="cmplz-consent-checkbox cmplz-preferences"
-								size="40"
-								value="1"/>
-						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Préférences</span></label>
-					</span>
-					<button class="cmplz-category-toggle"
-							aria-expanded="false"
-							aria-controls="cmplz-desc-preferences-1-optin"
-							aria-labelledby="cmplz-title-preferences-1-optin">
-						<span class="cmplz-icon cmplz-open">
-							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
-						</span>
-					</button>
-				</div>
-				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
-					<span class="cmplz-description-preferences">Le stockage ou l’accès technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’utilisateur.</span>
-				</div>
-			</div>
+User-agent: Google-CloudVertexBot
+Disallow: /
 
-			<div class="cmplz-category cmplz-statistics">
-				<div class="cmplz-category-header">
-					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistiques</span>
-					<span class="cmplz-banner-checkbox">
-						<input type="checkbox"
-								id="cmplz-statistics-optin"
-								data-category="cmplz_statistics"
-								class="cmplz-consent-checkbox cmplz-statistics"
-								size="40"
-								value="1"/>
-						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistiques</span></label>
-					</span>
-					<button class="cmplz-category-toggle"
-							aria-expanded="false"
-							aria-controls="cmplz-desc-statistics-1-optin"
-							aria-labelledby="cmplz-title-statistics-1-optin">
-						<span class="cmplz-icon cmplz-open">
-							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
-						</span>
-					</button>
-				</div>
-				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
-					<span class="cmplz-description-statistics">Le stockage ou l’accès technique qui est utilisé exclusivement à des fins statistiques.</span>
-					<span class="cmplz-description-statistics-anonymous">Le stockage ou l’accès technique qui est utilisé exclusivement dans des finalités statistiques anonymes. En l’absence d’une assignation à comparaître, d’une conformité volontaire de la part de votre fournisseur d’accès à internet ou d’enregistrements supplémentaires provenant d’une tierce partie, les informations stockées ou extraites à cette seule fin ne peuvent généralement pas être utilisées pour vous identifier.</span>
-				</div>
-			</div>
+User-agent: QualifiedBot
+Disallow: /
 
-			<div class="cmplz-category cmplz-marketing">
-				<div class="cmplz-category-header">
-					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
-					<span class="cmplz-banner-checkbox">
-						<input type="checkbox"
-								id="cmplz-marketing-optin"
-								data-category="cmplz_marketing"
-								class="cmplz-consent-checkbox cmplz-marketing"
-								size="40"
-								value="1"/>
-						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
-					</span>
-					<button class="cmplz-category-toggle"
-							aria-expanded="false"
-							aria-controls="cmplz-desc-marketing-1-optin"
-							aria-labelledby="cmplz-title-marketing-1-optin">
-						<span class="cmplz-icon cmplz-open">
-							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
-						</span>
-					</button>
-				</div>
-				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
-					<span class="cmplz-description-marketing">Le stockage ou l’accès technique est nécessaire pour créer des profils d’utilisateurs afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.</span>
-				</div>
-			</div>
-		</div><!-- categories end -->
-			</div>
+User-agent: Cotoyogi
+Disallow: /
 
-	<div class="cmplz-links cmplz-information">
-		<ul>
-			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Gérer les options</a></li>
-			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Gérer les services</a></li>
-			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Gérer {vendor_count} fournisseurs</a></li>
-			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="En savoir plus sur les finalités de TCF de la base de données de cookies">En savoir plus sur ces finalités</a></li>
-		</ul>
-			</div>
+User-agent: ICC-Crawler
+Disallow: /
 
-	<div class="cmplz-divider cmplz-footer"></div>
+User-agent: atlassian-bot
+Disallow: /
 
-	<div class="cmplz-buttons">
-		<button class="cmplz-btn cmplz-accept">Accepter</button>
-		<button class="cmplz-btn cmplz-deny">Refuser</button>
-		<button class="cmplz-btn cmplz-view-preferences">Voir les préférences</button>
-		<button class="cmplz-btn cmplz-save-preferences">Enregistrer les préférences</button>
-		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Voir les préférences</a>
-			</div>
+User-agent: FishBot
+Disallow: /
 
+User-agent: BorderxBot
+Disallow: /
 
-	<div class="cmplz-documents cmplz-links">
-		<ul>
-			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
-			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
-			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
-		</ul>
-			</div>
-</div>
-</div>
-					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Gérer le consentement aux cookies</button>
+User-agent: NavuBot
+Disallow: /
 
-</div>		<div data-elementor-type="popup" data-elementor-id="9269" class="elementor elementor-9269 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
-					<section class="elementor-section elementor-top-section elementor-element elementor-element-99978a2 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="99978a2" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-02cec6a" data-id="02cec6a" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-c35f8cb elementor-widget elementor-widget-html" data-id="c35f8cb" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-				<div class="elementor-widget-container">
-					<iframe data-w-type="embedded" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://2p82.mj.am/wgt/2p82/4ys/form?c=cd2bba15" width="100%" height="600" class="iframe"></iframe>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-				<div data-elementor-type="popup" data-elementor-id="9254" class="elementor elementor-9254 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
-					<section  class="elementor-section elementor-top-section elementor-element elementor-element-32c712b elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="32c712b" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e246eee .no-min-heigth" data-id="e246eee" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-c811794 elementor-widget elementor-widget-html" data-id="c811794" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-				<div class="elementor-widget-container">
-					<iframe data-w-type="embedded" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://2p82.mj.am/wgt/2p82/48v/form?c=2ad2384c" width="100%" height="600"></iframe>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-				<div data-elementor-type="popup" data-elementor-id="1198" class="elementor elementor-1198 elementor-location-popup" data-elementor-settings="{&quot;entrance_animation&quot;:&quot;fadeInRight&quot;,&quot;exit_animation&quot;:&quot;fadeInRight&quot;,&quot;prevent_scroll&quot;:&quot;yes&quot;,&quot;entrance_animation_duration&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:0.3,&quot;sizes&quot;:[]},&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
-					<section class="elementor-section elementor-top-section elementor-element elementor-element-d479e59 helloimg elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="d479e59" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-no">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-14012e75" data-id="14012e75" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-49a16f27 elementor-icon-list--layout-inline elementor-align-end elementor-widget__width-auto elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="49a16f27" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items elementor-inline-items">
-							<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://fr-fr.facebook.com/MDE.VDN/" target="_blank">
+User-agent: SemrushBot-SWA
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" width="10.813" height="20" viewBox="0 0 10.813 20"><g id="facebook-logo-svgrepo-com" transform="translate(-22.077)"><path id="Trac&#xE9;_4812" data-name="Trac&#xE9; 4812" d="M32.483,0,29.889,0a4.555,4.555,0,0,0-4.8,4.922V7.191H22.485a.408.408,0,0,0-.408.408v3.288a.408.408,0,0,0,.408.408h2.608v8.3A.408.408,0,0,0,25.5,20h3.4a.408.408,0,0,0,.408-.408V11.3h3.049a.408.408,0,0,0,.408-.408V7.6a.408.408,0,0,0-.408-.408H29.31V5.268c0-.925.22-1.394,1.425-1.394h1.747a.408.408,0,0,0,.408-.408V.412A.408.408,0,0,0,32.483,0Z" transform="translate(0)" fill="#fff"></path></g></svg>						</span>
-										<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://www.instagram.com/mde_nice/" target="_blank">
+User-agent: WARDBot
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Composant_15_3" data-name="Composant 15 &#x2013; 3" width="20" height="20.004" viewBox="0 0 20 20.004"><defs><clipPath id="clip-path"><rect id="Rectangle_44" data-name="Rectangle 44" width="20" height="20.004" fill="#fff"></rect></clipPath></defs><g id="Groupe_28" data-name="Groupe 28" clip-path="url(#clip-path)"><path id="Trac&#xE9;_115" data-name="Trac&#xE9; 115" d="M19.949,5.881a7.306,7.306,0,0,0-.465-2.426A4.876,4.876,0,0,0,18.327,1.68,4.927,4.927,0,0,0,16.557.527,7.339,7.339,0,0,0,14.13.063C13.059.012,12.72,0,10,0S6.948.012,5.881.059A7.329,7.329,0,0,0,3.455.523,4.887,4.887,0,0,0,1.68,1.68,4.925,4.925,0,0,0,.527,3.45,7.321,7.321,0,0,0,.063,5.877C.012,6.948,0,7.288,0,10s.012,3.055.059,4.122a7.308,7.308,0,0,0,.465,2.427A5.123,5.123,0,0,0,3.45,19.48a7.319,7.319,0,0,0,2.427.465C6.944,19.992,7.284,20,10,20s3.056-.012,4.123-.059a7.294,7.294,0,0,0,2.426-.465,5.117,5.117,0,0,0,2.927-2.927,7.341,7.341,0,0,0,.465-2.427C19.988,13.059,20,12.72,20,10s0-3.056-.051-4.123m-1.8,8.167A5.481,5.481,0,0,1,17.8,15.9a3.321,3.321,0,0,1-1.9,1.9,5.494,5.494,0,0,1-1.856.344c-1.055.047-1.372.059-4.041.059s-2.989-.012-4.041-.059A5.473,5.473,0,0,1,4.111,17.8a3.073,3.073,0,0,1-1.149-.747,3.108,3.108,0,0,1-.747-1.149,5.507,5.507,0,0,1-.344-1.856c-.047-1.055-.059-1.372-.059-4.041s.012-2.989.059-4.041a5.483,5.483,0,0,1,.344-1.856,3.047,3.047,0,0,1,.75-1.149A3.114,3.114,0,0,1,4.115,2.22a5.513,5.513,0,0,1,1.856-.344c1.055-.047,1.372-.059,4.041-.059s2.989.012,4.041.059a5.486,5.486,0,0,1,1.856.344,3.081,3.081,0,0,1,1.149.746A3.113,3.113,0,0,1,17.8,4.115a5.505,5.505,0,0,1,.344,1.856c.047,1.055.059,1.372.059,4.041s-.012,2.981-.059,4.037" transform="translate(0 0)" fill="#fff"></path><path id="Trac&#xE9;_116" data-name="Trac&#xE9; 116" d="M16.927,11.788a5.139,5.139,0,1,0,5.139,5.139,5.14,5.14,0,0,0-5.139-5.139m0,8.472a3.333,3.333,0,1,1,3.333-3.333,3.334,3.334,0,0,1-3.333,3.333" transform="translate(-6.923 -6.923)" fill="#fff"></path><path id="Trac&#xE9;_117" data-name="Trac&#xE9; 117" d="M36.673,9.589a1.2,1.2,0,1,1-1.2-1.2,1.2,1.2,0,0,1,1.2,1.2" transform="translate(-20.128 -4.927)" fill="#fff"></path></g></svg>						</span>
-										<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="mailto:mde@ville-nice.fr">
+User-agent: magpie-crawler
+Disallow: /
 
-												<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" width="21.048" height="21.972" viewBox="0 0 21.048 21.972"><g id="Groupe_78" data-name="Groupe 78" transform="translate(-2207.189 -1120.842)"><g id="Groupe_76" data-name="Groupe 76" transform="translate(2213.264 1126.125)"><path id="Trac&#xE9;_152" data-name="Trac&#xE9; 152" d="M2275.956,1188.725a2.707,2.707,0,0,1-2.156-1.017c-1.214-1.49-1.1-4.187-.84-5.546.145-.757.778-3.313,2.851-4.408a4.457,4.457,0,0,1,2.1-.5,7.6,7.6,0,0,1,2.99.705.4.4,0,0,1,.24.383l-.261,6.7a.4.4,0,0,1-.04.158c-.069.145-1.735,3.532-4.825,3.532Zm1.961-10.672a3.664,3.664,0,0,0-1.732.409c-1.759.929-2.311,3.182-2.439,3.85-.3,1.586-.221,3.792.674,4.89a1.917,1.917,0,0,0,1.548.723h0c2.472,0,3.962-2.708,4.124-3.018l.244-6.354A7.16,7.16,0,0,0,2277.918,1178.053Z" transform="translate(-2272.792 -1177.252)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path></g><g id="Groupe_77" data-name="Groupe 77" transform="translate(2207.696 1121.342)"><path id="Trac&#xE9;_153" data-name="Trac&#xE9; 153" d="M2217.575,1142.314a11.166,11.166,0,0,1-5.685-1.344,8.491,8.491,0,0,1-4.01-6.483c-1-6.688,2.228-11.025,5.868-12.358a13.765,13.765,0,0,1,4.552-.786c2.684,0,6.27.832,8.115,4.8,2.181,4.687,1.095,7.692.252,9.065a4.679,4.679,0,0,1-3.521,2.395l-.107,0a2.146,2.146,0,0,1-1.614-.656,4.587,4.587,0,0,1-.866-3.082.4.4,0,0,1,.4-.37.408.408,0,0,1,.4.431,3.852,3.852,0,0,0,.647,2.468,1.358,1.358,0,0,0,1.034.408,3.875,3.875,0,0,0,2.948-2.014c.758-1.237,1.728-3.963-.3-8.31-1.668-3.583-4.943-4.335-7.4-4.335a12.909,12.909,0,0,0-4.269.739c-3.336,1.221-6.284,5.246-5.352,11.488a7.732,7.732,0,0,0,3.622,5.911,10.392,10.392,0,0,0,5.289,1.245,19.889,19.889,0,0,0,5.8-.931.4.4,0,1,1,.286.748A20.675,20.675,0,0,1,2217.575,1142.314Z" transform="translate(-2207.696 -1121.342)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path></g></g></svg>						</span>
-										<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item elementor-inline-item">
-											<a href="https://www.nice.fr/" target="_blank">
+User-agent: KimiBot
+Disallow: /
 
-											<span class="elementor-icon-list-text"> Nice.fr</span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-7ede59af" data-id="7ede59af" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-7e73454f elementor-view-default elementor-widget elementor-widget-icon" data-id="7e73454f" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-icon-wrapper">
-			<a class="elementor-icon" href="#elementor-action%3Aaction%3Dpopup%3Aclose%26settings%3DeyJkb19ub3Rfc2hvd19hZ2FpbiI6IiJ9">
-			<i aria-hidden="true" class="fas fa-times"></i>			</a>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section  class="elementor-section elementor-top-section elementor-element elementor-element-ffb2b5e elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ffb2b5e" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-91ec380" data-id="91ec380" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-6f6386d elementor-widget elementor-widget-shortcode" data-id="6f6386d" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-shortcode"><div class="gtranslate_wrapper" id="gt-wrapper-88777989"></div></div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section  class="elementor-section elementor-top-section elementor-element elementor-element-065ee1f elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="065ee1f" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-863d6da" data-id="863d6da" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-e8af6c1 elementor-nav-menu__text-align-aside elementor-widget elementor-widget-nav-menu" data-id="e8af6c1" data-element_type="widget" data-e-type="widget" data-settings="{&quot;layout&quot;:&quot;dropdown&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;}}" data-widget_type="nav-menu.default">
-				<div class="elementor-widget-container">
-								<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
-				<ul id="menu-2-e8af6c1" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-158 current_page_item menu-item-has-children menu-item-269"><a href="https://etudiants.nice.fr/stockfish/" aria-current="page" class="elementor-item elementor-item-active" tabindex="-1"><i class="fas fa-arrow-down"></i>STOCKFISH</a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8144"><a href="https://etudiants.nice.fr/stockfish/programmation/" class="elementor-sub-item" tabindex="-1">Programmation</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12606"><a href="https://etudiants.nice.fr/stockfish/les-petits-poissons/" class="elementor-sub-item" tabindex="-1">Les Petits Poissons</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12914"><a href="https://etudiants.nice.fr/stockfish/les-stockfish-endimanches/" class="elementor-sub-item" tabindex="-1">Les Stockfish endimanchés</a></li>
-</ul>
-</li>
-</ul>			</nav>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-b84e292" data-id="b84e292" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-abe0891 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="abe0891" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-95730b4" data-id="95730b4" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-6d1fcce elementor-widget elementor-widget-nav-menu" data-id="6d1fcce" data-element_type="widget" data-e-type="widget" data-settings="{&quot;layout&quot;:&quot;dropdown&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;i class=\&quot;fas fa-caret-down\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;\/i&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
-				<div class="elementor-widget-container">
-								<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
-				<ul id="menu-2-6d1fcce" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-179"><a href="https://etudiants.nice.fr/vie-quotidienne/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> VIE QUOTIDIENNE<span class="sub-arrow"><i class="fas fa-caret-down" aria-hidden="true"></i></span></a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-180"><a href="https://etudiants.nice.fr/vie-quotidienne/logement/" class="elementor-sub-item" tabindex="-1">Logement</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-181"><a href="https://etudiants.nice.fr/vie-quotidienne/transport/" class="elementor-sub-item" tabindex="-1">Transport</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-182"><a href="https://etudiants.nice.fr/vie-quotidienne/aides-sociales/" class="elementor-sub-item" tabindex="-1">Aides sociales</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-183"><a href="https://etudiants.nice.fr/vie-quotidienne/sante/" class="elementor-sub-item" tabindex="-1">Santé</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-184"><a href="https://etudiants.nice.fr/scolarite/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> FORMATION<span class="sub-arrow"><i class="fas fa-caret-down" aria-hidden="true"></i></span></a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-447"><a href="https://etudiants.nice.fr/scolarite/informations/" class="elementor-sub-item" tabindex="-1">Informations</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-448"><a href="https://etudiants.nice.fr/scolarite/filieres-uca/" class="elementor-sub-item" tabindex="-1">Filières UCA</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-449"><a href="https://etudiants.nice.fr/scolarite/mobilite-internationale/" class="elementor-sub-item" tabindex="-1">Mobilité internationale</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-185"><a href="https://etudiants.nice.fr/loisirs/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> LOISIRS<span class="sub-arrow"><i class="fas fa-caret-down" aria-hidden="true"></i></span></a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-962"><a href="https://etudiants.nice.fr/loisirs/culture/" class="elementor-sub-item" tabindex="-1">Culture</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-961"><a href="https://etudiants.nice.fr/loisirs/sports/" class="elementor-sub-item" tabindex="-1">Sports</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-960"><a href="https://etudiants.nice.fr/loisirs/engagement-citoyen/" class="elementor-sub-item" tabindex="-1">Engagement citoyen</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://etudiants.nice.fr/jobs-stages/" class="elementor-item" tabindex="-1"><i class="fas fa-arrow-down"></i> JOBS/STAGES<span class="sub-arrow"><i class="fas fa-caret-down" aria-hidden="true"></i></span></a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1101"><a href="https://etudiants.nice.fr/jobs-stages/accompagnement/" class="elementor-sub-item" tabindex="-1">Accompagnement/outils</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1100"><a href="https://etudiants.nice.fr/jobs-stages/offres-demploi-stages/" class="elementor-sub-item" tabindex="-1">Offres d’emploi/stages</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5603"><a href="https://etudiants.nice.fr/jobs-stages/entrepreneuriat/" class="elementor-sub-item" tabindex="-1">Entrepreneuriat</a></li>
-</ul>
-</li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-13492"><a href="https://etudiants.nice.fr/en-ce-moment-3/" class="elementor-item" tabindex="-1">EN CE MOMENT<span class="sub-arrow"><i class="fas fa-caret-down" aria-hidden="true"></i></span></a>
-<ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13483"><a href="https://etudiants.nice.fr/stockfish/actus/" class="elementor-sub-item" tabindex="-1">Actus</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13460"><a href="https://etudiants.nice.fr/evenements-mde/" class="elementor-sub-item" tabindex="-1">Programmation</a></li>
-</ul>
-</li>
-</ul>			</nav>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-					<script>
-				( () => {
-					const lazyloadRunObserver = () => {
-						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
-						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
-							entries.forEach( ( entry ) => {
-								if ( entry.isIntersecting ) {
-									let lazyloadBackground = entry.target;
-									if( lazyloadBackground ) {
-										lazyloadBackground.classList.add( 'e-lazyloaded' );
-									}
-									lazyloadBackgroundObserver.unobserve( entry.target );
-								}
-							});
-						}, { rootMargin: '200px 0px 200px 0px' } );
-						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
-							lazyloadBackgroundObserver.observe( lazyloadBackground );
-						} );
-					};
-					const events = [
-						'DOMContentLoaded',
-						'elementor/lazyload/observe',
-					];
-					events.forEach( ( event ) => {
-						document.addEventListener( event, lazyloadRunObserver );
-					} );
-				} )();
-			</script>
-			<script id="jquery-ui-core-js-before">
-jQuery.uiBackCompat = true;
-//# sourceURL=jquery-ui-core-js-before
-</script>
-<script id="jquery-ui-core-js" src="https://etudiants.nice.fr/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
-<script id="jquery-ui-datepicker-js" src="https://etudiants.nice.fr/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2"></script>
-<script id="jquery-ui-datepicker-js-after">
-jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Fermer","currentText":"Aujourd\u2019hui","monthNames":["janvier","f\u00e9vrier","mars","avril","mai","juin","juillet","ao\u00fbt","septembre","octobre","novembre","d\u00e9cembre"],"monthNamesShort":["Jan","F\u00e9v","Mar","Avr","Mai","Juin","Juil","Ao\u00fbt","Sep","Oct","Nov","D\u00e9c"],"nextText":"Suivant","prevText":"Pr\u00e9c\u00e9dent","dayNames":["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],"dayNamesShort":["dim","lun","mar","mer","jeu","ven","sam"],"dayNamesMin":["D","L","M","M","J","V","S"],"dateFormat":"d MM yy","firstDay":1,"isRTL":false});});
-//# sourceURL=jquery-ui-datepicker-js-after
-</script>
-<script data-minify="1" id="mec-typekit-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/js/jquery.typewatch.js?ver=1790085108"></script>
-<script data-minify="1" id="featherlight-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/packages/featherlight/featherlight.js?ver=1790085108"></script>
-<script id="mec-select2-script-js" src="https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/select2/select2.full.min.js?ver=7.36.4.1790082515"></script>
-<script data-minify="1" id="mec-general-calendar-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/js/mec-general-calendar.js?ver=1790085108"></script>
-<script data-minify="1" id="mec-tooltip-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltip.js?ver=1790085108"></script>
-<script id="mec-frontend-script-js-extra">
-var mecdata = {"day":"jour","days":"jours","hour":"heure","hours":"heures","minute":"minute","minutes":"minutes","second":"seconde","seconds":"secondes","next":"Suivant","prev":"Pr\u00e9c\u00e9dent","elementor_edit_mode":"no","recapcha_key":"","ajax_url":"https://etudiants.nice.fr/wp-admin/admin-ajax.php","fes_nonce":"f261cad7b4","fes_thankyou_page_time":"2000","fes_upload_nonce":"f8f7ee9140","current_year":"2026","current_month":"12","datepicker_format":"dd-mm-yy&d-m-Y","sf_update_url":"0","a11y_search_results":"Search updated. %1$s events found%2$s.","a11y_search_result":"Search updated. %1$s event found%2$s.","a11y_search_query":" for \"%s\"","a11y_search_address":" near \"%s\"","a11y_calendar_dialog":"Calendar date picker"};
-var mecdata = {"day":"jour","days":"jours","hour":"heure","hours":"heures","minute":"minute","minutes":"minutes","second":"seconde","seconds":"secondes","next":"Suivant","prev":"Pr\u00e9c\u00e9dent","elementor_edit_mode":"no","recapcha_key":"","ajax_url":"https://etudiants.nice.fr/wp-admin/admin-ajax.php","fes_nonce":"f261cad7b4","fes_thankyou_page_time":"2000","fes_upload_nonce":"f8f7ee9140","current_year":"2026","current_month":"12","datepicker_format":"dd-mm-yy&d-m-Y","sf_update_url":"0","a11y_search_results":"Search updated. %1$s events found%2$s.","a11y_search_result":"Search updated. %1$s event found%2$s.","a11y_search_query":" for \"%s\"","a11y_search_address":" near \"%s\"","a11y_calendar_dialog":"Calendar date picker","interval_units":{"daily":"jours","weekly":"weeks","monthly":"months","yearly":"years"}};
-//# sourceURL=mec-frontend-script-js-extra
-</script>
-<script data-minify="1" id="mec-frontend-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/js/frontend.js?ver=1790085108"></script>
-<script data-minify="1" id="mec-tracking-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/js/tracking.js?ver=1790085108"></script>
-<script data-minify="1" id="mec-events-script-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/plugins/modern-events-calendar-lite/assets/js/events.js?ver=1790085108"></script>
-<script id="mec-lity-script-js" src="https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/lity/lity.min.js?ver=7.36.4.1790082515"></script>
-<script id="mec-colorbrightness-script-js" src="https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/colorbrightness/colorbrightness.min.js?ver=7.36.4.1790082515"></script>
-<script id="mec-owl-carousel-script-js" src="https://etudiants.nice.fr/wp-content/plugins/modern-events-calendar-lite/assets/packages/owl-carousel/owl.carousel.min.js?ver=7.36.4.1790082515"></script>
-<script data-minify="1" id="hello-theme-frontend-js" src="https://etudiants.nice.fr/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=1790085108"></script>
-<script id="elementor-webpack-runtime-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.4"></script>
-<script id="elementor-frontend-modules-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.4"></script>
-<script id="elementor-frontend-js-extra">
-var PremiumSettings = {"ajaxurl":"https://etudiants.nice.fr/wp-admin/admin-ajax.php","nonce":"25cddcc270"};
-//# sourceURL=elementor-frontend-js-extra
-</script>
-<script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Partager sur Facebook","shareOnX":"Share on X","pinIt":"L\u2019\u00e9pingler","download":"T\u00e9l\u00e9charger","downloadImage":"T\u00e9l\u00e9charger une image","fullscreen":"Plein \u00e9cran","zoom":"Zoom","share":"Partager","playVideo":"Lire la vid\u00e9o","previous":"Pr\u00e9c\u00e9dent","next":"Suivant","close":"Fermer","a11yCarouselPrevSlideMessage":"Diapositive pr\u00e9c\u00e9dente","a11yCarouselNextSlideMessage":"Diapositive suivante","a11yCarouselFirstSlideMessage":"Ceci est la premi\u00e8re diapositive","a11yCarouselLastSlideMessage":"Ceci est la derni\u00e8re diapositive","a11yCarouselPaginationBulletMessage":"Aller \u00e0 la diapositive"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Portrait mobile","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Paysage","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablette en mode portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablette en mode paysage","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Portable","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u00c9cran large","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.2.4","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"e_panel_promotions":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/etudiants.nice.fr\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/etudiants.nice.fr\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/etudiants.nice.fr\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"ed84590613","atomicFormsSendForm":"53297e6c2f"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":158,"title":"STOCKFISH%20-%20Le%20portail%20des%20%C3%A9tudiants","excerpt":"","featuredImage":false}};
-//# sourceURL=elementor-frontend-js-before
-</script>
-<script id="elementor-frontend-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.4"></script>
-<script id="smartmenus-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1"></script>
-<script id="imagesloaded-js" src="https://etudiants.nice.fr/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
-<script id="swiper-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5"></script>
-<script id="bdt-uikit-js-extra">
-var element_pack_ajax_login_config = {"ajaxurl":"https://etudiants.nice.fr/wp-admin/admin-ajax.php","language":"fr","loadingmessage":"Sending user info, please wait...","unknownerror":"Unknown error, make sure access is correct!"};
-var ElementPackConfig = {"ajaxurl":"https://etudiants.nice.fr/wp-admin/admin-ajax.php","nonce":"e5d5e6e4b7","data_table":{"language":{"lengthMenu":"Show _MENU_ Entries","info":"Showing _START_ to _END_ of _TOTAL_ entries","search":"Search :","paginate":{"previous":"Previous","next":"Next"}}},"contact_form":{"sending_msg":"Sending message please wait...","captcha_nd":"Invisible captcha not defined!","captcha_nr":"Could not get invisible captcha response!"},"mailchimp":{"subscribing":"Subscribing you please wait..."},"search":{"more_result":"More Results","search_result":"SEARCH RESULT","not_found":"not found"},"words_limit":{"read_more":"[read more]","read_less":"[read less]"},"elements_data":{"sections":[],"columns":[],"widgets":[]}};
-//# sourceURL=bdt-uikit-js-extra
-</script>
-<script id="bdt-uikit-js" src="https://etudiants.nice.fr/wp-content/plugins/bdthemes-element-pack-lite/assets/js/bdt-uikit.min.js?ver=3.21.7"></script>
-<script id="element-pack-helper-js" src="https://etudiants.nice.fr/wp-content/plugins/bdthemes-element-pack-lite/assets/js/common/helper.min.js?ver=8.8.4"></script>
-<script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"0","banner_version":"118","version":"7.5.5","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"1","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://etudiants.nice.fr/wp-json/complianz/v1/","locale":"lang=fr&locale=fr_FR","set_cookies_on_root":"0","cookie_domain":"","current_policy_id":"55","cookie_path":"/","categories":{"statistics":"statistiques","marketing":"marketing"},"tcf_active":"","placeholdertext":"Cliquez pour accepter les cookies {category} et activer ce contenu","css_file":"https://etudiants.nice.fr/wp-content/uploads/complianz/css/banner-{banner_id}-{type}.css?v=118","page_links":{"eu":{"cookie-statement":{"title":"Politique de cookies","url":"https://etudiants.nice.fr/politique-de-cookies/"},"privacy-statement":{"title":"Donn\u00e9es personnelles","url":"https://etudiants.nice.fr/donnees-personnelles/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Cliquez pour accepter les cookies {category} et activer ce contenu","iapi_nav":"fallback"};
-//# sourceURL=cmplz-cookiebanner-js-extra
-</script>
-<script defer id="cmplz-cookiebanner-js" src="https://etudiants.nice.fr/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1789026001"></script>
-<script id="cmplz-cookiebanner-js-after">
-	
-		if ('undefined' != typeof window.jQuery) {
-			jQuery(document).ready(function ($) {
-				$(document).on('elementor/popup/show', () => {
-					let rev_cats = cmplz_categories.reverse();
-					for (let key in rev_cats) {
-						if (rev_cats.hasOwnProperty(key)) {
-							let category = cmplz_categories[key];
-							if (cmplz_has_consent(category)) {
-								document.querySelectorAll('[data-category="' + category + '"]').forEach(obj => {
-									cmplz_remove_placeholder(obj);
-								});
-							}
-						}
-					}
+User-agent: CitibotSiteCrawler
+Disallow: /
 
-					let services = cmplz_get_services_on_page();
-					for (let key in services) {
-						if (services.hasOwnProperty(key)) {
-							let service = services[key].service;
-							let category = services[key].category;
-							if (cmplz_has_service_consent(service, category)) {
-								document.querySelectorAll('[data-service="' + service + '"]').forEach(obj => {
-									cmplz_remove_placeholder(obj);
-								});
-							}
-						}
-					}
-				});
-			});
-		}
-	
-	
-		
-			document.addEventListener("cmplz_enable_category", function(consentData) {
-				var category = consentData.detail.category;
-				var services = consentData.detail.services;
-				var blockedContentContainers = [];
-				let selectorVideo = '.cmplz-elementor-widget-video-playlist[data-category="'+category+'"],.elementor-widget-video[data-category="'+category+'"]';
-				let selectorGeneric = '[data-cmplz-elementor-href][data-category="'+category+'"]';
-				for (var skey in services) {
-					if (services.hasOwnProperty(skey)) {
-						let service = skey;
-						selectorVideo +=',.cmplz-elementor-widget-video-playlist[data-service="'+service+'"],.elementor-widget-video[data-service="'+service+'"]';
-						selectorGeneric +=',[data-cmplz-elementor-href][data-service="'+service+'"]';
-					}
-				}
-				document.querySelectorAll(selectorVideo).forEach(obj => {
-					let elementService = obj.getAttribute('data-service');
-					if ( cmplz_is_service_denied(elementService) ) {
-						return;
-					}
-					if (obj.classList.contains('cmplz-elementor-activated')) return;
-					obj.classList.add('cmplz-elementor-activated');
+# END Cloudflare Managed Content
 
-					if ( obj.hasAttribute('data-cmplz_elementor_widget_type') ){
-						let attr = obj.getAttribute('data-cmplz_elementor_widget_type');
-						obj.classList.removeAttribute('data-cmplz_elementor_widget_type');
-						obj.classList.setAttribute('data-widget_type', attr);
-					}
-					if (obj.classList.contains('cmplz-elementor-widget-video-playlist')) {
-						obj.classList.remove('cmplz-elementor-widget-video-playlist');
-						obj.classList.add('elementor-widget-video-playlist');
-					}
-					obj.setAttribute('data-settings', obj.getAttribute('data-cmplz-elementor-settings'));
-					blockedContentContainers.push(obj);
-				});
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Disallow: /forgot_password
 
-				document.querySelectorAll(selectorGeneric).forEach(obj => {
-					let elementService = obj.getAttribute('data-service');
-					if ( cmplz_is_service_denied(elementService) ) {
-						return;
-					}
-					if (obj.classList.contains('cmplz-elementor-activated')) return;
+Disallow: /*/trackers
+Disallow: /*/mixtape
 
-					if (obj.classList.contains('cmplz-fb-video')) {
-						obj.classList.remove('cmplz-fb-video');
-						obj.classList.add('fb-video');
-					}
+Disallow: /fan/*
 
-					obj.classList.add('cmplz-elementor-activated');
-					obj.setAttribute('data-href', obj.getAttribute('data-cmplz-elementor-href'));
-					blockedContentContainers.push(obj.closest('.elementor-widget'));
-				});
+Disallow: /event/*/who_went
+Disallow: /event/*/whos_interested
+Disallow: /event/*/seller_frame
+Disallow: /*/rss
+Disallow: /*/listen
 
-				/**
-				 * Trigger the widgets in Elementor
-				 */
-				for (var key in blockedContentContainers) {
-					if (blockedContentContainers.hasOwnProperty(key) && blockedContentContainers[key] !== undefined) {
-						let blockedContentContainer = blockedContentContainers[key];
-						if (elementorFrontend.elementsHandler) {
-							elementorFrontend.elementsHandler.runReadyTrigger(blockedContentContainer)
-						}
-						var cssIndex = blockedContentContainer.getAttribute('data-placeholder_class_index');
-						blockedContentContainer.classList.remove('cmplz-blocked-content-container');
-						blockedContentContainer.classList.remove('cmplz-placeholder-' + cssIndex);
-					}
-				}
+Disallow: /*/facebookapp
+Disallow: /*/opengraph
+Disallow: /track/*
+Disallow: /sweepstakes/*
+Disallow: /androidapp
+Disallow: /iphone
+Disallow: /iphoneapp
+Disallow: /signup
+Disallow: /login
 
-			});
-		
-		
-//# sourceURL=cmplz-cookiebanner-js-after
-</script>
-<script id="pa-dis-conditions-js" src="https://etudiants.nice.fr/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-dis-conditions.min.js?ver=4.11.106"></script>
-<script id="gt_widget_script_13586474-js-before">
-window.gtranslateSettings = /* document.write */ window.gtranslateSettings || {};window.gtranslateSettings['13586474'] = {"default_language":"fr","languages":["fr","en","es"],"url_structure":"none","flag_style":"3d","flag_size":24,"wrapper_selector":"#gt-wrapper-13586474","alt_flags":[],"horizontal_position":"inline","flags_location":"\/wp-content\/plugins\/gtranslate\/flags\/"};
-//# sourceURL=gt_widget_script_13586474-js-before
-</script><script src="https://etudiants.nice.fr/wp-content/plugins/gtranslate/js/flags.js?ver=5.0.1" data-no-optimize="1" data-no-minify="1" data-gt-orig-url="/stockfish/" data-gt-orig-domain="etudiants.nice.fr" data-gt-widget-id="13586474" defer></script><script id="gt_widget_script_88777989-js-before">
-window.gtranslateSettings = /* document.write */ window.gtranslateSettings || {};window.gtranslateSettings['88777989'] = {"default_language":"fr","languages":["fr","en","es"],"url_structure":"none","flag_style":"3d","flag_size":24,"wrapper_selector":"#gt-wrapper-88777989","alt_flags":[],"horizontal_position":"inline","flags_location":"\/wp-content\/plugins\/gtranslate\/flags\/"};
-//# sourceURL=gt_widget_script_88777989-js-before
-</script><script src="https://etudiants.nice.fr/wp-content/plugins/gtranslate/js/flags.js?ver=5.0.1" data-no-optimize="1" data-no-minify="1" data-gt-orig-url="/stockfish/" data-gt-orig-domain="etudiants.nice.fr" data-gt-widget-id="88777989" defer></script><script id="elementor-pro-webpack-runtime-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.3"></script>
-<script id="wp-hooks-js" src="https://etudiants.nice.fr/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
-<script id="wp-i18n-js" src="https://etudiants.nice.fr/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
-<script id="wp-i18n-js-after">
-wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
-//# sourceURL=wp-i18n-js-after
-</script>
-<script id="elementor-pro-frontend-js-before">
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/etudiants.nice.fr\/wp-admin\/admin-ajax.php","nonce":"aa358b36b9","urls":{"assets":"https:\/\/etudiants.nice.fr\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/etudiants.nice.fr\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"fr_FR","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/etudiants.nice.fr\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
-//# sourceURL=elementor-pro-frontend-js-before
-</script>
-<script id="elementor-pro-frontend-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.3"></script>
-<script id="pro-elements-handlers-js" src="https://etudiants.nice.fr/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.3"></script>
-<!-- Statistics script Complianz GDPR/CCPA -->
-						<script 							data-category="functional">var _paq = window._paq || [];
-_paq.push(['trackPageView']);
-_paq.push(['enableLinkTracking']);
-_paq.push(['requireCookieConsent']);
+Disallow: /facebook/*
+Disallow: /users/*
+Disallow: /event/new
 
-(function() {
-	var u="https://matomo.nicecotedazur.org/";
-	_paq.push(['setTrackerUrl', u+'matomo.php']);
-	_paq.push(['setSiteId', '58']);
-	_paq.push(['setSecureCookie', window.location.protocol === "https:" ]);
-	var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-	g.type='text/javascript'; g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-})();
+Disallow: /notifications/*
+Disallow: /n/*
+Disallow: /unsubscribe/*
 
-document.addEventListener("cmplz_fire_categories", function (e) {
-	var consentedCategories = e.detail.categories;
-	if (!cmplz_in_array( 'statistics', consentedCategories )) {
-		_paq.push(['forgetCookieConsentGiven']);
-	} else {
-		_paq.push(['rememberCookieConsentGiven']);
-	}
-});
+Disallow: /t/
+Disallow: /*/t/
+Disallow: /l/
+Disallow: /*/l/
+Disallow: /bt/
 
-</script>
-							
-</body>
-</html>
+Disallow: /w/
+Disallow: /*/w/
+Disallow: */choose-dates/
 
-<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1798040989 -->
+Disallow: /opt-out
+Disallow: /oauth/facebook
+
+Disallow: /z/
+Disallow: /*/z/
+
+Disallow: /a/*?*noindex=1
+
+Disallow: /gate/
+
+Disallow: /*mraid.js
+Disallow: /privacy_request/
+
+User-agent: ApifyWebsiteContentCrawler
+Disallow: /
+
+# AI training crawlers (Cloudflare policy: Training = Disallow)
+User-agent: ClaudeBot
+User-agent: GPTBot
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Google-CloudVertexBot
+User-agent: TikTokSpider
+User-agent: PetalBot
+User-agent: Timpibot
+User-agent: NovellumAI
+User-agent: ProRataInc
+User-agent: Factset_spyderbot
+Disallow: /
+
+# Other crawlers blocked in Cloudflare AI Crawl Control > Security
+User-agent: Claude-User
+User-agent: Google-NotebookLM
+User-agent: ShapBot
+User-agent: Baiduspider
+User-agent: ToutiaoSpider
+User-agent: SeekportBot
+User-agent: Dataprovider
+User-agent: CoveoBot
+User-agent: YouBot
+User-agent: Arquivo-web-crawler
+Disallow: /
+
+Sitemap: https://www.bandsintown.com/sitemap/sitemap.xml.gz

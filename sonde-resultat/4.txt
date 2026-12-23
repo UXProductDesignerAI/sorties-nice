@@ -1,365 +1,158 @@
-<!doctype html>
-<html class="no-js" lang="en">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                                        
-        <title>Palais Nikaia - Nice | Palais Nikaia - Nice</title>
-    <meta name="description" content="Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice."/>
-        <meta property="og:locale" content="en" />
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content="Palais Nikaia - Nice | Palais Nikaia - Nice" />
-        <meta property="og:description" content="Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice." />
-        <meta property="og:url" content="https://www.nikaia.fr/mentions-legales/" />
-        <meta property="og:site_name" content="Palais Nikaia - Nice" />
-        <meta name="robots" content="index, follow" />
-        <!-- This site is being optimized with the Bob Bolt SEO Premium Extension™ v1.1.0 Platinum Edition Pro. -->
+  <meta charset="UTF-8">
+  <title>Mentions légales – Scènes du Sud</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mentions légales du site Scènes du Sud, agenda culturel et agrégateur de spectacles en région Provence-Alpes-Côte d'Azur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:      #131313;
+      --bg2:     #1c1c1c;
+      --orange:  #FF5722;
+      --text:    #E5E2E1;
+      --muted:   #9a9490;
+      --border:  rgba(255,255,255,.08);
+      --font-h:  'Space Grotesk', sans-serif;
+      --font-b:  'Manrope', sans-serif;
+      --r:       10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-b); font-size: .95rem; line-height: 1.7; }
 
-    
-    <link rel=icon href="/theme/nikaia/images/favicon.png" sizes="32x32" type="image/png">
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--bg); border-bottom: 1px solid var(--border);
+      padding: .75rem 1.5rem; display: flex; align-items: center; gap: 1rem;
+    }
+    .brand { font-family: var(--font-h); font-weight: 700; font-size: 1rem; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+    .brand::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
+    .nav-back { font-size: .8rem; color: var(--muted); text-decoration: none; margin-left: auto; }
+    .nav-back:hover { color: var(--text); }
 
-    
-    <link href="https://fonts.googleapis.com/css?family=Hind:400,700|Roboto:400,400i,700" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/motion-ui@1.2.3/dist/motion-ui.min.css" />
-    <link rel="stylesheet" href="/theme/nikaia/css/app.css?v=2026">
-	
-	<!-- Matomo -->
-	<script>
-	  var _paq = window._paq = window._paq || [];
-	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-	  _paq.push(["disableCookies"]);
-	  _paq.push(['trackPageView']);
-	  _paq.push(['enableLinkTracking']);
-	  (function() {
-		var u="https://stats.nice.fr/";
-		_paq.push(['setTrackerUrl', u+'matomo.php']);
-		_paq.push(['setSiteId', '47']);
-		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-		g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-	  })();
-	</script>
-	<!-- End Matomo Code -->
+    .hero { padding: 4rem 1.5rem 2rem; max-width: 720px; margin: 0 auto; }
+    .hero h1 { font-family: var(--font-h); font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.1; margin-bottom: .75rem; }
+    .hero p { color: var(--muted); }
 
-	<meta name="generator" content="Bolt">
+    .content { max-width: 720px; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; display: flex; flex-direction: column; gap: 1px; background: var(--border); border-radius: var(--r); overflow: hidden; border: 1px solid var(--border); }
+    .section { background: var(--bg2); padding: 1.5rem 1.75rem; }
+    .section h2 { font-family: var(--font-h); font-size: .78rem; font-weight: 600; color: var(--orange); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .6rem; }
+    .section p { color: var(--muted); margin-bottom: .5rem; }
+    .section p:last-child { margin-bottom: 0; }
+    .section p strong { color: var(--text); }
+    .section a { color: var(--orange); }
+  </style>
+
+<!-- Consentement par defaut : AVANT toute balise Google (l'ordre compte).
+     Cette page n'affiche aucune annonce ; la balise n'est la que pour fournir
+     l'API googlefc, sans laquelle le lien « rouvrir la fenetre de
+     consentement » plus bas ne pourrait pas fonctionner. Retirer la balise
+     casserait le droit de retirer son consentement. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500,
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+  });
+  window.googlefc = window.googlefc || {};
+  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push({
+    'CONSENT_API_READY': function () {
+      var lien = document.getElementById('lien-consentement');
+      var repli = document.getElementById('repli-consentement');
+      if (lien) { lien.style.display = 'inline'; }
+      if (repli) { repli.style.display = 'none'; }
+    }
+  });
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1877805682927343" crossorigin="anonymous"></script>
 </head>
-
 <body>
 
-<header>
+  <nav>
+    <a href="/" class="brand">Scènes du Sud</a>
+    <a href="/" class="nav-back">← Retour à l'accueil</a>
+  </nav>
 
-    <nav class="menu-accessibilite" aria-label="Liens d'accès rapide">
-        <ul class="acces-rapide">
-            <li><a href="#zone-contenu">Aller au contenu</a></li>
-            <li><a href="#menu">Aller au menu</a></li>
-            <li><a href="#focus" class="show-searchform">Aller à la recherche</a></li>
-        </ul>
-    </nav>
+  <div class="hero">
+    <h1>Mentions légales</h1>
+    <p>Informations légales relatives au site scenesdusud.fr</p>
+  </div>
 
+  <div class="content">
 
-    <div class="grid-container border-b">
-
-    <div class="accesdirect grid-x align-center-middle">
-
-
-        <div class="cell small-12 show-for-small-only border-b pb05">
-
-            <div class="logo">
-                <a href="/">
-                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-6 medium-4">
-
-            <ul class="contact-list">
-                <li title="Téléphone"><i class="fa-solid fa-square-phone"></i><span class="show-for-sr">Téléphone</span> <span class="smaller">+33(0)4 89 98 29 99</span></li>
-                                <li title="Courriel"><i class="fa-solid fa-envelope"></i></i><span class="show-for-sr">Courriel</span> <span class="smaller">info@nikaia.fr</span></li>
-            </ul>
-
-        </div>
-
-        <div class="cell medium-4 show-for-medium">
-
-            <div class="logo">
-                <a href="/">
-                    <img src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-6 medium-4">
-
-            <div class="grid-x align-right align-middle">
-
-                <div class="cell small-12 medium-6">
-
-                    <ul class="picto-list">
-                        <li>
-                            <a href="/page/acces" title="Venir au Palais Nikaïa">
-                                <i class="fa-solid fa-location-dot fa-xl"></i><span class="show-for-sr">Venir au Palais Nikaïa</span>
-                            </a>
-                        </li>
-                        <li>
-                            <button class="show-searchform"><i class="fa-solid fa-magnifying-glass fa-xl"></i><span class="show-for-sr">Rechercher</span></button>
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="cell small-12 medium-6">
-
-                    <ul class="picto-list">
-                        <li>
-                            <a target="_blank" href="https://www.facebook.com/palaisnikaia/" title="Nous suivre sur facebook (nouvel onglet)">
-                                <i class="fa-brands fa-square-facebook fa-xl"></i><span class="show-for-sr">Nous suivre sur facebook</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a target="_blank" href="https://x.com/palaisnikaia" title="Nous suivre sur twitter (nouvel onglet)">
-                                <i class="fa-brands fa-square-x-twitter fa-xl"></i><span class="show-for-sr">Nous suivre sur X</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a target="_blank" href="https://www.instagram.com/palaisnikaia/" title="Nous suivre sur Instagram (nouvel onglet)">
-                                <i class="fa-brands fa-square-instagram fa-xl"></i><span class="show-for-sr">Nous suivre sur Instagram</span>
-                            </a>
-                        </li>
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <div class="section">
+      <h2>Éditeur du site</h2>
+      <p><strong>EI Guillaume Lambert</strong><br>
+      SIRET : 944 728 104 00018<br>
+      Trans-en-Provence (83), France</p>
+      <p>Contact : <a href="/cdn-cgi/l/email-protection#f4979b9a80959780b48797919a91879081878190da9286"><span class="__cf_email__" data-cfemail="d7b4b8b9a3b6b4a397a4b4b2b9b2a4b3a2a4a2b3f9b1a5">[email&#160;protected]</span></a></p>
     </div>
 
-</div>
-
-
-<form id="searchform" class="searchclass" method="get" action="/search" enctype="text/plain">
-
-    <div class="grid-container border-b">
-
-        <div class="grid-x align-center">
-
-            <div class="cell small-12 medium-6 large-4">
-
-                <div class="input-group">
-
-                    <label for="focus" class="show-for-sr">Votre recherche</label>
-                    <input id="focus" class="input-group-field" type="search" value="" placeholder="Recherche …" name="search">
-                    <div class="input-group-button">
-                        <input type="submit" class="button" value="Rechercher">
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <div class="section">
+      <h2>Hébergement</h2>
+      <p><strong>o2switch</strong> — SAS au capital de 100 000 €<br>
+      RCS Clermont-Ferrand 510 909 807<br>
+      222 Boulevard Gustave Flaubert, 63000 Clermont-Ferrand<br>
+      <a href="https://www.o2switch.fr" target="_blank" rel="noopener">www.o2switch.fr</a></p>
     </div>
 
-</form>
-
-<div class="title-bar" data-responsive-toggle="main-menu" data-hide-for="medium">
-    <button class="menu-icon" type="button" data-toggle="example-menu"></button>
-    <div class="title-bar-title">Menu</div>
-</div>
-
-<div data-sticky-container>
-
-    <nav id="main-menu" data-sticky data-options="marginTop:0;" data-anchor="ancre-menu">
-
-        
-    
-
-<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
-    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
-                    <li class="index-1 first
-    "><a href="/programmation" title="" class="" >Programmation</a></li>
-                        <li class="index-2
-    "><a href="/actualites" title="" class="" >Actualités</a></li>
-                        <li class="index-3 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
-    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
-    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
-    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
-    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
-    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
-    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
-                        <li class="index-4 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
-    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
-                        <li class="index-5 last
-    "><a href="/page/contact" title="" class="" >Contact</a></li>
-    </ul>
-        
-    </nav>
-
-</div>
-
-
-
-</header>
-
-<div id="ancre-menu" class="container">
-
-
-
-    <!--[if lt IE 10]>
-    <div class="callout alert">
-        <p class="browsehappy text-center">
-            Vous utilisez une <strong>version obsolète</strong> de votre navigateur.<br>
-            Merci de <a href="http://browsehappy.com/?locale=fr_FR">mettre à jour votre navigateur</a> pour améliorer votre expérience de navigation et votre sécurité sur Internet.
-        </p>
-    </div>
-    <![endif]-->
-
-    
-        
-
-    <main id="zone-contenu">
-
-        
-    <div class="row titre-pages">
-
-        <div class="column small-12 bg-secondary">
-
-            <h1>Erreur 404 - Page non trouvée !</h1>
-
-        </div>
-
+    <div class="section">
+      <h2>Nature du site</h2>
+      <p>Scènes du Sud est un site d'agrégation d'événements culturels et de spectacles vivants en région PACA. Les informations publiées proviennent de sources publiques, institutionnelles, associatives ou de contributions manuelles.</p>
+      <p>Malgré le soin apporté à la collecte, Scènes du Sud ne peut garantir l'exactitude ou l'exhaustivité des informations. Les utilisateurs sont invités à vérifier les détails directement auprès des organisateurs.</p>
+      <p>Certains liens de billetterie présents sur le site sont des liens affiliés : Scènes du Sud peut percevoir une commission sur les réservations effectuées via ces liens, sans surcoût pour l'utilisateur.</p>
     </div>
 
-    <div class="row page-simple mt1">
-
-        <div class="column small-12">
-
-            <div class="textholder">
-
-                <p class="lead text-center">Cette page n'existe pas, ou a été renommée ou supprimée...<br> Retrouvez votre chemin grâce au menu :</p>
-
-                <div class="navbar mt1">
-
-                    <div class="columns small-12 medium-6">
-
-                        
-    
-
-<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
-    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
-                    <li class="index-1 first
-    "><a href="/programmation" title="" class="" >Programmation</a></li>
-                        <li class="index-2
-    "><a href="/actualites" title="" class="" >Actualités</a></li>
-                        <li class="index-3 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
-    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
-    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
-    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
-    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
-    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
-    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
-                        <li class="index-4 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
-    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
-                        <li class="index-5 last
-    "><a href="/page/contact" title="" class="" >Contact</a></li>
-    </ul>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <div class="section">
+      <h2>Propriété intellectuelle</h2>
+      <p>La structure, les textes originaux, le logo, le code et la mise en page sont la propriété exclusive de Scènes du Sud.</p>
+      <p>Les visuels, affiches et contenus descriptifs des événements restent la propriété de leurs ayants droit respectifs.</p>
     </div>
 
-
-    </main>
-
-        
-
-    
-    <!-- Footer -->
-
-<footer>
-
-    <div class="grid-container">
-
-        <div class="grid-x align-middle">
-
-            <div class="cell small-12 mt1 text-center">
-                
-
-
-
-<ul class="menu ">
-                    <li class="index-1 first"><a href="/page/mentions-legales" title='' class=''>Mentions légales</a></li>
-                        <li class="index-2"><a href="/page/reglement-interieur" title='' class=''>Règlement interieur</a></li>
-                        <li class="index-3"><a href="/page/contact" title='' class=''>Contact</a></li>
-                        <li class="index-4 last"><a href="/page/professionnels" title='' class=''>Professionnels</a></li>
-    </ul>
-
-
-            </div>
-
-
-
-            <div class="cell small-12 medium-6 mt1">
-                <p class="text-center">
-                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </p>
-
-
-                
-
-                
-            </div>
-
-            <div class="cell small-12 medium-6 mt1">
-
-                <p class="text-center">
-                    <img class="logo-footer" src="/theme/nikaia/images/logo-ville-de-nice-blanc.png" alt="Logo de la ville de Nice"><br>
-                </p>
-
-            </div>
-
-
-        </div>
-
+    <div class="section">
+      <h2>Responsabilité</h2>
+      <p>Scènes du Sud agit en qualité d'agrégateur d'informations culturelles. Il ne saurait être tenu responsable des modifications, annulations, erreurs ou indisponibilités relatives aux événements listés.</p>
     </div>
 
-    <div class="ptb bg-light">
-
-        <p class="text-center mb0">
-            &copy; 2026 Ville de Nice
-        </p>
-
+    <div class="section">
+      <h2>Données personnelles</h2>
+      <p>Les données transmises via un formulaire sont utilisées uniquement pour répondre aux demandes et ne sont ni cédées ni revendues.</p>
+      <p>En revanche, si vous y consentez, les régies publicitaires citées plus bas peuvent traiter des données vous concernant à des fins de personnalisation des annonces. Sans votre consentement, aucun cookie publicitaire n'est déposé et aucune donnée n'est transmise à ces partenaires.</p>
+      <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant.</p>
     </div>
 
+    <div class="section">
+      <h2>Cookies, mesure d'audience et publicité</h2>
+      <p><strong>Rien n'est déposé avant votre choix.</strong> À votre première visite, une fenêtre vous demande si vous acceptez les cookies de mesure d'audience et de publicité. Tant que vous n'avez pas répondu, aucun de ces cookies n'est déposé et aucune annonce personnalisée n'est diffusée. Refuser est aussi simple qu'accepter, dès le premier écran.</p>
 
-</footer>
+      <p><strong>Mesure d'audience — Google Analytics (GA4).</strong> Si vous l'acceptez, cet outil dépose des cookies et transmet à Google des données relatives à votre navigation : pages consultées, durée de visite, provenance, type d'appareil et de navigateur, données de localisation approximative. Google traite ces données en tant que sous-traitant et peut les recouper avec ses propres services. Elles nous servent uniquement à comprendre quelles pages sont consultées, afin d'améliorer le site. Si vous refusez, Google Analytics n'écrit aucun cookie ; seules des mesures agrégées, qui ne permettent pas de vous identifier, continuent d'être estimées. Voir les <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="nofollow noopener">règles de Google sur l'utilisation des données</a>.</p>
 
-</div>
+      <p><strong>Publicité — Google AdSense.</strong> Certaines pages affichent des annonces fournies par Google AdSense. Si vous l'acceptez, Google et ses partenaires publicitaires déposent des cookies afin de sélectionner et mesurer les annonces, éventuellement en fonction de vos centres d'intérêt. Le recueil de ce consentement s'appuie sur le cadre de transparence et de consentement de l'IAB (TCF), et la liste complète des partenaires concernés vous est présentée dans la fenêtre de consentement. Si vous refusez, aucune annonce personnalisée ne vous est présentée.</p>
 
-<script src="/theme/nikaia/js/modernizr.custom.js"></script>
-<script src="/theme/nikaia/js/jquery.min.js"></script>
-<script src="/theme/nikaia/js/foundation.js"></script>
-<script src="/theme/nikaia/js/app.js"></script>
+      <p><strong>Changer d'avis à tout moment.</strong> Votre décision est conservée sur votre navigateur et peut être modifiée quand vous le souhaitez :
+      <a href="javascript:window.googlefc.showRevocationMessage();" id="lien-consentement" style="display:none">rouvrir la fenêtre de consentement</a><span id="repli-consentement">la fenêtre de consentement se rouvre si vous supprimez les cookies de ce site dans votre navigateur</span>.
+      Vous pouvez aussi supprimer les cookies dans les paramètres de votre navigateur, ou installer le <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="nofollow noopener">module de désactivation de Google Analytics</a>.</p>
 
-</body>
+      <p><strong>Billetterie affiliée.</strong> Les liens de billetterie affiliés peuvent déposer un cookie lors d'un clic, afin d'attribuer la réservation au site. Ce cookie ne sert qu'à cette attribution et ne permet aucun profilage publicitaire.</p>
+
+      <p><strong>Conservation.</strong> Les cookies déposés par ces outils ont une durée de vie limitée, au maximum treize mois, et ne sont pas renouvelés automatiquement sans une nouvelle visite.</p>
+    </div>
+
+    <div class="section">
+      <h2>Droit applicable</h2>
+      <p>Le présent site est soumis au droit français. En cas de litige, les tribunaux français seront seuls compétents.</p>
+    </div>
+
+  </div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e91e6c2ecc8f77',t:'MTc5ODA0NzI4NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e91e6c2ecc8f77',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>

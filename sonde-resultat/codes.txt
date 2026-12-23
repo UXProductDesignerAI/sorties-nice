@@ -1,7 +1,8 @@
-1 http://opendata.nicecotedazur.org/data/storage/f/2026-12-16T06:00:42.760Z/events-public.json 200 3657592 application/json https://opendata.nicecotedazur.org/data/storage/f/2026-12-16T06:00:42.760Z/events-public.json
-2 http://opendata.nicecotedazur.org/data/api/3/action/package_search?q=evenements&rows=20 200 26546 application/json;charset=utf-8 https://opendata.nicecotedazur.org/data/api/3/action/package_search?q=evenements&rows=20
-3 https://www.nikaia.fr/programmation/ 200 40258 text/html; charset=UTF-8 https://www.nikaia.fr/programmation
-4 https://www.nikaia.fr/mentions-legales/ 404 14325 text/html; charset=UTF-8 https://www.nikaia.fr/mentions-legales/
-5 https://tnn.fr/robots.txt 200 52 text/plain https://www.tnn.fr/robots.txt
-6 https://etudiants.nice.fr/stockfish/ 200 145328 text/html; charset=UTF-8 https://etudiants.nice.fr/stockfish/
-7 https://www.nice.fr/lieux/theatre-lino-ventura/ 200 203043 text/html; charset=UTF-8 https://www.nice.fr/lieux/theatre-lino-ventura/
+1 https://www.data.gouv.fr/api/1/datasets/?q=datatourisme&page_size=10 200 138459 application/json https://www.data.gouv.fr/api/1/datasets/?q=datatourisme&page_size=10
+2 https://scenesdusud.fr/robots.txt 200 3038 text/plain; charset=utf-8 https://scenesdusud.fr/robots.txt
+3 https://scenesdusud.fr/salle/altherax-music-nice 200 37625 text/html https://scenesdusud.fr/salle/altherax-music-nice
+4 https://scenesdusud.fr/mentions-legales 200 11799 text/html https://scenesdusud.fr/mentions-legales
+5 https://www.jds.fr/robots.txt 200 63 text/plain;charset=UTF-8 https://www.jds.fr/robots.txt
+6 https://www.bandsintown.com/robots.txt 200 4500 text/plain; charset=utf-8 https://www.bandsintown.com/robots.txt
+7 https://www.nikaia.fr/programmation?&page_programmation=7 200 34581 text/html; charset=UTF-8 https://www.nikaia.fr/programmation?&page_programmation=7
+8 https://www.nikaia.fr/programmation?page_programmation=2 200 41649 text/html; charset=UTF-8 https://www.nikaia.fr/programmation?page_programmation=2

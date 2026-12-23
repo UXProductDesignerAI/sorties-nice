@@ -1,1086 +1,1020 @@
-<!doctype html>
-<html class="no-js" lang="fr-FR">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                                        
-        <title>Toute la programmation | Palais Nikaïa</title>
-    <meta name="description" content="Toute la programmation du palais Nikaïa, salle de spectacle grande capacité à Nice. Concert, spectacle, humour, comédie musicale, festival, sport, salon, foire et exposition.">
-    <meta property="og:locale" content="fr_FR">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Toute la programmation | Palais Nikaïa">
-    <meta property="og:description" content="Toute la programmation du palais Nikaïa, salle de spectacle grande capacité à Nice. Concert, spectacle, humour, comédie musicale, festival, sport, salon, foire et exposition.">
-    <meta property="og:url" content="https://www.nikaia.fr">
-    <meta property="og:site_name" content="Palais Nikaïa">
-    <meta property="og:image" content="https://www.nikaia.fr/files/nikaia-share-default.png">
-    <meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altherax Music, Nice — programme 2026 | Scènes du Sud</title>
+<meta name="description" content="Programme complet de Altherax Music à Nice (Alpes-Maritimes) : 2 spectacles à venir. Théâtre, concerts, humour — réservez en ligne.">
+<link rel="canonical" href="https://scenesdusud.fr/salle/altherax-music-nice">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <link rel=icon href="/theme/nikaia/images/favicon.png" sizes="32x32" type="image/png">
+<meta property="og:title" content="Altherax Music, Nice — programme 2026 | Scènes du Sud">
+<meta property="og:description" content="Programme complet de Altherax Music à Nice (Alpes-Maritimes) : 2 spectacles à venir. Théâtre, concerts, humour — réservez en ligne.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scenesdusud.fr/salle/altherax-music-nice">
+<meta property="og:site_name" content="Scènes du Sud">
+<meta property="og:locale" content="fr_FR">
+<meta name="geo.placename" content="Nice, PACA, France">
+<meta name="geo.region" content="FR-Alpes-Maritimes">
+<meta name="geo.position" content="43.702472;7.222019">
+<meta name="ICBM" content="43.702472, 7.222019">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://scenesdusud.fr"}, {"@type": "ListItem", "position": 2, "name": "Salles", "item": "https://scenesdusud.fr/salle"}, {"@type": "ListItem", "position": 3, "name": "Nice", "item": "https://scenesdusud.fr/agenda/nice"}, {"@type": "ListItem", "position": 4, "name": "Altherax Music", "item": "https://scenesdusud.fr/salle/altherax-music-nice"}]}</script>
+<meta name="robots" content="index,follow">
 
-    
-    <link href="https://fonts.googleapis.com/css?family=Hind:400,700|Roboto:400,400i,700" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/motion-ui@1.2.3/dist/motion-ui.min.css" />
-    <link rel="stylesheet" href="/theme/nikaia/css/app.css?v=2026">
-	
-	<!-- Matomo -->
-	<script>
-	  var _paq = window._paq = window._paq || [];
-	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-	  _paq.push(["disableCookies"]);
-	  _paq.push(['trackPageView']);
-	  _paq.push(['enableLinkTracking']);
-	  (function() {
-		var u="https://stats.nice.fr/";
-		_paq.push(['setTrackerUrl', u+'matomo.php']);
-		_paq.push(['setSiteId', '47']);
-		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-		g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-	  })();
-	</script>
-	<!-- End Matomo Code -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "PerformingArtsTheater", "name": "Altherax Music", "address": {"@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "Alpes-Maritimes", "addressCountry": "FR", "streetAddress": "105 Route de Canta Galet"}, "url": "https://scenesdusud.fr/salle/altherax-music-nice", "geo": {"@type": "GeoCoordinates", "latitude": 43.702472, "longitude": 7.222019}}
+</script>
+<!-- Consentement par defaut : AVANT toute balise Google (l'ordre compte) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500,
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+  });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XS94THN89R"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-XS94THN89R');
+</script>
+<!-- AdSense : sert les annonces et livre la banniere de consentement -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1877805682927343" crossorigin="anonymous"></script><style>
+.bloc-annonce{min-height:100px;margin:24px 0;display:flex;flex-direction:column;gap:6px}
+.bloc-annonce:has(ins[data-ad-status="unfilled"]){display:none}
+.bloc-annonce-mention{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#9a9490);opacity:.75}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-	<meta name="generator" content="Bolt">
-	<link rel="canonical" href="https://www.nikaia.fr/programmation">
+<style>
+/* ============================================================
+   TOKENS
+============================================================ */
+:root {
+  --orange:        #E8633F;
+  --orange-dim:    rgba(232,99,63,.1);
+  --orange-glow:   rgba(232,99,63,.22);
+  --primary:       #E8633F;
+  --secondary:     #EE7A40;
+  --bg:            #131313;
+  --bg2:           #1c1b1b;
+  --bg3:           #201f1f;
+  --bg4:           #2a2a2a;
+  --border:        rgba(255,255,255,.07);
+  --border-orange: rgba(232,99,63,.2);
+  --text:          #E5E2E1;
+  --text-dim:      #9a9490;
+  --text-muted:    #847f7c;  /* 4.7:1 sur --bg #131313 — WCAG 2.1 AA (1.4.3), au lieu de 2.6:1 */
+  --font-head:     'Space Grotesk', sans-serif;
+  --font-body:     'Manrope', sans-serif;
+  --r:             10px;
+  --r-lg:          16px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { display: block; max-width: 100%; }
+
+/* ============================================================
+   NAV
+============================================================ */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  height: 64px;
+  background: rgba(19,19,19,.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  gap: 16px;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.logo-wrapper:hover { text-decoration: none; }
+
+.logo-circle {
+  width: 8px;
+  height: 8px;
+  background: var(--orange);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.header-search {
+  flex: 1;
+  max-width: 360px;
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 50px;
+  padding: 0 6px 0 14px;
+  gap: 8px;
+  transition: border-color .15s;
+}
+
+.header-search:focus-within {
+  border-color: var(--border-orange);
+}
+
+.header-search svg {
+  width: 14px;
+  height: 14px;
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+.header-search input {
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: .88rem;
+  color: var(--text);
+  padding: 9px 0;
+  width: 100%;
+  outline: none;
+}
+
+.header-search input::placeholder { color: var(--text-muted); }
+
+.header-search button {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 6px 16px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: .72rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity .15s;
+  flex-shrink: 0;
+}
+.header-search button:hover { opacity: .85; }
+
+/* ============================================================
+   GEO BUTTON (autour de moi) — mêmes classes que la home
+============================================================ */
+.geo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background .15s ease, transform .12s ease;
+  flex-shrink: 0;
+}
+.geo-btn:hover { transform: translateY(-1px); }
+.geo-btn:active { transform: translateY(0); }
+.geo-btn.loading { opacity: .85; pointer-events: none; }
+.geo-btn.loading .geo-ico { animation: geo-spin 1s linear infinite; }
+@keyframes geo-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.geo-ico { width: 20px; height: 20px; display: block; }
+.geo-ico .disc { fill: currentColor; opacity: 0; transition: opacity .15s ease; }
+
+/* Bouton recherche replié — masqué par défaut, visible seulement en dessous de 480px */
+.search-toggle-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  color: var(--text);
+  border-radius: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.search-toggle-btn svg { width: 18px; height: 18px; }
+
+/* ============================================================
+   BREADCRUMB
+============================================================ */
+.breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px 0;
+  margin-top: 64px;
+  font-size: .78rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+.breadcrumb a { color: var(--text-dim); }
+.breadcrumb a:hover { color: var(--orange); text-decoration: none; }
+.breadcrumb .sep { opacity: .4; }
+
+/* ============================================================
+   LAYOUT
+============================================================ */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 32px 80px;
+  /* Pas de compensation du header fixe ici : .breadcrumb (juste avant, dans
+     le flux) le fait déjà via son propre margin-top: 64px. Un padding-top
+     supplémentaire de 64px ici double la compensation et pousse le titre
+     ~200px sous le pli sur mobile. */
+}
+
+/* ============================================================
+   PAGE INTRO
+============================================================ */
+.page-intro {
+  padding: 40px 0 32px;
+  margin-bottom: 32px;
+}
+
+.page-intro-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--orange-dim);
+  border: 1px solid var(--border-orange);
+  color: var(--orange);
+  font-family: var(--font-head);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+}
+
+.page-intro h1 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -.04em;
+  line-height: .95;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.page-intro h1 .accent { color: var(--orange); }
+
+.page-intro p {
+  font-size: .95rem;
+  color: var(--text-dim);
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+.page-intro p + p { margin-top: 6px; }
+
+.page-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.stat-chip {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 10px 18px;
+  border-left: 3px solid var(--orange);
+}
+
+.stat-chip strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.stat-chip span {
+  font-size: .75rem;
+  color: var(--text-muted);
+}
+
+.period-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.period-pill {
+  display: inline-block;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: var(--font-head);
+  font-size: .78rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 50px;
+  transition: all .15s;
+}
+.period-pill:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+  text-decoration: none;
+}
+.period-pill.active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+
+/* ============================================================
+   GRILLE EVENTS
+============================================================ */
+.weekend-suite {
+  width: fit-content;
+  margin: 1rem 0;
+  padding: .6rem 1rem;
+  color: var(--primary);
+  border: 1px solid currentColor;
+  border-radius: .6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.weekend-suite:hover { text-decoration: underline; }
+.weekend-suite:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 8px;
+}
+
+/* ============================================================
+   CARD
+============================================================ */
+.card {
+  background: var(--bg2);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform .2s, border-color .2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-orange);
+}
+
+.card a { display: block; text-decoration: none; color: inherit; }
+.card a:hover { text-decoration: none; }
+
+.card-img-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--bg3);
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.card:hover .card-img { transform: scale(1.06); }
+
+.card-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.7) 0%, rgba(0,0,0,.2) 40%, transparent 70%);
+  pointer-events: none;
+}
+
+.card-img-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #131313 0%, #2a0f06 100%);
+  position: relative;
+}
+
+.card-img-fallback::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 3px;
+  height: 40px;
+  background: var(--orange);
+}
+
+.card-img-fallback svg {
+  width: 52px;
+  height: 52px;
+  color: var(--orange);
+  opacity: .2;
+}
+
+.card-date-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  background: rgba(0,0,0,.75);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 8px;
+  padding: 5px 9px;
+  text-align: center;
+  line-height: 1;
+}
+
+.card-date-day {
+  font-family: var(--font-head);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  display: block;
+}
+
+.card-date-prefix {
+  font-size: .55rem;
+  font-weight: 600;
+  color: var(--text);
+  opacity: .85;
+  display: block;
+  margin-bottom: 2px;
+  letter-spacing: .02em;
+}
+
+.card-date-month {
+  font-size: .6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--orange);
+  display: block;
+  margin-top: 1px;
+}
+
+.card-category {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 2;
+  font-family: var(--font-head);
+  font-size: .6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: rgba(255,255,255,.7);
+}
+
+.card-price {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 2;
+  background: var(--orange);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: .7rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 50px;
+}
+
+.card-content {
+  padding: 12px 14px 16px;
+}
+
+.card-title {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  color: var(--text);
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color .15s;
+}
+
+.card:hover .card-title { color: var(--orange); }
+
+.card-place {
+  font-size: .78rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-serie {
+  font-size: .74rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: .85;
+}
+
+.card-salle-link {
+  display: block;
+  padding: 6px 14px 10px;
+  font-size: .74rem;
+  color: var(--orange);
+  text-decoration: none;
+  border-top: 1px solid var(--border);
+}
+
+.card-salle-link:hover {
+  text-decoration: underline;
+}
+
+.card-place svg {
+  width: 11px;
+  height: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.no-events {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+}
+.no-events p { margin-bottom: 8px; }
+.no-events a { color: var(--orange); }
+
+/* ============================================================
+   MAILLAGE INTERNE
+============================================================ */
+.internal-links {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.internal-links h3 {
+  font-family: var(--font-head);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 14px;
+}
+
+.links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.link-pill {
+  display: inline-block;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 7px 16px;
+  font-size: .82rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  transition: all .15s;
+}
+.link-pill:hover {
+  border-color: var(--border-orange);
+  color: var(--orange);
+  background: var(--orange-dim);
+  text-decoration: none;
+}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 32px;
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+
+.site-footer a { color: var(--text-dim); }
+.site-footer a:hover { color: var(--orange); text-decoration: none; }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  margin-bottom: 10px;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 768px) {
+  .site-header { padding: 0 20px; }
+  main { padding: 16px 20px 60px; }
+  .breadcrumb { padding: 12px 20px 0; }
+  .page-intro { padding: 28px 0 20px; }
+  .events-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
+  .page-intro h1 { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .events-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  /* Recherche repliée derrière une icône plutôt que masquée : reste accessible
+     en un tap au lieu de disparaître entièrement sur petit écran. */
+  .header-search { display: none; }
+  .search-toggle-btn { display: inline-flex; }
+  .site-header.search-open .header-search {
+    display: flex;
+    position: absolute;
+    top: 64px; left: 0; right: 0;
+    max-width: none;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    border-radius: 0;
+  }
+  .site-header.search-open .search-toggle-btn { display: none; }
+}
+
+/* ============================================================
+   NEWSLETTER BLOCK
+============================================================ */
+.newsletter-block {
+  margin: 8px 0;
+  padding: 24px 28px;
+  background: var(--bg2);
+  border: 1px solid var(--border-orange);
+  border-radius: var(--r-lg);
+  border-left: 3px solid var(--orange);
+}
+.newsletter-inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.newsletter-icon { font-size: 1.5rem; flex-shrink: 0; }
+.newsletter-copy { flex: 1; min-width: 160px; }
+.newsletter-title {
+  font-family: var(--font-head);
+  font-size: .92rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+.newsletter-title strong { color: var(--orange); }
+.newsletter-sub { font-size: .76rem; color: var(--text-muted); margin-top: 3px; }
+.newsletter-form-wrap { flex-shrink: 0; }
+.newsletter-row { display: flex; gap: 8px; align-items: center; }
+.newsletter-input {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-family: var(--font-body);
+  font-size: .86rem;
+  color: var(--text);
+  width: 210px;
+  outline: none;
+  transition: border-color .15s;
+}
+.newsletter-input:focus { border-color: var(--border-orange); }
+.newsletter-input::placeholder { color: var(--text-muted); }
+.newsletter-btn {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: .76rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity .15s;
+}
+.newsletter-btn:hover { opacity: .85; }
+.newsletter-btn:disabled { opacity: .5; cursor: default; }
+.newsletter-feedback { font-size: .76rem; margin-top: 6px; min-height: 1em; }
+.newsletter-feedback.success { color: #4caf79; }
+.newsletter-feedback.error   { color: #e05252; }
+@media (max-width: 600px) {
+  .newsletter-block { padding: 16px; }
+  .newsletter-input { width: 100%; }
+  .newsletter-row { flex-direction: column; align-items: stretch; }
+  .newsletter-btn { width: 100%; text-align: center; }
+}
+</style>
+
 </head>
-
 <body>
-
-<header>
-
-    <nav class="menu-accessibilite" aria-label="Liens d'accès rapide">
-        <ul class="acces-rapide">
-            <li><a href="#zone-contenu">Aller au contenu</a></li>
-            <li><a href="#menu">Aller au menu</a></li>
-            <li><a href="#focus" class="show-searchform">Aller à la recherche</a></li>
-        </ul>
-    </nav>
-
-
-    <div class="grid-container border-b">
-
-    <div class="accesdirect grid-x align-center-middle">
-
-
-        <div class="cell small-12 show-for-small-only border-b pb05">
-
-            <div class="logo">
-                <a href="/">
-                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-6 medium-4">
-
-            <ul class="contact-list">
-                <li title="Téléphone"><i class="fa-solid fa-square-phone"></i><span class="show-for-sr">Téléphone</span> <span class="smaller">+33(0)4 89 98 29 99</span></li>
-                                <li title="Courriel"><i class="fa-solid fa-envelope"></i></i><span class="show-for-sr">Courriel</span> <span class="smaller">info@nikaia.fr</span></li>
-            </ul>
-
-        </div>
-
-        <div class="cell medium-4 show-for-medium">
-
-            <div class="logo">
-                <a href="/">
-                    <img src="/theme/nikaia/images/logo_palais_nikaia_nice.png" title="Retour à l'accueil - Palais Nikaia - Nice" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-6 medium-4">
-
-            <div class="grid-x align-right align-middle">
-
-                <div class="cell small-12 medium-6">
-
-                    <ul class="picto-list">
-                        <li>
-                            <a href="/page/acces" title="Venir au Palais Nikaïa">
-                                <i class="fa-solid fa-location-dot fa-xl"></i><span class="show-for-sr">Venir au Palais Nikaïa</span>
-                            </a>
-                        </li>
-                        <li>
-                            <button class="show-searchform"><i class="fa-solid fa-magnifying-glass fa-xl"></i><span class="show-for-sr">Rechercher</span></button>
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="cell small-12 medium-6">
-
-                    <ul class="picto-list">
-                        <li>
-                            <a target="_blank" href="https://www.facebook.com/palaisnikaia/" title="Nous suivre sur facebook (nouvel onglet)">
-                                <i class="fa-brands fa-square-facebook fa-xl"></i><span class="show-for-sr">Nous suivre sur facebook</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a target="_blank" href="https://x.com/palaisnikaia" title="Nous suivre sur twitter (nouvel onglet)">
-                                <i class="fa-brands fa-square-x-twitter fa-xl"></i><span class="show-for-sr">Nous suivre sur X</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a target="_blank" href="https://www.instagram.com/palaisnikaia/" title="Nous suivre sur Instagram (nouvel onglet)">
-                                <i class="fa-brands fa-square-instagram fa-xl"></i><span class="show-for-sr">Nous suivre sur Instagram</span>
-                            </a>
-                        </li>
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<form id="searchform" class="searchclass" method="get" action="/search" enctype="text/plain">
-
-    <div class="grid-container border-b">
-
-        <div class="grid-x align-center">
-
-            <div class="cell small-12 medium-6 large-4">
-
-                <div class="input-group">
-
-                    <label for="focus" class="show-for-sr">Votre recherche</label>
-                    <input id="focus" class="input-group-field" type="search" value="" placeholder="Recherche …" name="search">
-                    <div class="input-group-button">
-                        <input type="submit" class="button" value="Rechercher">
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</form>
-
-<div class="title-bar" data-responsive-toggle="main-menu" data-hide-for="medium">
-    <button class="menu-icon" type="button" data-toggle="example-menu"></button>
-    <div class="title-bar-title">Menu</div>
-</div>
-
-<div data-sticky-container>
-
-    <nav id="main-menu" data-sticky data-options="marginTop:0;" data-anchor="ancre-menu">
-
-        
-    
-
-<ul class="vertical medium-horizontal menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a tabindex="0">Retour</a></li>'>
-    <li><a href="/"><i class="fa-solid fa-house fa-lg"></i><span class="show-for-sr">Accueil</span></a></li>
-                    <li class="index-1 first active
-    "><a href="/programmation" title="" class="" >Programmation</a></li>
-                        <li class="index-2
-    "><a href="/actualites" title="" class="" >Actualités</a></li>
-                        <li class="index-3 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Infos pratiques</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/acces" title="" class="" >Accès</a></li><li class="index-2
-    "><a href="/page/espaces-et-acces-pmr" title="" class="" >Espace et Accès PMR</a></li><li class="index-3
-    "><a href="/page/hebergement" title="" class="" >Hébergement</a></li><li class="index-4
-    "><a href="/page/ma-place-en-un-coup-d-oeil" title="" class="" >Ma place en un coup d&#039;œil</a></li><li class="index-5
-    "><a href="/page/objets-interdits" title="" class="" >Objets interdits</a></li><li class="index-6
-    "><a href="/page/lockers-connectes" title="" class="" >Lockers connectés</a></li><li class="index-7 last
-    "><a href="/page/faq" title="" class="" >FAQ</a></li></ul></li>
-                        <li class="index-4 submenu-parent
-    "><a href="/#" title="" class=""  aria-haspopup="true"  aria-expanded="false">Le Nikaïa</a><ul class="vertical menu"><li class="index-1 first
-    "><a href="/page/presentation-du-palais-nikaia" title="" class="" >Présentation</a></li><li class="index-2 last
-    "><a href="/page/les-espaces" title="" class="" >Les espaces</a></li></ul></li>
-                        <li class="index-5 last
-    "><a href="/page/contact" title="" class="" >Contact</a></li>
-    </ul>
-        
-    </nav>
-
-</div>
-
-
-
+<header class="site-header">
+  <a href="https://scenesdusud.fr" class="logo-wrapper" aria-label="Accueil Scènes du Sud">
+    <div class="logo-circle"></div>
+    <div class="logo">Scènes du Sud</div>
+  </a>
+  <button type="button" class="geo-btn" id="geoBtnAgenda" title="Autour de moi" aria-label="Autour de moi">
+    <svg class="geo-ico" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <circle class="disc" cx="12" cy="12" r="9"/>
+      <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/>
+      <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+    </svg>
+  </button>
+  <button type="button" class="search-toggle-btn" id="searchToggleBtn" aria-label="Rechercher une ville" aria-expanded="false" aria-controls="headerSearchForm">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+    </svg>
+  </button>
+  <form class="header-search" id="headerSearchForm" action="https://scenesdusud.fr/" method="get" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+    </svg>
+    <input type="text" name="city" placeholder="Autre ville…" value="Nice" autocomplete="off" aria-label="Rechercher par ville">
+    <button type="submit">Voir</button>
+  </form>
 </header>
-
-<div id="ancre-menu" class="container">
-
-
-
-    <!--[if lt IE 10]>
-    <div class="callout alert">
-        <p class="browsehappy text-center">
-            Vous utilisez une <strong>version obsolète</strong> de votre navigateur.<br>
-            Merci de <a href="http://browsehappy.com/?locale=fr_FR">mettre à jour votre navigateur</a> pour améliorer votre expérience de navigation et votre sécurité sur Internet.
-        </p>
-    </div>
-    <![endif]-->
-
-    
-        
-
-    <main id="zone-contenu">
-
-        
-<section>
-
-    <div class="grid-x">
-
-        <div class="cell small-12">
-
-            <h1>
-                Programmation du Palais Nikaïa
-                            </h1>
-
-        </div>
-
-    </div>
-
-    <div class="bg-light ptb">
-
-        <div class="grid-container fluid">
-
-            <div class="grid-x grid-margin-x">
-
-            
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/one-night-of-queen-4">
-                    <img src="/thumbs/480x480b/2025-06/1080x1080px-rs-onoq-nice.jpg" alt="ONE NIGHT OF QUEEN">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">ONE NIGHT OF QUEEN</h1>
-
-                <meta itemprop="performer" content="ONE NIGHT OF QUEEN">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/one-night-of-queen-4">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2025-06/1080x1080px-rs-onoq-nice.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : ONE NIGHT OF QUEEN - samedi  9 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 49 à 82€
-
-Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-09T20:30">samedi  9 janv. 2027<br>à 20h30</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/one-night-of-queen-4">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/ennio-morricone-nino-rota-il-etait-une-fois">
-                    <img src="/thumbs/480x480b/2025-11/ennio-morricone-nino-rota-1080x1080.jpg" alt="ENNIO MORRICONE &amp; NINO ROTA - IL ÉTAIT UNE FOIS">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">ENNIO MORRICONE &amp; NINO ROTA -...</h1>
-
-                <meta itemprop="performer" content="ENNIO MORRICONE &amp; NINO ROTA - IL ÉTAIT UNE FOIS">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/ennio-morricone-nino-rota-il-etait-une-fois">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2025-11/ennio-morricone-nino-rota-1080x1080.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : ENNIO MORRICONE &amp; NINO ROTA - IL ÉTAIT UNE FOIS - dimanche 10 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="• De 65 à 105€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-10T15:00">dimanche 10 janv. 2027<br>à 15h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/ennio-morricone-nino-rota-il-etait-une-fois">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/les-quatre-saisons">
-                    <img src="/thumbs/480x480b/2026-05/4saisons-carre-fr.jpg" alt="LES QUATRE SAISONS">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">LES QUATRE SAISONS</h1>
-
-                <meta itemprop="performer" content="LES QUATRE SAISONS">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/les-quatre-saisons">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-05/4saisons-carre-fr.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : LES QUATRE SAISONS - jeudi 21 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 41 à 68€
-Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-21T20:00">jeudi 21 janv. 2027<br>à 20h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/les-quatre-saisons">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/nawell-madani">
-                    <img src="/thumbs/480x480b/2026-04/1080x1080-nawell.jpg" alt="NAWELL MADANI">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">NAWELL MADANI</h1>
-
-                <meta itemprop="performer" content="NAWELL MADANI">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/nawell-madani">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-04/1080x1080-nawell.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : NAWELL MADANI - samedi 23 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 29 à 49€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-23T20:00">samedi 23 janv. 2027<br>à 20h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/nawell-madani">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/arnaud-tsamere">
-                    <img src="/thumbs/480x480b/2026-03/at-tm-1080x1080.png" alt="ARNAUD TSAMERE">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">ARNAUD TSAMERE</h1>
-
-                <meta itemprop="performer" content="ARNAUD TSAMERE">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/arnaud-tsamere">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/at-tm-1080x1080.png">
-                <meta itemprop="description" content="Toutes les infos sur : ARNAUD TSAMERE - jeudi 28 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 39,20 à 46,20€
-• Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99 ">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-28T20:30">jeudi 28 janv. 2027<br>à 20h30</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/arnaud-tsamere">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/edgar-yves-jr">
-                    <img src="/thumbs/480x480b/2026-03/600x600.png" alt="EDGAR-YVES JR.">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">EDGAR-YVES JR.</h1>
-
-                <meta itemprop="performer" content="EDGAR-YVES JR.">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/edgar-yves-jr">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-03/600x600.png">
-                <meta itemprop="description" content="Toutes les infos sur : EDGAR-YVES JR. - vendredi 29 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 39 à 45€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-29T20:30">vendredi 29 janv. 2027<br>à 20h30</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/edgar-yves-jr">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/eric-fraticelli">
-                    <img src="/thumbs/480x480b/2026-05/ericfraticelli-formatrs-nice-1080x1080-260513.jpg" alt="ERIC FRATICELLI">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">ERIC FRATICELLI</h1>
-
-                <meta itemprop="performer" content="ERIC FRATICELLI">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/eric-fraticelli">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-05/ericfraticelli-formatrs-nice-1080x1080-260513.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : ERIC FRATICELLI - samedi 30 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 44€ à 58€
-Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-30T20:00">samedi 30 janv. 2027<br>à 20h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/eric-fraticelli">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/so-floyd">
-                    <img src="/thumbs/480x480b/2026-11/600x600-sofloyd.jpg" alt="SO FLOYD">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">SO FLOYD</h1>
-
-                <meta itemprop="performer" content="SO FLOYD">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/so-floyd">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-11/600x600-sofloyd.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : SO FLOYD - dimanche 31 janvier 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 29,50 à 95€
-Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-01-31T18:00">dimanche 31 janv. 2027<br>à 18h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/so-floyd">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/shen-yun">
-                    <img src="/thumbs/480x480b/2026-06/sy27-1080x1080-fr-20260623.jpg" alt="SHEN YUN">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">SHEN YUN</h1>
-
-                <meta itemprop="performer" content="SHEN YUN">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/shen-yun">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-06/sy27-1080x1080-fr-20260623.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : SHEN YUN - mardi  2 février 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 69 à 165€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-02-02T20:00">mardi  2 févr. 2027<br>à 20h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/shen-yun">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/shen-yun-1">
-                    <img src="/thumbs/480x480b/2026-06/1782721535_sy27-1080x1080-fr-20260623.jpg" alt="SHEN YUN">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">SHEN YUN</h1>
-
-                <meta itemprop="performer" content="SHEN YUN">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/shen-yun-1">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-06/1782721535_sy27-1080x1080-fr-20260623.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : SHEN YUN - mercredi  3 février 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 69 à 165€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-02-03T15:00">mercredi  3 févr. 2027<br>à 15h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/shen-yun-1">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/shen-yun-2">
-                    <img src="/thumbs/480x480b/2026-06/1782721546_sy27-1080x1080-fr-20260623.jpg" alt="SHEN YUN">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">SHEN YUN</h1>
-
-                <meta itemprop="performer" content="SHEN YUN">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/shen-yun-2">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-06/1782721546_sy27-1080x1080-fr-20260623.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : SHEN YUN - jeudi  4 février 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 69 à 165€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-02-04T15:00">jeudi  4 févr. 2027<br>à 15h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/shen-yun-2">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-                    <div class="cell small-12 medium-6 large-4 xlarge-3 end">
-
-                    
-        
-<article class="bloc-event" itemscope itemtype="http://schema.org/MusicEvent">
-
-    <div class="grid-x align-middle">
-
-        <div class="cell small-12">
-
-            <div class='imageholder'>
-                <a href="/programmation/shen-yun-3">
-                    <img src="/thumbs/480x480b/2026-06/1782721560_sy27-1080x1080-fr-20260623.jpg" alt="SHEN YUN">
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cell small-12">
-
-            <div class="infosholder">
-
-                <h1 itemprop="name">SHEN YUN</h1>
-
-                <meta itemprop="performer" content="SHEN YUN">
-                <meta itemprop="url" content="https://www.nikaia.fr/programmation/shen-yun-3">
-                <meta itemprop="image" content="https://www.nikaia.fr/files/2026-06/1782721560_sy27-1080x1080-fr-20260623.jpg">
-                <meta itemprop="description" content="Toutes les infos sur : SHEN YUN - vendredi  5 février 2027 - Palais Nikaïa, salle de spectacle à Nice.">
-                <meta itemprop="offers" content="De 69 à 165€
-• Contact Billetterie CSE, Groupes, collectivités et PMR : 04 89 98 29 99">
-
-                <p class="date">
-                    <i class="fas fa-calendar-alt fa-2x"></i><br>
-                                                                                                            Le <time itemprop="startDate" datetime="2027-02-05T15:00">vendredi  5 févr. 2027<br>à 15h00</time>
-                                    </p>
-
-
-                                <p class="lieu">
-                    <i class="fas fa-map-marker-alt fa-2x"></i><br>
-                    Palais Nikaïa                </p>
-                
-                <p>
-                    <a class="button large action" href="/programmation/shen-yun-3">
-                        Plus d'infos <i class="fas fa-info-circle fa-lg"></i>
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</article>
-                    </div>
-
-                
-            
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<div class="grid-x mt1">
-
-    <div class="cell small-12">
-
-        
-            
-            
-                                                                                                                                                                                                                                                                                                                                                        
-            
-        
-        
-<nav class="" aria-label="Pagination">
-    <ul class="pagination text-center large">
-                        
-                
-                <li class='current'><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=1" >1</a></li>
-                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=2" rel="noindex, follow">2</a></li>
-                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=3" rel="noindex, follow">3</a></li>
-                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=4" rel="noindex, follow">4</a></li>
-                <li ><span class="show-for-sr">Page actuelle</span><a href="?&amp;page_programmation=5" rel="noindex, follow">5</a></li>
-        
-                        <li class="disabled"><a>…</a></li>
-        
-                        <li><a href="?&amp;page_programmation=7" rel="noindex, follow">7 &raquo; </a></li>
-                        <li class="pagination-next"><a href="?&amp;page_programmation=2" rel="noindex, follow">Suivant</a></li>
-            </ul>
-</nav>
-
-
-    </div>
-
-</div>
-
-                
-
-    </main>
-
-        
-
-    
-    <!-- Footer -->
-
-<footer>
-
-    <div class="grid-container">
-
-        <div class="grid-x align-middle">
-
-            <div class="cell small-12 mt1 text-center">
-                
-
-
-
-<ul class="menu ">
-                    <li class="index-1 first"><a href="/page/mentions-legales" title='' class=''>Mentions légales</a></li>
-                        <li class="index-2"><a href="/page/reglement-interieur" title='' class=''>Règlement interieur</a></li>
-                        <li class="index-3"><a href="/page/contact" title='' class=''>Contact</a></li>
-                        <li class="index-4 last"><a href="/page/professionnels" title='' class=''>Professionnels</a></li>
-    </ul>
-
-
-            </div>
-
-
-
-            <div class="cell small-12 medium-6 mt1">
-                <p class="text-center">
-                    <img class="ml-3" src="/theme/nikaia/images/logo_palais_nikaia_nice.png" alt="Palais Nikaia - Nice - Site officiel du Palais Nikaia, salle de spectacle à grande capacité à Nice.">
-                </p>
-
-
-                
-
-                
-            </div>
-
-            <div class="cell small-12 medium-6 mt1">
-
-                <p class="text-center">
-                    <img class="logo-footer" src="/theme/nikaia/images/logo-ville-de-nice-blanc.png" alt="Logo de la ville de Nice"><br>
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-    <div class="ptb bg-light">
-
-        <p class="text-center mb0">
-            &copy; 2026 Ville de Nice
-        </p>
-
-    </div>
-
-
-</footer>
-
-</div>
-
-
-    <script src="/theme/nikaia/js/modernizr.custom.js"></script>
-<script src="/theme/nikaia/js/jquery.min.js"></script>
-<script src="/theme/nikaia/js/foundation.js"></script>
-
-
-    <script type="text/javascript" src="/theme/nikaia/js/isotope.pkgd.min.js"></script>
-
-    <script>
-
-    $(document).ready(function(){
-
-        // init Isotope
-        var $grid = $('.grid').isotope({
-            itemSelector: '.bloc-filter',
-            layoutMode: 'fitRows'
-        });
-
-        var filterFns = {};
-
-        // bind filter button click
-        $('#filters').on( 'click', 'button', function() {
-            var filterValue = $( this ).attr('data-filter');
-            // use filterFn if matches value
-            filterValue = filterFns[ filterValue ] || filterValue;
-            $grid.isotope({ filter: filterValue });
-        });
-
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var header = document.querySelector('.site-header');
+  var toggleBtn = document.getElementById('searchToggleBtn');
+  var searchForm = document.getElementById('headerSearchForm');
+  if (toggleBtn && header) {
+    toggleBtn.addEventListener('click', function() {
+      var open = header.classList.toggle('search-open');
+      toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open && searchForm) {
+        var input = searchForm.querySelector('input');
+        if (input) input.focus();
+      }
     });
+  }
 
-    </script>
+  var geoBtn = document.getElementById('geoBtnAgenda');
+  if (geoBtn && navigator.geolocation) {
+    geoBtn.addEventListener('click', function() {
+      geoBtn.classList.add('loading');
+      navigator.geolocation.getCurrentPosition(function(pos) {
+        fetch('/api/data/communes.json').then(function(r) { return r.json(); }).then(function(communes) {
+          var lat = pos.coords.latitude, lon = pos.coords.longitude;
+          var best = null, bestDist = Infinity;
+          communes.forEach(function(c) {
+            if (!c.lat || !c.lon) return;
+            var R = 6371;
+            var dLat = (c.lat - lat) * Math.PI / 180;
+            var dLon = (c.lon - lon) * Math.PI / 180;
+            var a = Math.sin(dLat / 2) ** 2 + Math.cos(lat * Math.PI / 180) * Math.cos(c.lat * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
+            var d = R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+            if (d < bestDist) { bestDist = d; best = c; }
+          });
+          if (best && best.name) {
+            var slug = best.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            window.location.href = '/agenda/' + slug;
+          } else {
+            geoBtn.classList.remove('loading');
+          }
+        }).catch(function() { geoBtn.classList.remove('loading'); });
+      }, function() {
+        geoBtn.classList.remove('loading');
+      }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });
+    });
+  }
+});
+</script>
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="https://scenesdusud.fr">Accueil</a><span class="sep">›</span><a href="https://scenesdusud.fr/salle">Salles</a><span class="sep">›</span><a href="https://scenesdusud.fr/agenda/nice">Nice</a><span class="sep">›</span><strong>Altherax Music</strong></nav>
+<main>
+  <div class="page-intro">
+    <h1><span class="accent">Altherax Music</span> <span style="font-size:.6em;color:var(--text-dim);font-weight:400">à Nice</span></h1>
+    
+    <p class="salle-meta">Salle de spectacle · <a href="/agenda/nice" class="accent-link">Nice</a> · Alpes-Maritimes</p>
+    <p style="font-size:.78rem;color:var(--text-muted);margin-top:2px">Programme vérifié le 23/12/2026</p>
+    <div class="page-stats">
+      <div class="stat-chip">
+        <strong>2</strong>
+        <span>spectacles à venir</span>
+      </div>
+      <div class="stat-chip">
+        <strong>Salle de spectacle</strong>
+        <span>type de salle</span>
+      </div>
+    </div>
+    <div class="links-grid" style="margin-top:16px">
+      <a href="https://www.google.com/maps/search/?api=1&query=43.702472,7.222019" target="_blank" rel="noopener" class="link-pill">📍 Voir sur Google Maps</a>
+      <a href="/agenda/nice" class="link-pill">📅 Agenda Nice</a>
+    </div>
+  </div>
 
-<script src="/theme/nikaia/js/app.js"></script>
+  <div class="bloc-annonce"><span class="bloc-annonce-mention">Publicite</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1877805682927343" data-ad-slot="6398245128" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+  <style>
+.mois-titre{margin:28px 0 12px;font-size:1.05rem;text-transform:capitalize}
+.filtres-genre{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filtres-genre button{font:inherit;font-size:.8rem;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:transparent;color:inherit;cursor:pointer}
+.filtres-genre button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
+.filtres-genre button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.card-actions{display:flex;gap:6px;padding:8px 10px 10px;border-top:1px solid var(--border)}
+.card-btn{flex:1;text-align:center;font-size:.74rem;padding:7px 4px;border-radius:6px;border:1px solid var(--border);color:inherit;text-decoration:none}
+.card-btn:hover{border-color:var(--orange);color:var(--orange)}
+.card-btn-reserver{background:var(--orange);border-color:var(--orange);color:#fff}
+.card-btn-reserver:hover{color:#fff;opacity:.9}
+.card-detail{display:block;text-align:center;font-size:.7rem;padding:0 10px 9px;color:var(--text-muted);text-decoration:underline}
+</style>
+  
+  <section class="programme-mois"><h2 class="section-title mois-titre">janvier 2027</h2><div class="events-grid">
+    <article class="card" data-genre="concert" itemscope itemtype="https://schema.org/MusicEvent">
+  <a href="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Concert d'ATHAMAY" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">9</span><span class="card-date-month">JAN</span></div>
+      <div class="card-category">Concert</div>
+      <div class="card-price">12€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Concert d'ATHAMAY</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>l'Altherax</div>
+      
+    </div>
+  </a>
+  <div class="card-actions"><a class="card-btn" href="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">En savoir plus</a><a class="card-btn card-btn-reserver" href="https://www.helloasso.com/associations/dark-paca/evenements/concert-d-athamay" target="_blank" rel="noopener sponsored nofollow">Réserver</a></div>
+  <meta itemprop="startDate" content="2027-01-09">
+  <meta itemprop="endDate" content="2027-01-09">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/concert-d-athamay-nice">
+  <meta itemprop="image" content="https://cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="l'Altherax">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="12.0"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.helloasso.com/associations/dark-paca/evenements/concert-d-athamay"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="l'Altherax"></div>
+  <meta itemprop="description" content="Athamay est un duo anglais electro dark/darkwave composé actuellement de Sean (musique et programmation) et de Marlen (chant et paroles).">
+  
+</article>
+  </div></section>
+  <section class="programme-mois"><h2 class="section-title mois-titre">mars 2027</h2><div class="events-grid">
+    <article class="card" data-genre="concert" itemscope itemtype="https://schema.org/MusicEvent">
+  <a href="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">
+    <div class="card-img-wrap">
+      <img class="card-img" src="https://images.weserv.nl/?url=cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg&amp;w=400&amp;h=533&amp;fit=cover&amp;output=webp&amp;q=80" alt="Concerts de Christine Plays Viola et Numa Echos" loading="lazy" width="400" height="533" itemprop="image" onerror="this.onerror=null;this.src='/images/placeholder.jpg'">
+      <div class="card-date-badge"><span class="card-date-day">13</span><span class="card-date-month">MAR</span></div>
+      <div class="card-category">Concert</div>
+      <div class="card-price">12€</div>
+    </div>
+    <div class="card-content">
+      <div class="card-title" itemprop="name">Concerts de Christine Plays Viola et Numa Echos</div>
+      <div class="card-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 10.8-8 10.8z"/><circle cx="12" cy="10" r="3"/></svg>l'Altherax</div>
+      
+    </div>
+  </a>
+  <div class="card-actions"><a class="card-btn" href="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">En savoir plus</a><a class="card-btn card-btn-reserver" href="https://www.helloasso.com/associations/dark-paca/evenements/concerts-de-christine-plays-viola-et-numa-echos" target="_blank" rel="noopener sponsored nofollow">Réserver</a></div>
+  <meta itemprop="startDate" content="2027-03-13">
+  <meta itemprop="endDate" content="2027-03-13">
+  <meta itemprop="eventStatus" content="https://schema.org/EventScheduled">
+  <meta itemprop="eventAttendanceMode" content="https://schema.org/OfflineEventAttendanceMode">
+  <meta itemprop="url" content="https://scenesdusud.fr/spectacle/concerts-de-christine-plays-viola-et-numa-echos-nice">
+  <meta itemprop="image" content="https://cdn.helloasso.com/img/photos/evenements/cropped-image-f4dcdab6529f467f96f1f20a09e2ba15.jpeg">
+  <div itemprop="location" itemscope itemtype="https://schema.org/Place">
+    <meta itemprop="name" content="l'Altherax">
+    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <meta itemprop="addressLocality" content="Nice">
+      <meta itemprop="addressRegion" content="PACA">
+      <meta itemprop="addressCountry" content="FR">
+    </div>
+  </div>
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="12.0"><meta itemprop="priceCurrency" content="EUR"><meta itemprop="url" content="https://www.helloasso.com/associations/dark-paca/evenements/concerts-de-christine-plays-viola-et-numa-echos"><meta itemprop="availability" content="https://schema.org/InStock"></div>
+  <div itemprop="organizer" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="l'Altherax"></div>
+  <meta itemprop="description" content="Christine Plays Viola est un quatuor originaire des Abruzzes, qui délivre un intense mélange de darkwave, de post-punk et de rock gothique.  Venue de Venise, Numa Echos a d’abord connu une carrière...">
+  
+</article>
+  </div></section>
 
-</body>
+  <section class="infos-pratiques">
+    <h2 class="section-title">Infos pratiques</h2>
+    <ul style="list-style:none;padding:0;line-height:1.9">
+      <li><strong>Adresse :</strong> 105 Route de Canta Galet, Nice</li>
+      <li><strong>Itinéraire :</strong> <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.702472,7.222019" target="_blank" rel="noopener">ouvrir dans Google Maps</a></li>
+    </ul>
+  </section>
+
+  
+<div class="internal-links" style="margin-top:40px">
+  <h3>Idées de sortie autour de Nice</h3>
+  
+<div style="margin-top:22px">
+  <h3 style="font-family:var(--font-head);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:10px">
+    À voir autour de Nice
+  </h3>
+  <div class="links-grid">
+    
+<a class="link-pill" href="https://www.openstreetmap.org/node/7706781947" target="_blank" rel="noopener">
+  📍 Salle Jean Vigo — Lieu · 2.2 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/4688828348" target="_blank" rel="noopener">
+  📍 Musée National du Sport — Musée · 2.4 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/5457002083" target="_blank" rel="noopener">
+  📍 Pathé Gare du Sud — Lieu · 3.2 km
+</a>
+<a class="link-pill" href="https://www.openstreetmap.org/node/1872477879" target="_blank" rel="noopener">
+  📍 Cinéma Variétés — Lieu · 3.6 km
+</a>
+  </div>
+</div>
+  
+</div>
+
+  <p class="sds-integrer" style="max-width:1200px;margin:24px auto 8px;padding:0 16px;font-size:14px;color:#9a9490"><a href="/integrer.html?salle=altherax-music-nice" style="color:inherit">Vous avez un site (mairie, salle, association)&#160;? Affichez cet agenda chez vous, gratuitement&#160;→</a></p>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="/">Accueil</a>
+    <a href="/agenda">Agenda PACA</a>
+    <a href="/agenda/ce-soir">Ce soir</a>
+    <a href="/agenda/ce-week-end">Ce week-end</a>
+    <a href="/agenda/cette-semaine">Cette semaine</a>
+    <a href="/agenda/nice">Nice</a>
+    <a href="/agenda/marseille">Marseille</a>
+    <a href="/agenda/toulon">Toulon</a>
+    <a href="/salle/">Salles de spectacle</a>
+    <a href="/mentions-legales.html">Mentions légales</a>
+    <a href="/festival-avignon/">Festival Avignon</a>
+    <a href="/festival/soumettre/">Référencer votre festival</a>
+    <a href="/partenaires/">Partenaires</a>
+  </div>
+  <p>© Scènes du Sud — Agenda des spectacles vivants en région PACA</p>
+</footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e91e5edd824ff8',t:'MTc5ODA0NzI4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e91e5edd824ff8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
