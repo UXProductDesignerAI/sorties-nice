@@ -9,15 +9,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Lire quatre pages publiques de nice.fr
+      - name: Lire les agendas des lieux et leurs robots.txt
         run: |
           mkdir -p sonde-resultat
           i=0
-          for chemin in agenda/page/2/ agenda/page/40/ agenda/type/concert/ agenda/louve-y-es-tu/20261223-1530/; do
+          for url in \
+            https://fr.mamashelter.com/robots.txt https://fr.mamashelter.com/nice/agenda/ \
+            https://www.panda-events.com/robots.txt https://www.panda-events.com/agenda/ \
+            https://le109.nice.fr/robots.txt https://le109.nice.fr/ \
+            https://www.stockfish.nice.fr/robots.txt https://www.stockfish.nice.fr/ ; do
             i=$((i+1))
             curl -sS -L --max-time 60 -A "sorties-nice (+https://github.com/$GITHUB_REPOSITORY)" \
-              -o "sonde-resultat/page$i.html" -w "$chemin %{http_code} %{size_download}\n" \
-              "https://www.nice.fr/$chemin" >> sonde-resultat/codes.txt || echo "$chemin echec" >> sonde-resultat/codes.txt
+              -o "sonde-resultat/$i.txt" -w "$i $url %{http_code} %{size_download} %{url_effective}\n" \
+              "$url" >> sonde-resultat/codes.txt || echo "$i $url echec" >> sonde-resultat/codes.txt
             sleep 2
           done
       - name: Enregistrer sur la branche temporaire
