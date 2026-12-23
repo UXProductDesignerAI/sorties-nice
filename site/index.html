@@ -17,6 +17,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .w{max-width:1080px;margin:auto;padding-inline:16px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.haut{position:sticky;top:0;z-index:1;background:var(--bg)}html{scroll-padding-top:130px}
 </style></head><body>
 <style>
 header{background:var(--blue);color:#fff;padding:8px 0}
@@ -33,7 +34,7 @@ fieldset{border:0;margin:0;padding:0}
 .nav button:hover{background:#ffffff26}.nav button:focus-visible{outline-color:#ffb8a3;outline-offset:-3px}
 .seg svg{fill:currentColor;display:block;height:26px;width:auto}.seg.who label{padding:0 12px}.seg.who{flex:none;border:0;gap:2px;padding:3px;background:#ffffff2e;border-radius:13px;overflow:visible}.seg.who label{border-radius:10px;min-height:44px}
 </style>
-<header><div class="w"><h1 id="h" class="vh">Mes sorties à Nice</h1>
+<div class="haut"><header><div class="w"><h1 id="h" class="vh">Mes sorties à Nice</h1>
 <fieldset class="seg who"><legend class="vh">Pour qui</legend><label title="Pour moi"><input type="radio" name="q" value="moi" id="q-moi" aria-label="Pour moi" checked><svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true"><circle cx="12" cy="8" r="5.5"/><path d="M3.5 28V21.8q0-6.8 6.8-6.8h3.4q6.8 0 6.8 6.8V28z"/></svg></label><label title="Avec mes ados"><input type="radio" name="q" value="ados" id="q-ados" aria-label="Avec mes ados"><svg viewBox="0 0 60 30" width="60" height="30" aria-hidden="true"><circle cx="10" cy="8" r="5.5"/><path d="M1.5 28V21.8q0-6.8 6.8-6.8h3.4q6.8 0 6.8 6.8V28z"/><circle cx="27" cy="14.5" r="3.6"/><path d="M21.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/><circle cx="40" cy="14.5" r="3.6"/><path d="M34.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/><circle cx="53" cy="14.5" r="3.6"/><path d="M47.75 28V23.7q0-4.2 4.2-4.2h2.1q4.2 0 4.2 4.2V28z"/></svg></label></fieldset>
 <div class="nav"><button id="prev" aria-label="Semaine précédente">←</button><h2 id="per" aria-live="polite"></h2><button id="next" aria-label="Semaine suivante">→</button></div>
 </div></header>
@@ -50,9 +51,10 @@ fieldset{border:0;margin:0;padding:0}
 #nf{position:absolute;top:4px;right:0;background:var(--blue);color:#fff;border-radius:10px;min-width:20px;font-size:13px;font-weight:600;line-height:20px}
 .lk{background:none;border:0;color:var(--link);text-decoration:underline;min-height:44px;padding:0}
 </style>
-<main class="w"><section class="f" aria-label="Filtres">
+<div class="w"><section class="f" aria-label="Filtres">
 <label class="ck"><input type="checkbox" id="m-day">Journée</label><label class="ck"><input type="checkbox" id="m-eve" checked>Soirée</label>
-<button id="fil" aria-haspopup="dialog"><svg width="24" height="24" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M5 10h10M8 15h4"/></svg><span id="nf" hidden></span></button></section>
+<button id="fil" aria-haspopup="dialog"><svg width="24" height="24" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M5 10h10M8 15h4"/></svg><span id="nf" hidden></span></button></section></div></div>
+<main class="w">
 <span id="count" role="status" class="vh"></span>
 <style>
 .day{padding:12px 0 0}
