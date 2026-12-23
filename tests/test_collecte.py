@@ -51,6 +51,13 @@ class Collecte(unittest.TestCase):
         ev = c.assembler([a, b], "2026-12-23", "2027-04-01")
         self.assertEqual(sorted(e["src"] for e in ev), ["1", "3"])
 
+    def test_source_en_panne(self):
+        avant, c.lire = c.lire, lambda url: '{"ev":[{"n":"A","src":"Panda Events"},{"n":"B","src":"Le 109"}]}'
+        try:
+            self.assertEqual([e["n"] for e in c.derniers_connus("Panda Events")], ["A"])
+        finally:
+            c.lire = avant
+
     def test_doublons_et_dates_passees(self):
         a = [{"n": "Outcast Torino", "l": "Frigo 16", "d": ["2027-01-22"], "h": ["20:00"], "src": "1"}]
         b = [{"n": "OUTCAST  TORINO", "l": "Frigo", "d": ["2027-01-22", "2020-01-01"], "h": [], "src": "2"}]

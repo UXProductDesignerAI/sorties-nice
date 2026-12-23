@@ -7,6 +7,7 @@ RACINE = Path(__file__).resolve().parent.parent
 AGENT = "sorties-nice (+https://github.com/UXProductDesignerAI/sorties-nice)"
 JOURS = 120  # horizon gardé
 MINIMUM_VILLE = 100  # en dessous, on considère que la lecture de nice.fr a échoué
+EN_LIGNE = "https://uxproductdesignerai.github.io/sorties-nice/events.json"
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 
 def lire(url):
@@ -292,6 +293,14 @@ def assembler(listes, aujourdhui, limite):
             groupes[k] = e
     return sorted(groupes.values(), key=lambda e: (e["d"][0], e["h"][:1], e["n"]))
 
+def derniers_connus(nom):
+    """Événements de cette source dans la version en ligne, quand son site ne répond pas."""
+    try:
+        return [e for e in json.loads(lire(EN_LIGNE))["ev"] if e.get("src") == nom]
+    except Exception as err:
+        print(f"::warning::version en ligne illisible : {err}")
+        return []
+
 def main():
     maintenant = dt.datetime.now(ZoneInfo("Europe/Paris"))
     auj, limite = str(maintenant.date()), str(maintenant.date() + dt.timedelta(JOURS))
@@ -311,6 +320,8 @@ def main():
         if not lot:
             print(f"::warning::{nom} : aucun événement lu")
             absentes.append(nom)
+            lot = derniers_connus(nom)
+            print(f"  repris de la version en ligne : {len(lot)}")
         listes.append(lot)
 
     ajouter("Le 109", lambda: page_109(lire("https://le109.nice.fr/")))

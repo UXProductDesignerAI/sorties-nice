@@ -173,7 +173,7 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>S);const start=s=>{if(s?.q)S={.
 $('out').innerHTML='<p class="empty">Chargement des sorties…</p>';
 fetch('events.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
 E=j.ev;prepare();built='';
-$('maj').textContent=`Mis à jour le ${F(new Date(j.maj),{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.${j.absentes.length?` Source indisponible : ${j.absentes.join(', ')}.`:''}`;
+$('maj').textContent=`Mis à jour le ${F(new Date(j.maj),{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.${j.absentes.length?` Source injoignable, dernières dates connues : ${j.absentes.join(', ')}.`:''}`;
 hot?.ready?hot.ready(start):start(hot?.data);
 }).catch(()=>{$('out').innerHTML='<p class="empty">Impossible de charger les sorties. Vérifiez la connexion et rouvrez la page.</p>'});
 }</script></body></html>

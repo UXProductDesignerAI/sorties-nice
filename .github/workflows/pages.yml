@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement2.outputs.page_url || steps.deploiement3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - name: Tests
@@ -28,5 +28,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # GitHub ne trouve pas toujours le paquet tout de suite : on attend, puis deux autres essais.
+      - run: sleep 20
       - id: deploiement
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploiement.outcome == 'failure'
+        run: sleep 60
+      - id: deploiement2
+        if: steps.deploiement.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploiement2.outcome == 'failure'
+        run: sleep 180
+      - id: deploiement3
+        if: steps.deploiement2.outcome == 'failure'
         uses: actions/deploy-pages@v5
